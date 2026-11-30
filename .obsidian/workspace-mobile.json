@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pebble_Notes.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pebble_Notes"
+              "title": "Home"
             }
           },
           {
@@ -852,30 +852,44 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pebble Notes.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Pebble Notes"
-            }
-          },
-          {
-            "id": "6d5d1abed64c3db3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Rachel gifts.md",
+                "file": "Personal/Gifts/Rachel gifts.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "Rachel gifts"
             }
+          },
+          {
+            "id": "286440818fc10daf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "XMAS Gift List.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "XMAS Gift List"
+            }
+          },
+          {
+            "id": "ed851a7052a347d1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Advent Notes.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Advent Notes"
+            }
           }
         ],
-        "currentTab": 61
+        "currentTab": 62
       }
     ],
     "direction": "vertical"
@@ -905,7 +919,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "Kritui",
+            "query": "Espresso",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
@@ -1037,55 +1051,55 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "6d5d1abed64c3db3",
+  "active": "ed851a7052a347d1",
   "lastOpenFiles": [
-    "Rachel gifts.md",
-    "Pebble Notes.md",
-    "Expression of the Author.md",
-    "Projects/Pebble/LLM Thing.md",
-    "Personal/Games/Mr pack config.md",
-    "Personal/Games/Board Game Groups.md",
-    "Bible_and_Theology/Theology_and_Apologetics/Logos AI Chat.md",
-    "dgroup/Dgroup Priorities.md",
-    "dgroup/Devo Prep.md",
-    "To_Do/Plan.md",
-    "Rachel/Marriage Advice.md",
-    "Projects/Worship site.md",
-    "Projects/Kritui.md",
-    "Poetry/Story.md",
-    "LLM Thing.md",
-    "Board Game Groups.md",
-    "Mr pack config.md",
-    "Story.md",
-    "Devo Prep.md",
-    "Worship site.md",
-    "Pebble Reminders.md",
-    "Bible_and_Theology/Scripture/Parable of the Soil.md",
-    "To do.md",
-    "Dgroup.md",
-    "Kritui.md",
-    "Logos AI Chat.md",
-    "wip.base",
-    "Archive",
-    "Projects",
-    "Philosophy",
-    "pictures/PXL_20260909_193216842.jpg",
-    "/plugin-folders/Clippings/IBM - Machine Learning/4 Supervised learning/2 Regression",
-    "/plugin-folders/Clippings/IBM - Machine Learning/3 Feature Engineering/6 Dimensionality reduction",
-    "/plugin-folders/Clippings/IBM - Machine Learning/3 Feature Engineering",
-    "/plugin-folders/Clippings/IBM - Machine Learning/2 Data science for machine learning",
-    "/plugin-folders/Clippings/IBM - Machine Learning/1 Introduction",
-    "plugin-folders/Clippings/IBM - Machine Learning/9 Generative AI/8 AI code generation",
-    "pictures/Screenshot_20260702-185556.png",
-    "pictures/Screenshot_20260702-181048 1.png",
-    "pictures/Screenshot_20260702-181048.png",
+    "Advent Notes.md",
+    "XMAS Gift List.md",
+    "Personal/Gifts/Rachel gifts.md",
+    "Home.md",
+    "System/Templates/file-creation-templ.md.md",
+    "System/Bases/wip.base",
+    "System/Bases/tasks.base",
+    "System/Bases/reference.base",
+    "System/Bases/projects.base",
+    "System/Bases/games.base",
+    "System/Bases/faith.base",
+    "System/Templates",
+    "System/Bases",
+    "System",
+    "Reference/Tech/revanced.md",
+    "Reference/Tech/coding.md",
+    "Reference/Tech",
+    "Reference/Coding/Course Notes/Everything You'll Need To Know About Git.md",
+    "Reference/Coding/Book Notes/Writing An Interpreter In Go.md",
+    "Reference/Coding/README (Coding Notes).md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/8 AI code generation/2 What is Vibe Coding.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/8 AI code generation/1 What is AI code generation.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/7 Retrieval augmented generation (RAG)/2 What is GraphRAG.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/7 Retrieval augmented generation (RAG)/1 What is RAG (Retrieval Augmented Generation).md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/6 Multimodal AI/2 What Are Vision Language Models (VLMs).md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/6 Multimodal AI/1 What is Multimodal AI.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/5 AI image generation/3 What are Generative Adversarial Networks (GANs).md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/5 AI image generation/2 What is a Variational Autoencoder.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/5 AI image generation/1 What are Diffusion Models.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/4 Large language models (LLMs)/9 What Is LLM Alignment.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/4 Large language models (LLMs)/8 What Is LLM Customization.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/4 Large language models (LLMs)/7 What Are LLM Benchmarks.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/4 Large language models (LLMs)/6 What is LLM Temperature.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/4 Large language models (LLMs)/5 What Are LLM Parameters.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/4 Large language models (LLMs)/4 What Is Instruction Tuning.md",
+    "Reference/Clippings/IBM - Machine Learning/9 Generative AI/4 Large language models (LLMs)/3 What are Small Language Models (SLM).md",
+    "Faith/Bible Notes/People/Augustine/attachments/Pasted image 20240724004150.png",
+    "Attachments/link-block-heading.png",
+    "Attachments/joshua-reddekopp-BN_ZAk0plVk-unsplash-2048x1011.jpg",
+    "Attachments/internal-links-header.png",
+    "Attachments/bearspray.jpg",
+    "Attachments/bearsafety_3.jpg",
+    "Attachments/barbuchips.png",
+    "Attachments/barbua.gif",
+    "Attachments/barbu.jpg",
+    "Attachments/What-is-DHCP-DHCP-principle.png",
     "plugin-folders/Clippings/Untitled.canvas",
-    "pictures/bearspray.jpg",
-    "pictures/5750A0F2-1DD8-B71B-0B8990DE5802BEC6.jpg",
-    "pictures/C4F3DD3B-1DD8-B71B-0B99A151A098055C.jpg",
-    "pictures/50D725F9-1DD8-B71B-0B153672225FB135.jpg",
-    "pictures/DE92067F-1DD8-B71B-0B92505F01B692C6.jpg",
-    "pictures/29270B60-1DD8-B71B-0BDF09CA67D8D344.jpg",
     "Test Canvas.canvas"
   ]
 }
