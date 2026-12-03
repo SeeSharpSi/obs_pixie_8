@@ -1,0 +1,11 @@
+---
+created: 2026-12-03
+---
+# Greek: logos as rational order
+In ordinary Greek, λόγος covered "word," "speech," "account," "reason." The standard reference works put it plainly: "Logos signifies in classical Gr both 'reason' and 'word.'" (William Taylor Smith, "Logos," in James Orr ed., International Standard Bible Encyclopaedia, vol. 3, 1915, [find on scan](https://archive.org/details/bibleencyclopedi03orruoft?q=%22Logos%20signifies%20in%20classical%20Gr%22)).
+
+The Philosophical career:
+- Heraclitus (6th c. BC) used logos for the rational law governing a world of constant flux: "This law he calls sometimes 'Justice,' sometimes 'Harmony'; more frequently 'Logos' or 'Reason,' and in two passages at least, 'God.'" The logos was immanent, not a personal creator (ISBE, same article).
+- Plato and Aristotle made νοῦς (mind) the main term; logos stayed secondary. Plato's Timaeus uses it for the divine force behind the world; his "ideas" later fed Philo (ISBE).
+- Stoics gave the doctrine its systematic form: one rational principle pervades the cosmos. "This eternal activity or Divine world-power which contains within itself the conditions and processes of all things, they call Logos or God." As productive power it is the logos spermatikos, the "Seminal Logos or generative principle of the world" (ISBE). This was materialistic pantheism, not biblical creation.
+- Philo of Alexandria (fl. A.D. 40–50, per Plummer) fused Stoic/Platonic logos with Jewish Scripture. His Logos is God's rational thought, the instrument by which God made the world, an intermediary between transcendent God and matter, "the Eldest or Firstborn Son of God," high priest and intercessor (ISBE). He distinguished "the Logos inherent in God" from "the Logos which emanates from God" (ISBE), the logos endiathetos / logos prophorikos distinction. But Philo wobbles: "the Greek and the Jew in him are hopelessly at issue" (ISBE). His Logos "is scarcely a Person, and it is not the Messiah" (A. Plummer, The Gospel according to St John, 1896, p. 61, [scan](https://archive.org/details/cambridgebiblefo59pero/page/61/mode/1up)).
