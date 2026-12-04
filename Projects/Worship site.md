@@ -6,3 +6,5 @@ status: idea
 ---
 Font button
 Font size button
+WE toggle
+PDF export
