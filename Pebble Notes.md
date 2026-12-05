@@ -27,6 +27,7 @@ Pack Rachel's suitcase and food
 ## 2026-12-03 12:35
 
 get bread
+Ground beef
 
 ## 2026-12-03 23:54
 
