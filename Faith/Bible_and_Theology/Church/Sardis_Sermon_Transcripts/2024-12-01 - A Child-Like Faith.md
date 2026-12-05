@@ -1,0 +1,410 @@
+---
+title: "A Child-Like Faith"
+passage: "Psalm 131"
+youtube: "https://www.youtube.com/watch?v=9O4eVeqsBWw"
+speaker: "Rob Tompkins"
+date: 2024-12-01
+church: "Sardis Baptist Church"
+---
+
+# A Child-Like Faith
+
+[Watch on YouTube](https://www.youtube.com/watch?v=9O4eVeqsBWw)
+
+**Passage:** Psalm 131
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=0) — We've all heard and know you may have had a memory verse of Proverbs 3, 5, and 6.
+- [00:00:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=6) — Trust in the Lord with all your heart and do not lean on your understanding.
+- [00:00:12](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=12) — In all your ways, acknowledge him, and he will make straight your paths.
+- [00:00:20](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=20) — As we begin our message this morning, I'm gonna start with a little programming note.
+- [00:00:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=27) — So, as you're well aware, as a rule, we preach from the ESV Bible.
+- [00:00:37](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=37) — We're not something like ESV only or anything like that.
+- [00:00:40](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=40) — We just choose to use here for consistency's sake, the English Standard Version.
+- [00:00:48](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=48) — And it's not the purpose of this message this morning to go at great length discussing Bible translations and everything behind those, but you understand that the Bible was not originally composed in the English language.
+- [00:01:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=62) — It was composed in the ancient languages of Greek and Hebrew with some Aramaic in there, and so all that we have for our understanding is the blessing of having these translations that make the Word of God accessible to us.
+- [00:01:18](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=78) — There are numerous translations that are out there, there are numerous good translations that are out there, and the reason why there are more than one translation, there are a few reasons why, but uh probably uh among the biggest reasons is that the committees that come together, the scholarly committees that come together to generate or come out with these translations, they have some different uh philosophies in play, and there have to be some different philosophies because when you're translating uh and want to accurately translate from one language, especially an ancient language, into another language, especially a modern language, there are some hurdles and some challenges in how you're going to go about it.
+- [00:02:03](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=123) — Are you gonna go with a more word-for-word translation that may present some difficulties, or are you going to take a little bit more interpretive liberty and go with what they'll call a thought-for-thought translation?
+- [00:02:18](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=138) — Both are important and good approaches that we benefit from.
+- [00:02:23](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=143) — Okay, and there's trade-offs on either side, and that's why, or one main reason I should say, why we have and are blessed, in fact, with many different translations of the scripture.
+- [00:02:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=158) — And you know, uh we should be able to take comfort in the fact that even among the differences in wording of the different translations, if they are good translations, it should not really create any substantial differences in the doctrines that we learn from the different translations.
+- [00:03:00](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=180) — The ESV is one, again, that we use here in our services.
+- [00:03:05](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=185) — Uh, it's a translation that strikes a good balance between that word-for-word approach and that thought for thought approach.
+- [00:03:12](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=192) — So we use it as a good translation.
+- [00:03:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=194) — We also use it generally week in and week out of here just to provide uniformity, all right, between Pastor Mike and the times where I'm able to come and share the message and Joe as well.
+- [00:03:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=207) — And another reason, just really uh X's and O's reason, is that those are the versions that we have in the pews.
+- [00:03:34](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=214) — That's our Pew Bible.
+- [00:03:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=215) — We've chosen to use the ESV version.
+- [00:03:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=218) — Now, all of that said, there's another excellent translation that I'm gonna refer to today.
+- [00:03:46](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=226) — It's the New American Standard Bible.
+- [00:03:48](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=228) — So I'm gonna call it the NASB, the New American Standard Bible.
+- [00:03:51](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=231) — It's another good translation, it's a common, commonly used translation.
+- [00:03:57](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=237) — Uh they did generate an update, the translation committee generated an update to the NASB in 2020.
+- [00:04:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=246) — And due to some of the ways that they made the revisions for the 2020 edition, it was not quite as well received.
+- [00:04:15](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=255) — As what had been seen as a golden standard, the 1995, if you will, New American Standard Bible.
+- [00:04:23](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=263) — So many take the 1995 version as the preferred version of the NASB.
+- [00:04:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=273) — Now I'm gonna explain more of the reasoning on why we're gonna refer to that translation today as we get into the verses themselves.
+- [00:04:45](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=285) — But I'm going to actually read, I'm gonna break from the norm this morning and read from the NASB for our Psalm today, Psalm 131, and I have put the text on your service sheets because it is a very short psalm, only three verses long.
+- [00:05:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=306) — So you have your service sheet, or if you want to turn to your Bible, and there's nothing wrong with following along in our variety of translations as well.
+- [00:05:17](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=317) — So turn to Psalm 131 or your service sheet here and follow along as I read our Psalm today.
+- [00:05:25](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=325) — Psalm 131.
+- [00:05:28](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=328) — It has this heading, a song of essence of David.
+- [00:05:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=335) — Oh Lord, my heart is not proud, nor my eyes haughty, nor do I involve myself in great matters or in things too difficult for me.
+- [00:05:46](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=346) — Surely I have composed and quieted my soul like a weaned child rests against his mother.
+- [00:05:52](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=352) — My soul is like a weaned child within me.
+- [00:05:56](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=356) — Oh Israel, hope in the Lord from this time forth and forever.
+- [00:06:04](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=364) — Let's pray.
+- [00:06:07](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=367) — Lord God, thank you for your word today.
+- [00:06:10](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=370) — And really thank you for your word every day.
+- [00:06:13](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=373) — We thank you that you have revealed yourself in so many ways to us and most clearly and particularly by your word, Lord God.
+- [00:06:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=384) — We thank you that we have the benefit of being able to read the word in our languages, in our language, Lord God, and so we can consume it, learn from it, and that as we walk by your spirit, we grow in it, we grow in your truth, we grow as your children.
+- [00:06:46](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=406) — And we pray that you'll bless our time this morning as we look closely into your word and into this sweet, sweet psalm today.
+- [00:06:53](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=413) — In Jesus' name we pray.
+- [00:06:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=415) — Amen.
+- [00:06:57](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=417) — Well, we know that uh in our journeys of faith, um, with all of the hubbub of the world around us, something that is so important to not ever lose sight of, and we all know this, is relationships.
+- [00:07:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=436) — Relationships with the people we love, relationships with the people around us, and the Bible speaks so much about relationships and stripping away things that distract us, in fact, from the importance of relationships, um, ultimately and most importantly, our relationship with the Lord, and then all how that manifests in our life in so many ways.
+- [00:07:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=455) — The Bible also uses some relationships to illustrate spiritual truth.
+- [00:07:45](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=465) — So not only talking literally about the relationships in our lives, but it uses relationships and aspects of relationships, even analogous to things that teach us spiritual truths, okay?
+- [00:08:01](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=481) — And using human relationships for illustrative purposes is something that's very effective.
+- [00:08:11](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=491) — And helpful, it gives us handles that we can relate to, it gives us things that we see in our lives around us that we know and that we experience, things that are fairly sort of tangible for us.
+- [00:08:26](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=506) — But using relationships as illustrations also comes with some challenges.
+- [00:08:37](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=517) — Because all of our experiences in these relationships are different.
+- [00:08:45](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=525) — And sometimes the differences that we have in these different relationships can even be very drastic.
+- [00:08:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=535) — For example, God is our father.
+- [00:08:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=538) — Not only is God our Father, but the scripture uses the analogy of the father-child relationship to teach us about our relationship to our heavenly father.
+- [00:09:11](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=551) — In Luke chapter 11, verses 11 through 13, Jesus spoke and he said, What father among you, if his son asks for a fish, will instead of a fish give him a serpent?
+- [00:09:23](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=563) — Or if he asks for an egg, we'll give him a scorpion.
+- [00:09:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=567) — If you then who are evil know how to give good gifts to your children, how much more will the heavenly father give the Holy Spirit to those who ask him?
+- [00:09:40](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=580) — Now, in those couple of verses, there's there's a lot of stuff, but the basic point, the basic point is that even imperfect earthly fathers ought to prefer acts of care toward their children.
+- [00:10:03](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=603) — And how much more our perfect heavenly father, okay?
+- [00:10:12](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=612) — Another passage teaching another lesson over in Hebrews chapter 12 verses 7 through 10.
+- [00:10:19](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=619) — The writer gives us this.
+- [00:10:21](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=621) — It is for discipline that you have to endure.
+- [00:10:25](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=625) — God is treating you as sons, for what son is there whom his father does not discipline?
+- [00:10:30](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=630) — If you are left without discipline, in which all have participated, then you are illegitimate children and not sons.
+- [00:10:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=638) — Besides this, we have had earthly fathers who disciplined us and we respected them.
+- [00:10:45](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=645) — Shall we not much more be subject to the father of spirits and live?
+- [00:10:50](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=650) — For they disciplined us for a short time as it seemed best to them, but he disciplines us for our good that we may share his holiness.
+- [00:11:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=662) — So the pretty obvious point here is that as any good earthly father disciplines his child, how much more would our heavenly father discipline us for our good and his glory.
+- [00:11:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=687) — Now, here's the challenge.
+- [00:11:31](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=691) — Some of us would say we had a good dad, some of us might say we didn't have a good dad, and all sorts of in between.
+- [00:11:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=702) — Some of us may not have really had a dad growing up.
+- [00:11:47](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=707) — Some of us had experiences, in fact, to some degree, I'm pretty sure all of us had experiences that were perhaps not very good.
+- [00:11:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=718) — Some have had experiences, in fact, with their fathers that were horrible, some just had dads who are pretty clueless.
+- [00:12:09](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=729) — So for some of us, even in terms of discipline, we may not know very well by example what appropriate or helpful discipline looks like.
+- [00:12:26](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=746) — But let me respond to those challenges as far as our understanding of Scripture.
+- [00:12:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=755) — Okay.
+- [00:12:36](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=756) — First of all, we must understand that God's design and plan for the family was not for verbal, emotional, or physical abuse.
+- [00:12:52](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=772) — Also, none of what happens in our lives takes God by surprise.
+- [00:13:00](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=780) — The imperfect things, the good things, the bad things, God knows all of these things, and He is ever present.
+- [00:13:12](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=792) — He is with us.
+- [00:13:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=794) — Also know that these experiences that we may have, good, bad, ugly, they're not modern phenomena.
+- [00:13:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=804) — It's not as if that didn't ever happen in the first century.
+- [00:13:28](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=808) — The first century had these same types of occurrences in the family dynamics that existed then that we have today.
+- [00:13:40](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=820) — But for the illustrative or analogous teaching purposes of these relationships, what the Bible's doing is it's tapping into aspects of these relationships that are largely universally recognized and understood.
+- [00:13:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=838) — It uses that very language itself.
+- [00:14:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=842) — And so, even if you didn't, for example, experience proper discipline or have that example before you, we do all generally recognize that good parents do in fact discipline their children.
+- [00:14:19](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=859) — And we do truly know that good parents love and care for their children.
+- [00:14:29](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=869) — And oh, how much more our Heavenly Father, these things for us.
+- [00:14:39](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=879) — And so, friends, even if you carry the sting and the memories and the hardships of the good and the bad and the ugly, and even if you still are working through what to do with all of these things, some of us will take our lives to continue to sort through as we even honor the Lord through these struggles, we can know certain things are wrong, and we can understand that our heavenly father is how much more.
+- [00:15:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=916) — None of our human fathers are perfect, but our heavenly father is perfect.
+- [00:15:22](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=922) — And these examples that Scripture used to teach us all point to our perfectly much more heavenly Father.
+- [00:15:34](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=934) — And we then do all grow ourselves, and even those of us with poorer models may in truth have the difficulties to work through, and we can by God's grace and with his power.
+- [00:15:49](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=949) — God's will is always moving forward.
+- [00:15:53](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=953) — We need not be in bondage to our examples or our past.
+- [00:15:59](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=959) — Now, let me use another example that's more to the point of the psalm that we're looking at today.
+- [00:16:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=966) — The example, the illustration of a child.
+- [00:16:10](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=970) — As a model for faith.
+- [00:16:13](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=973) — And so we've heard this notion of a childlike faith, of a childlike faith, which would mean that in some manner, our faith is to carry some childlike respect or or disposition.
+- [00:16:31](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=991) — But in what way?
+- [00:16:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=993) — In what way?
+- [00:16:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=995) — That's the question we're gonna look at this morning.
+- [00:16:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=998) — And the challenge, though, again, is that in terms of a relationship of a parent and child, we all have different experiences.
+- [00:16:48](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1008) — And today, even you might be a person who would say that you're not really a kid person.
+- [00:16:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1015) — Maybe you're not crazy about kids.
+- [00:16:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1018) — I'm sure you don't hate kids, I'm sure you love kids, but maybe you're just not a kid person.
+- [00:17:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1022) — Maybe you're not the first person in line to volunteer for children's church or the nursery and that sort of thing.
+- [00:17:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1028) — Okay?
+- [00:17:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1028) — You this may come from all sorts of different experiences in your own life and preferences, and you may say how you're wired.
+- [00:17:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1036) — Okay?
+- [00:17:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1036) — But we still have the same general aspects or the same general answers, I should say, that the aspects that the scripture shows using children as examples are the things that I think as we look at this, we all can connect with.
+- [00:17:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1062) — Okay.
+- [00:17:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1063) — Now, at the turn of this year, as Pastor Mike began the series preaching through the book of John, I also began in the occasional times where I have the opportunity and in honor to bring the message to have sort of a mini series.
+- [00:18:05](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1085) — If you remember, I've been kind of skipping a rock across the book of Psalms.
+- [00:18:10](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1090) — We've looked at several psalms, looked at several aspects of the book of Psalms, and today we just continue in that with this short psalm, only three verses.
+- [00:18:20](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1100) — By the way, I hope to soon tackle that longest of Psalms, believe it or not, Psalm 119, and all 176 verses.
+- [00:18:30](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1110) — It might take us all day just to read through it, but but I do want to get there because it's a beautiful, beautiful Psalm.
+- [00:18:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1115) — I think underappreciated.
+- [00:18:36](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1116) — I'm getting off topic here, but it's a very, very rich psalm I want us to look at sometime.
+- [00:18:41](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1121) — Okay.
+- [00:18:41](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1121) — But but by way of review, the Psalms are so rich in reflecting the nature and purposes of God.
+- [00:18:51](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1131) — But they're also very rich in showing us the human experience in these things.
+- [00:18:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1138) — Alright?
+- [00:18:59](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1139) — It's the song book of the Old Testament, and the book of Psalms records expressions that were prayed and proclaimed and sung, and they reflect a great theology in God and this full range of human emotions.
+- [00:19:15](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1155) — Joy, sadness, celebration, defeat, even frustration and anxiety and hope and strength and uncertainty, doubt, confidence, trust, all this and more we find in this marvelous psalter of the Old Testament.
+- [00:19:32](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1172) — It reminds me of 1 Corinthians 10 13 that says there's no temptation that seized you except that which is common to man, which is actually an encouraging thing to us because it helps me to know that I'm not alone, I'm not on an island.
+- [00:19:46](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1186) — My spiritual struggles are those spiritual struggles that are shared by brothers and sisters and humanity.
+- [00:19:52](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1192) — And the things that we see throughout the book of Psalms, this full range of human experience helps me to understand that I'm also not on an island.
+- [00:20:01](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1201) — Martin Luther wrote of the book of Psalms everyone in whatever situation he may be finds in that situation psalms.
+- [00:20:11](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1211) — And words that fit his ease that suit him as if they were put there just for his sake, so that he could not have put it better himself.
+- [00:20:23](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1223) — Now, let's dig into Psalm 131.
+- [00:20:30](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1230) — So we begin with a heading here, a song of ascents of David.
+- [00:20:36](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1236) — And this is part of the text.
+- [00:20:39](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1239) — This is not an editorial title given by those who have put together your Bible.
+- [00:20:47](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1247) — In fact, you may have a separate editorial heading that in different versions are going to be different because those are supplied by the modern editors of your Bible.
+- [00:20:56](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1256) — But this is part of the text, a song of ascent of David.
+- [00:21:01](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1261) — Many of the psalms, you'll recall, have headings, and these headings give us a lot of different pieces of information.
+- [00:21:09](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1269) — Some of them give us information about the circumstances of how or when the psalm was composed.
+- [00:21:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1276) — They give us information oftentimes about the authorship of the psalm.
+- [00:21:20](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1280) — Sometimes they provide clues or hints about the liturgical use of the psalm or instructions or even musical directions.
+- [00:21:31](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1291) — There are terms in there that even today we're not sure what the meanings are.
+- [00:21:37](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1297) — And so in this psalm, we have really two parts to the heading, and I'm really just going to go over this very quickly.
+- [00:21:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1303) — The song of ascents, a song of ascent.
+- [00:21:46](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1306) — Well, there's a subcollection of the Psalms, it's Psalms 120 to 134 that are grouped together, and they all carry this title, Song of Ascent.
+- [00:21:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1318) — Not all of them are of David.
+- [00:22:00](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1320) — He has written a few of them.
+- [00:22:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1322) — But what does this title mean?
+- [00:22:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1326) — There's a couple of possibilities.
+- [00:22:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1328) — Some take song of ascent as a liturgical direction or putting the setting of the recitation of the psalm within the liturgy of their worship, that they would be within the temple ascending the stairs.
+- [00:22:29](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1349) — Alright.
+- [00:22:30](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1350) — But most people actually take it to refer to the pilgrimage to Jerusalem that the Jews would take several times a year for the major feasts.
+- [00:22:44](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1364) — They were all during three major feasts of the year to pilgrimage and all come together in the city of Jerusalem to worship at the temple.
+- [00:22:56](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1376) — Jerusalem sits atop a hill.
+- [00:22:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1378) — Okay, about 2700 feet in elevation.
+- [00:23:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1382) — So no matter which direction you came from, you were going to go uphill to worship.
+- [00:23:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1388) — And so these songs would have been, as they were, as they were traveling in groups, they would be worshiping even as they journeyed toward Jerusalem.
+- [00:23:20](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1400) — And this collection of psalms would be songs that they sang together or recited together and proclaimed together on their journey to the feasts in Jerusalem.
+- [00:23:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1413) — These songs of ascent.
+- [00:23:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1415) — Okay.
+- [00:23:36](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1416) — Now the second part of this title is of David.
+- [00:23:40](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1420) — That's very simple.
+- [00:23:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1422) — It is that David is the author, King David is the author of this song.
+- [00:23:48](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1428) — No additional circumstances or background is given, and it's not necessary.
+- [00:23:52](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1432) — So we have this song of ascents of David.
+- [00:23:59](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1439) — Verse 1.
+- [00:24:03](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1443) — O Lord, my heart is not proud, nor my eyes haughty, nor do I involve myself in great matters or in things too difficult for me.
+- [00:24:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1456) — Alright, the first part of this, O Lord, my heart is not proud, nor my eyes haughty.
+- [00:24:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1464) — Okay, here's how the ESV presents this first portion, this first half of the first verse.
+- [00:24:32](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1472) — Here's how the ESV renders it.
+- [00:24:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1475) — O Lord, my heart is not lifted up, my eyes are not raised too high.
+- [00:24:45](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1485) — Now, both the New American Standard and the ESV are valid, good translations, and who would I be to dispute that?
+- [00:24:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1495) — And I have confidence that they are.
+- [00:24:59](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1499) — But consider some differences here in the NASB, which is in your service sheet, where it has my heart is not proud.
+- [00:25:09](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1509) — The ESB says, my heart is not lifted up.
+- [00:25:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1514) — Where the NASB says, my eyes are not haughty, the ESB says, my eyes are not raised too high.
+- [00:25:25](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1525) — Now, properly understood, both of these renderings convey the same essential idea.
+- [00:25:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1533) — He's talking about his pride and arrogance.
+- [00:25:39](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1539) — But while that idea is fairly clear in the New American Standard Bible, the rendering of the ESV leaves a good bit more room for ambiguity for today's reader.
+- [00:25:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1558) — And so there's an easier path to some unintended interpretations.
+- [00:26:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1566) — Let me explain.
+- [00:26:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1574) — The idea of one's heart being lifted or being lifted up can very much carry a positive connotation, which is not what's meant here.
+- [00:26:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1587) — Okay.
+- [00:26:28](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1588) — Now, admittedly, in the scripture, there are other instances where that phrase does refer to pride.
+- [00:26:34](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1594) — But for example, in Lamentations 341, the prophet says, let us lift up our hearts and hands to God in heaven.
+- [00:26:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1603) — It's not talking about a prideful thing there.
+- [00:26:46](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1606) — Lifting up his hearts in joy and worship of God.
+- [00:26:50](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1610) — In modern English, we tend to think of a lifted up heart as a joyful heart.
+- [00:26:57](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1617) — And a heart that needs lifting up is a heart that's maybe down in the dumps or sad.
+- [00:27:05](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1625) — But here the idea of the lifted up heart is a heart that is prideful, a heart that is proud.
+- [00:27:17](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1637) — Now, on the eyes not raised, my eyes are not raised too high, as the ESV renders it.
+- [00:27:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1647) — Well, having lifted or raised eyes can also be a positive connotation, which is not what's intended in Psalm 131.
+- [00:27:40](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1660) — For example, in Psalm 123, which is another song of ascent, we read, To you I lift up my eyes, O you who are enthroned in the heavens.
+- [00:27:51](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1671) — This is a wonderful thing.
+- [00:27:53](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1673) — In modern English, we'll often say, raise your eyes, look up, as opposed to looking down.
+- [00:28:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1682) — We look up to be encouraged.
+- [00:28:05](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1685) — So from the ESV, this is why I've chosen to refer us this morning to the NESP.
+- [00:28:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1694) — From the ESV, it's not unreasonable that you could take the opening here as saying, O Lord, I am my heart is sad and I am discouraged.
+- [00:28:29](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1709) — Which is which is not what's intended here.
+- [00:28:32](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1712) — What's intended here is that the psalmist is talking about how he has put away his pride and arrogance.
+- [00:28:48](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1728) — Alright, let's keep going.
+- [00:28:49](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1729) — Now, there are some terms here heart, eyes.
+- [00:28:53](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1733) — What do we make of those?
+- [00:28:54](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1734) — What do those really mean?
+- [00:28:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1735) — What are those telling us?
+- [00:28:56](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1736) — Well, we could do a great big word study on these terms, but we need to remember the the what we'll call the literary genre of the Psalms.
+- [00:29:13](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1753) — And what I mean is these are these are poetry.
+- [00:29:18](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1758) — These are poetry, and so we must seek to understand them in terms of the genre that's expressing them, the form of poetry.
+- [00:29:31](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1771) — And if we're not careful, we can go crazy with word studies and miss what's really happening in figurative language.
+- [00:29:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1782) — For example, in Psalm 91, talks about God covering us with feathers and taking refuge in his wings.
+- [00:29:49](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1789) — So to understand that, should I do a word study on feathers and seek to understand the anatomy of wings and the biology related to all of that?
+- [00:29:59](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1799) — Because God has wings?
+- [00:30:01](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1801) — No.
+- [00:30:03](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1803) — So in this case, we have heart and eyes.
+- [00:30:07](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1807) — We're going to see myself, we're going to see soul.
+- [00:30:10](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1810) — All of these are pointing to the person of the psalmist.
+- [00:30:19](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1819) — Symbol.
+- [00:30:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1827) — I don't involve myself in great things.
+- [00:30:31](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1831) — In verse 2, quieting my soul.
+- [00:30:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1833) — These are just talking about who he is, all of who he is.
+- [00:30:40](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1840) — So we have in this first half of verse 1 that when his heart is right, when his mind is right, you might even say, he's not filled with pride or arrogance, or as we're about to see, he's also not filled with delusions of grandeur.
+- [00:30:59](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1859) — Second half of verse 1, nor do I involve myself in great matters.
+- [00:31:04](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1864) — The wording here is I don't go myself after great matters.
+- [00:31:11](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1871) — I don't go after great matters, or in things too difficult for me, or things that are marvelous, or things that are lofty for me.
+- [00:31:22](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1882) — This is just furthering the expression of humility.
+- [00:31:28](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1888) — Humility.
+- [00:31:57](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1917) — Colossians 3 23, we read whatever you do, work.
+- [00:32:03](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1923) — Heartily as for the Lord and not for men.
+- [00:32:10](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1930) — So we're supposed to evaluate honestly our priorities and the motives that these come out of, as guided by Scripture and the Holy Spirit.
+- [00:32:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1944) — So here, the psalmist reflects that he is shunning arrogance and conceit and achievements of grandeur or conquest in order to serve his own ends.
+- [00:32:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1963) — By the way, take comfort that no wild or great adventures are required to honor God.
+- [00:32:56](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1976) — Okay.
+- [00:32:57](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1977) — I think of 1 Thessalonians chapter 4, verses 9 through 12.
+- [00:33:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1982) — He's encouraging the church.
+- [00:33:05](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=1985) — Paul is when he writes, now concerning brotherly love, you have no need for anyone to write to you, for you yourselves have been taught by God to love one another, for that indeed is what you're doing to all the brothers throughout Macedonia.
+- [00:33:20](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2000) — But we urge you, brothers, do this more and more, and aspire to live quietly and to mind your affairs and to work with your hands as we instructed you, so that you may walk properly before outsiders and be dependent on no one.
+- [00:33:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2018) — He's talking about their disposition, their motives, humility.
+- [00:33:47](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2027) — Now verse two, verse two.
+- [00:33:50](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2030) — Surely I have composed and quieted my soul, like a weaned child rests against his mother.
+- [00:33:57](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2037) — My soul is like a weaned child within me.
+- [00:34:01](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2041) — You know, God is regularly seen, he is portrayed, and indeed is our father.
+- [00:34:09](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2049) — But rarely, even figuratively, do we see God illustrated like a mother.
+- [00:34:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2056) — But this is not the only place.
+- [00:34:19](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2059) — For example, in Isaiah chapter 33, the Lord is saying to his people, as one whom his mother comforts, so I will comfort you.
+- [00:34:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2073) — You shall be comforted in Jerusalem.
+- [00:34:39](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2079) — The commentator, Donald Williams, on this Psalm 131, he says this, referring to the illustration of the weaned child.
+- [00:34:52](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2092) — David is not like a baby crying and harassing his mother for her milk.
+- [00:34:57](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2097) — He is like an older child who knows rest and security in the presence of his mother.
+- [00:35:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2102) — Thus his soul is at rest.
+- [00:35:07](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2107) — Here we have rest, here we have trust.
+- [00:35:15](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2115) — I want to put these two verses together, verses one and two.
+- [00:35:20](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2120) — Notice the contrast.
+- [00:35:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2124) — Verse one, not this, verse two, but this.
+- [00:35:29](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2129) — In fact, where it says, surely, the construction there, some of your translations actually insert the word but, but surely, because that's the idea of the construction there, even in the original language.
+- [00:35:41](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2141) — So not this, but this.
+- [00:35:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2143) — Verse one, not pride, not arrogance, verse two, but abiding trust.
+- [00:35:51](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2151) — So verse one, not pride, not arrogance, in other words, humility, and verse two, abiding trust.
+- [00:36:00](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2160) — And so the picture here is of a humble.
+- [00:36:03](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2163) — Trusting child as a model of faith.
+- [00:36:09](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2169) — And from this we get the notion of a childlike faith.
+- [00:36:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2176) — Now let's unpack this a little bit because childlike does not mean in every way like children.
+- [00:36:28](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2188) — Okay.
+- [00:36:30](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2190) — So we might say childlike versus childish.
+- [00:36:34](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2194) — Okay.
+- [00:36:36](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2196) — Childlike versus childish.
+- [00:36:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2198) — I'm not talking about definitive English definitions here.
+- [00:36:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2202) — We're talking about the usage in the discussion and how the scripture gives us this idea of a childlike faith.
+- [00:36:49](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2209) — We're going to contrast with childish.
+- [00:36:51](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2211) — So childlike would be those most innocent and positive qualities of children, where childish would be those qualities we think of as immature, juvenile, self-centered, and inconsiderate of others.
+- [00:37:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2228) — Regarding childish, Proverbs 22 15 tells us folly is bound up in the heart of a child, but the rod of discipline drives it far from him.
+- [00:37:19](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2239) — So children are prone to foolish behavior requiring correction.
+- [00:37:26](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2246) — Prophet Jeremiah in the book of Jeremiah, chapter 4, verse 22.
+- [00:37:31](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2251) — He prophesies, For my people are foolish.
+- [00:37:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2255) — This is these are the words of God, so this is as if God's saying, For my people are foolish, they know me not, they are stupid children.
+- [00:37:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2263) — They have no understanding.
+- [00:38:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2294) — And this Jeremiah compares to them as acting like foolish children.
+- [00:38:20](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2300) — And he asks rhetorically, how are they mature?
+- [00:38:23](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2303) — They're mature and doing evil.
+- [00:38:47](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2327) — Jeremiah was showing that the Israelites were being quote unquote wise in evil.
+- [00:38:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2335) — But Paul, in this section in 1 Corinthians, he has been rebuking the church in Corinth for the disorder and chaos that was occurring in their assemblies that was arising out of selfishness and selfishness and selfishness.
+- [00:39:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2354) — And Paul is telling them stop being child-ish and immature.
+- [00:39:20](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2360) — He's telling them, grow up, be mature in your thinking.
+- [00:39:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2367) — So when we think of a person acting childishly, especially if we think of an adult acting childishly, which we all can fall into this, we think of someone who's impulsive, who exercises no restraint, who's reckless, who's governed by emotion, who is someone who is trusting only or primarily in their own ways, their own desires, their own thoughts.
+- [00:40:01](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2401) — And we recognize
+- [00:40:03](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2403) — When we're right minded that this is not good, it's in fact it's not only unflattering, but it's dishonoring to God.
+- [00:40:12](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2412) — It's selfish, it's inconsiderate, it's hurtful to others, and it's sinful.
+- [00:40:17](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2417) — So, folks, when Christ holds up a child as an example of genuine godly faith, these are obviously not the traits that Christ is referring to.
+- [00:40:34](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2434) — So these are childishness.
+- [00:40:37](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2437) — So, what would be child like?
+- [00:40:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2442) — Well, we've seen this actually very beautiful picture here in Psalm 131.
+- [00:40:49](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2449) — The child that rests and trusts, child that has security.
+- [00:40:59](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2459) — You know, my daughter Josie, and I let her know that I would share this.
+- [00:41:09](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2469) — When she was around, she was a very little girl.
+- [00:41:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2474) — She was around three or four years old.
+- [00:41:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2476) — I remember this because it happened frequently.
+- [00:41:21](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2481) — We would be whether out maybe at church or sometimes even at home with people over.
+- [00:41:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2487) — If I'm sitting in a chair, talking to people, and small Josie, frequently she would walk up, and she wouldn't interrupt.
+- [00:41:41](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2501) — She wouldn't start talking to me even.
+- [00:41:44](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2504) — She would just walk up and begin to climb up into my lap.
+- [00:41:49](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2509) — Okay.
+- [00:41:50](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2510) — Now, some parents might not like that, might teach their children, but I loved it.
+- [00:41:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2515) — Okay.
+- [00:41:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2515) — And it wouldn't, we would, I we would just keep our conversation going.
+- [00:41:59](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2519) — I would help her up into my lap.
+- [00:42:01](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2521) — She would sit there, and she still wouldn't talk.
+- [00:42:05](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2525) — In fact, usually her next move was to grab one of my arms and pull it around her.
+- [00:42:15](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2535) — That's the picture.
+- [00:42:18](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2538) — That's the beautiful picture of the child's trust and security in the Lord.
+- [00:42:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2544) — Of course, then she had to go and grow up.
+- [00:42:29](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2549) — In a childlike faith, no, there's no vanity that's there.
+- [00:42:34](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2554) — They're not worried about their reputation or their image.
+- [00:42:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2563) — There is a humility in knowing that their parent is bigger and stronger and in charge.
+- [00:42:55](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2575) — There's an account that's recorded in all three of the synoptic gospels, Matthew, Mark, and Luke, and I'll share it from Mark chapter 10.
+- [00:43:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2586) — Jesus and his disciples were out and about, and it records that they, the they here is the crowd.
+- [00:43:13](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2593) — They were bringing children to him that he might touch them, and the disciples rebuked them.
+- [00:43:19](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2599) — But when Jesus saw it, he was indignant and said to them, Let the children come to me.
+- [00:43:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2604) — Do not hinder them, for to such, so such is children, to such belongs the kingdom of God.
+- [00:43:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2613) — Truly I say to you whoever does not receive the kingdom of God like a child shall not enter it.
+- [00:43:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2623) — Now Jesus also holds a child or child's disposition as an example in a different way a little bit later in his ministry.
+- [00:43:52](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2632) — Matthew 18, verses 1 through 4, it records, at that time the disciples came to Jesus saying, Who is the greatest in the kingdom of heaven?
+- [00:44:03](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2643) — And calling to him a child, he put him in the midst of them and said, Truly I say to you, unless you turn and become like children, you will never enter the kingdom of heaven.
+- [00:44:17](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2657) — Whoever humbles himself like this child is the greatest in the kingdom of heaven.
+- [00:44:23](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2663) — So through and through, we see these two principal traits humility and trust.
+- [00:44:35](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2675) — We see this in Psalm 131, verse 1, humility, verse 2, trust.
+- [00:44:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2682) — We see a satisfied and contented humility in verse 1 versus pride versus pride.
+- [00:44:51](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2691) — In Psalm 84, 10, we read, for a day in your courts is better than a thousand elsewhere.
+- [00:44:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2698) — I would rather be a doorkeeper in the house of my God than dwell in the tents of wickedness.
+- [00:45:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2708) — Satisfied and contented humility.
+- [00:45:12](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2712) — And then we see in verse 2 abiding and yielding trust.
+- [00:45:19](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2719) — Abiding and yielding trust.
+- [00:45:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2724) — Not trust in himself, not trust in the world, not trust in his friends, trust in the Lord.
+- [00:45:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2733) — We've all heard and know you may have had a memory verse of Proverbs 3, 5, and 6.
+- [00:45:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2738) — Trust in the Lord with all your heart, and do not lean on your understanding.
+- [00:45:45](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2745) — In all your ways, acknowledge him, and he will make straight your paths.
+- [00:45:53](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2753) — Now in our Psalm, there's one more verse to go.
+- [00:45:56](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2756) — Verse 3.
+- [00:45:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2758) — O Israel, hope in the Lord from this time forth and forever.
+- [00:46:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2766) — This is an interesting shift.
+- [00:46:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2768) — Verses 1 and 2 were deeply personal, and now all of a sudden were corporate.
+- [00:46:16](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2776) — This is a prayer here for the people of God.
+- [00:46:23](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2783) — And so the psalmist is now thinking beyond himself.
+- [00:46:29](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2789) — And so we understand that the expressions of verses 1 and 2, these are not just one off personal expressions of David.
+- [00:46:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2798) — They're not just random thoughts of David.
+- [00:46:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2802) — This is this is exemplary for the people of God.
+- [00:46:45](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2805) — And by the way, we understand this is inspired.
+- [00:46:51](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2811) — So verse 3 ties all of this in regard to the personal expression of verses 1 and 2.
+- [00:46:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2818) — He ties this to the corporate people of God.
+- [00:47:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2822) — This is the calling for them.
+- [00:47:04](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2824) — This is a song for them.
+- [00:47:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2826) — This is a truth for them.
+- [00:47:09](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2829) — For the people of God, the people of God, for us.
+- [00:47:15](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2835) — And he makes general plea to God's people to place in light of all of this their present and eternal hope in Yahweh the Lord.
+- [00:47:36](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2856) — Well, in conclusion, as we
+- [00:47:45](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2865) — Go through our days and our seasons, we still strive to connect this notion of a childlike faith to our very grown-up lives and everything we involve ourselves in daily.
+- [00:48:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2882) — And of course, we need the Lord's help to do this.
+- [00:48:07](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2887) — But brothers and sisters, it begins with the truth.
+- [00:48:10](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2890) — It begins with God's light.
+- [00:48:12](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2892) — It begins with our mindset and our perspective of this humility and this trust in the Lord.
+- [00:48:22](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2902) — Core beneath all these other things that are added on in our lives.
+- [00:48:30](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2910) — We must be in the word of God.
+- [00:48:33](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2913) — We must stay in the word of God to do this.
+- [00:48:36](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2916) — We must walk in the Spirit.
+- [00:48:38](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2918) — We must practice God's presence.
+- [00:48:42](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2922) — We must continually ask God for wisdom and help and strength.
+- [00:48:48](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2928) — And brothers and sisters, we must be connected with the body of Christ and serve the kingdom and seek it foremost.
+- [00:48:58](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2938) — The Holman Old Testament commentary on Psalm 131 says this for us.
+- [00:49:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2948) — The more a believer matures spiritually, the more childlike his faith will become.
+- [00:49:13](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2953) — Did you hear that?
+- [00:49:15](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2955) — The more a believer matures spiritually, the more childlike his faith will become.
+- [00:49:23](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2963) — Let's pray.
+- [00:49:28](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2968) — Lord God.
+- [00:49:34](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2974) — Oh, that we could just have this all the time.
+- [00:49:43](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2983) — But we have so many other things that vie for our attention and our priorities.
+- [00:49:56](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=2996) — Lord, we need your help.
+- [00:50:00](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3000) — Oh, that we could have this beautiful picture so real in our lives, Lord.
+- [00:50:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3008) — And we can strive for this, Lord.
+- [00:50:13](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3013) — We strive for this.
+- [00:50:14](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3014) — Help us to not have prideful hearts or haughty eyes.
+- [00:50:27](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3027) — To not be motivated by ambitions of conquest, to build our own kingdoms, but to love you more, to trust you more, to lean into you as our Heavenly Father, as our Lord, as our holy God.
+- [00:51:00](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3060) — We praise you today.
+- [00:51:02](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3062) — We love you.
+- [00:51:04](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3064) — We love you.
+- [00:51:06](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3066) — We pray this in Jesus' name.
+- [00:51:07](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3067) — Amen.
+- [00:51:08](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3068) — Amen.
+- [00:51:10](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3070) — 1 John 228.
+- [00:51:13](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3073) — John writes, and now, little children, abide in him so that when he appears we may have confidence and not shrink from him in shame at his coming.
+- [00:51:24](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3084) — Amen.
+- [00:51:25](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3085) — Amen.
+- [00:51:26](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3086) — God bless you.
+- [00:51:26](https://www.youtube.com/watch?v=9O4eVeqsBWw&t=3086) — You are dismissed.

@@ -1,0 +1,466 @@
+---
+title: "Messiah, Priestly King"
+passage: "Psalm 110"
+youtube: "https://www.youtube.com/watch?v=i2ms2tgmcuo"
+speaker: "Rob Tompkins"
+date: 2024-06-23
+church: "Sardis Baptist Church"
+---
+
+# Messiah, Priestly King
+
+[Watch on YouTube](https://www.youtube.com/watch?v=i2ms2tgmcuo)
+
+**Passage:** Psalm 110
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=0) — Old law was never a fully sufficient system.
+- [00:00:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=4) — The sacrifices were a stand-in for Christ.
+- [00:00:11](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=11) — Okay, we are this morning going to continue in my little staggered miniseries, if you will, as we look through some selected psalms together.
+- [00:00:24](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=24) — Grateful to be here to do that.
+- [00:00:26](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=26) — Go ahead and grab your hymnal and turn to Psalm number 10.
+- [00:00:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=32) — Psalm 10.
+- [00:00:35](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=35) — Did I say hymnal?
+- [00:00:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=38) — Well, Psalm 110 might is probably within that hymnal somewhere.
+- [00:00:48](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=48) — Okay, do what you do.
+- [00:00:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=51) — Good morning, church.
+- [00:00:56](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=56) — Psalm 110.
+- [00:00:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=57) — I'm just going to begin by reading this messianic psalm this morning.
+- [00:01:03](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=63) — Psalm 110, a psalm of David.
+- [00:01:06](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=66) — The Lord says to my Lord, sit at my right hand until I make your enemies your footstool.
+- [00:01:13](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=73) — The Lord sends forth from Zion your mighty scepter.
+- [00:01:17](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=77) — Rule in the midst of your enemies.
+- [00:01:19](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=79) — Your people will offer themselves freely on the day of your power in holy garments.
+- [00:01:25](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=85) — From the womb of the morning, the dew of your youth will be yours.
+- [00:01:30](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=90) — The Lord has sworn and will not change his mind.
+- [00:01:33](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=93) — You are a priest forever after the order of Melchizedek.
+- [00:01:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=98) — The Lord is at your right hand.
+- [00:01:55](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=115) — Therefore, he will lift up his head.
+- [00:01:59](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=119) — Let's pray.
+- [00:02:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=121) — Lord God, once again, as we've already just given you great thanks to be able to be here.
+- [00:02:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=129) — We thank you again that we're here together, Lord, that we've been able to sing and worship together, Lord, and just for the fellowship that we have.
+- [00:02:19](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=139) — I thank you for this church body, this church family, Lord God, all that you're doing among us in each of us.
+- [00:02:28](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=148) — We praise you, we thank you.
+- [00:02:30](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=150) — We know that you're always with us, and so we praise you.
+- [00:02:33](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=153) — And as we as we look into this glorious Psalm, Lord, we pray for the help of your Holy Spirit and for your purposes indeed to prevail, Lord God.
+- [00:02:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=165) — We love you and praise you in Jesus' name.
+- [00:02:47](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=167) — We pray.
+- [00:02:48](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=168) — Amen.
+- [00:02:50](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=170) — Well, before we jump verse by verse into our text, I'd like us to consider the subject of Messiah.
+- [00:03:02](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=182) — So Psalm 110 is what we would call a messianic psalm.
+- [00:03:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=188) — And so messianic psalms would be those psalms which contain maybe only in a verse or two, or maybe more of the bulk of the entirety of the psalm, references to the prophesied Messiah.
+- [00:03:26](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=206) — It may be illusions, foreshadows, or even some more very direct scripture instructing about the Messiah who would be to come.
+- [00:03:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=217) — Now, we hear this term a lot in our churches and Bible studies, the term Messiah.
+- [00:03:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=225) — And as followers of Jesus Christ, we understand that this biblically speaking is referring to our Lord Jesus.
+- [00:03:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=237) — In fact, the word
+- [00:04:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=240) — Christ, as many of you I'm sure know, is simply the Greek term for Messiah or chosen one, or most literally, really the anointed one.
+- [00:04:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=255) — Even in our times today, the term is often used in a secular sense simply to mean a savior type of a figure.
+- [00:04:28](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=268) — A lot of times you might hear it used in a bit of a derogatory way of somebody who that those around him see him as a sort of self-endowed Messiah, like having a Messiah complex.
+- [00:04:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=284) — That's usually not a compliment.
+- [00:04:47](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=287) — Okay, someone who would who sees themselves as maybe some type of a savior of a group.
+- [00:04:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=294) — Okay, but the term Messiah does indeed originate with our Old Testament scriptures.
+- [00:05:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=301) — Okay.
+- [00:05:02](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=302) — The Hebrew term is Messiah, and it literally does mean anointed one.
+- [00:05:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=309) — And so in the Old Testament, the priests and the kings and even the prophets were viewed as being anointed by God.
+- [00:05:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=320) — And that anointing would signify the ministry of God's Spirit to guide or even at times fill that individual.
+- [00:05:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=329) — Maybe at least for a time.
+- [00:05:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=331) — Kings and priests were symbolically anointed with oil, while important prophets were simply understood to have been anointed by God.
+- [00:05:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=344) — Now there never really fully came about among the Jews a unified comprehensive theology of Messiah.
+- [00:06:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=360) — There were always views and thoughts and understandings and realizations and recognition of a coming Messiah.
+- [00:06:10](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=370) — But it was it was never, I suppose, uh set down in a the in a deeply or formalized theological way that would really unified the Jews in their understanding of this.
+- [00:06:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=382) — There was, again, there was always a certain hope and an expectation that their Messiah would in God's timing come.
+- [00:06:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=392) — And it was based on a multitude of scriptures that showed this.
+- [00:07:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=440) — God's plan for his people's deliverer would be further developed with the coming of the Davidic covenant.
+- [00:07:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=449) — In passages such as, and there are many, many more, but even in 2 Samuel 7:12, I will raise up your offspring after you, David, who shall come from your body, and I will establish his kingdom.
+- [00:07:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=464) — Later prophets, many times over picked up on all of this in passages such as Jeremiah 23 and verse 5.
+- [00:07:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=472) — See the days are coming, an oracle of the Lord, when I will raise up a righteous branch for David, as king he
+- [00:08:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=480) — He shall reign and govern wisely.
+- [00:08:02](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=482) — He shall do what is just and right in the land.
+- [00:08:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=485) — In his days, Judah shall be saved, and Israel shall dwell in security.
+- [00:08:12](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=492) — The prophet Hosea writes, for the Israelites will remain many days without king or prince, without sacrifice or sacred pillar, without ephod or household gods.
+- [00:08:27](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=507) — Afterward, the Israelites will turn back and seek the Lord their God and David their king.
+- [00:08:33](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=513) — Now, this is written after the death of the person of King David.
+- [00:08:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=517) — So this is of the line of David.
+- [00:08:39](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=519) — He continues, they will come trembling to the Lord and to his bounty in the last days.
+- [00:08:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=526) — So the expectation was that the Messiah would be some type of transcendent figure, endowed with power and wisdom from God.
+- [00:08:59](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=539) — We see him identified in the book of Daniel as the Son of Man.
+- [00:09:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=545) — And he would also function as a prophet, per Deuteronomy chapter 18, verses 15 to 18.
+- [00:09:11](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=551) — Peter made that direct connection in the third chapter of Acts, the Apostle Peter, and he wrote of the expectation of the Messiah as the prophet, the prophet.
+- [00:09:23](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=563) — And it's evident that they were awaiting the prophet.
+- [00:09:27](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=567) — We see citations such as in John chapter 6, verse 14.
+- [00:09:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=572) — Now, when the people saw the miraculous sign that Jesus performed, they began to say to one another, this is certainly the prophet who is coming to the world.
+- [00:09:47](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=587) — By the time Jesus came, messianic hope, in fact, historically speaking, was very strong.
+- [00:09:56](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=596) — But they had also glossed over and really ignored some of the aspects of the Messiah that reflected his suffering.
+- [00:10:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=605) — Again, all the way back to the Genesis 3 promise, where the seed of the serpent would strike his heel.
+- [00:10:14](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=614) — And the remarkable chapters in Isaiah 52 and 53 that vividly describe the suffering of the coming Messiah.
+- [00:10:25](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=625) — See it in the Messiah, the Messianic Psalm 22 and Daniel chapter 9, Zechariah 12, other places.
+- [00:10:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=632) — The Jews, you see, they rightly hoped for their promised Messiah.
+- [00:10:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=638) — He was the hope of Israel.
+- [00:10:41](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=641) — He was to be the deliverer that God was providing to save his people.
+- [00:10:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=646) — However, by Jesus' time, the picture of the Messiah that they watched for had become a distorted one.
+- [00:10:56](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=656) — Simply a political or military figure who would lead to the overthrow of their Roman occupiers and restore the glory of Israel back to when it had such glory under their ancient exalted king David.
+- [00:11:13](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=673) — And so, while the Jews of Jesus' day had corrupted expectations, still absolutely the scriptures pointed to, and they prophesied about the Messiah who would deliver his people.
+- [00:12:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=720) — Passages like these we've mentioned, but also many more, such as the Messianic Psalms, they not only predict and promise the Messiah to come, but they also give us valuable insights about the Messiah and God's purposes ultimately in the Christ's ministry unto the gospel and the new covenant.
+- [00:12:28](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=748) — In the Gospels, Jesus asked the religious leaders what they thought of the Messiah, and particularly about his lineage.
+- [00:12:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=758) — It was not a difficult question for them, as Jesus posed it.
+- [00:12:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=762) — And to his question, they replied that the Messiah was to be a descendant of David.
+- [00:12:47](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=767) — They understood this.
+- [00:13:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=784) — And he referred to the 110th Psalm.
+- [00:13:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=789) — On the day of Pentecost in Acts chapter 2, Peter would also cite this psalm in reference to Jesus as the Christ.
+- [00:13:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=800) — And the author of the book of Hebrews, as we're going to see in a few minutes, provides a truly marvelous and critically important commentary on the psalm.
+- [00:13:34](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=814) — So that being said, let's look at our text.
+- [00:13:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=822) — So it begins with the superscription, a psalm of David.
+- [00:13:48](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=828) — There are many psalms with that superscription.
+- [00:13:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=831) — And we've spoken already when I've given the previous messages about the psalms, about the fact that the superscription is indeed a part of the Hebrew text.
+- [00:14:02](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=842) — Now, mind you, once again, because I do think it's important, in even my printed Bible right here, there are there are two headings.
+- [00:14:11](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=851) — One of them is editorial by the people who put together this ESV version.
+- [00:14:19](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=859) — Mine says at the very top heading, sit at my right hand.
+- [00:14:24](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=864) — That is not part of the biblical text.
+- [00:14:27](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=867) — That's just an added heading, try trying to be helpful.
+- [00:14:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=872) — As you see the subheadings, even all through, all through the New Testament.
+- [00:14:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=877) — This is a subheading here.
+- [00:14:39](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=879) — But the superscription, the biblical superscription, a psalm of David is given here.
+- [00:14:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=885) — These superscriptions give some varying types of information about maybe the song and the rhythmic meter and oftentimes the setting of the psalm, some of the circumstances surrounded the composition of the psalm.
+- [00:15:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=900) — Here's simply a psalm of David.
+- [00:15:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=905) — And so we understand that this would have been composed by David.
+- [00:15:12](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=912) — Again, many psalms have that superscription.
+- [00:15:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=915) — In this particular case, the identification of the author of this psalm is crucial to understanding the psalm.
+- [00:15:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=929) — And we'll see it right when we look closer at verse one.
+- [00:15:33](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=933) — The authorship of this song is critical.
+- [00:15:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=938) — Okay, so let's go right to verse one.
+- [00:15:41](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=941) — The Lord says to my Lord, sit at my right hand until I make your enemies your footstool.
+- [00:15:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=949) — Right away.
+- [00:15:50](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=950) — This is the significance that we're presented with about the authorship.
+- [00:15:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=954) — So we have the Lord, and in your version, probably the Lord, the
+- [00:16:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=960) — First occurrence of the word Lord is in all upper caps, signifying that in the Hebrew it's referencing Yahweh.
+- [00:16:10](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=970) — Okay, the personal covenant name of God.
+- [00:16:14](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=974) — Then where it says, says to my Lord, your version will not have that in all upper caps, because that is referring to something or someone else.
+- [00:16:30](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=990) — So the the Lord, so the Lord God says to my Lord, that my, that first person possessive pronoun, that is the Lord of the author, the Lord of the Psalms author.
+- [00:16:48](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1008) — He's saying to his Lord, now Lord can be taken in in many ways respectfully, and in fact, if this psalm is not composed by, if it were not have been composed by David, this would be a reference.
+- [00:17:12](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1032) — The Lord said to my Lord, okay, the um the theme of the blessing of the king and and God's um rule of his people through his king is very significant and important in the book of Psalms.
+- [00:17:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1052) — If if we do not understand this to be composed by David, then we would assume that that is a reference.
+- [00:17:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1058) — The Lord says to my Lord, the king, sit at my right hand until I make your enemies your footstool.
+- [00:17:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1065) — But if indeed it is composed by David, and it is, that complicates the meaning of this verse a little bit.
+- [00:17:55](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1075) — Who would David be referring to?
+- [00:17:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1077) — And this is of course what Jesus picks up on in his discourse with the religious leaders.
+- [00:18:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1085) — So the Lord says to my Lord, so it's understood to be someone in the Davidic line, but someone who apparently out ranks David, because David is calling him his Lord.
+- [00:18:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1102) — This is this is a messianic psalm.
+- [00:18:24](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1104) — This is the Messiah, and Jesus is pointing out to the religio the religious leaders that David would not normally be calling one of his descendants who is fulfilling the promise made to him as his Lord.
+- [00:18:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1126) — This is a figure that that outranks David, that transcends, that supersedes David.
+- [00:18:58](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1138) — Um the verses of Jesus' interchange with the religious leaders.
+- [00:19:02](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1142) — In Matthew 22, verses 41 through 46, Jesus will affirm David as the author, but he also brings out this further significance.
+- [00:19:10](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1150) — Here's it reads, now while the Pharisees were gathered together, Jesus asked them a question, saying, What do you think about the Christ?
+- [00:19:18](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1158) — That's the Messiah.
+- [00:19:19](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1159) — Whose son is he?
+- [00:19:21](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1161) — They said to him, the son of David.
+- [00:19:23](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1163) — He said to them, how is it then that David in the Spirit calls him Lord?
+- [00:19:30](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1170) — By the way, he's saying David didn't make a mistake.
+- [00:19:35](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1175) — Saying, verse 44 here, the Lord said to my Lord, sit at my right hand until I put your enemies under your feet.
+- [00:19:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1182) — If David then calls him Lord, how is he his son?
+- [00:19:48](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1188) — And no one was able to answer him a word, nor from that day did anyone dare to ask him any more questions.
+- [00:19:56](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1196) — So again, the Messiah was to be from the line of David.
+- [00:20:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1201) — But David is calling this descendant of his Lord.
+- [00:20:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1204) — So the Messiah is someone of a higher position than David, a sovereign who is superior to David.
+- [00:20:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1215) — We see Jesus is going to be identifying here.
+- [00:20:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1220) — Jesus, the Son of God.
+- [00:20:23](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1223) — God, the Son, Jesus, who is in fact descended from Judah of the line of David.
+- [00:20:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1229) — Jesus is descended from David.
+- [00:20:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1231) — Jesus is the God man, who in fact transcends even King David.
+- [00:20:40](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1240) — Now, furthermore, in this verse, we have the Messiah to be seated at the right hand of God the Father.
+- [00:20:48](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1248) — This would have been known as the place of honor beside a sovereign.
+- [00:20:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1254) — David is David is never said to be sitting at God's right hand.
+- [00:21:12](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1272) — Angels are never even said to be sitting at God's right hand.
+- [00:21:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1275) — In Hebrews chapter 1, verse 13, we read, and to which of the angels has he ever said, sit at my right hand until I make your enemies a footstool for your feet.
+- [00:21:27](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1287) — There are a multitude of references of Jesus sitting at the right hand of God.
+- [00:21:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1297) — I want to highlight just a couple.
+- [00:21:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1306) — We read, but Jesus remains silent, and the high priest said to him, I adjure you by the living God, tell us if you are the Christ, the Son of God.
+- [00:21:56](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1316) — Jesus said to him, You have said so, but I tell you from now on, you will see the Son of Man seated at the right hand of power and coming on the clouds of heaven.
+- [00:22:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1329) — Then the high priest tore his robes and said, He has uttered blasphemy.
+- [00:22:14](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1334) — What further witnesses do we need?
+- [00:22:18](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1338) — The religious leaders, they knew that Jesus was and were waiting for him to speak, that he was identifying himself as the Messiah, and that he was also identifying himself as divine.
+- [00:22:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1351) — In Romans 8 34, we read of Jesus, Jesus' intercession for us from his place at the Father's right hand.
+- [00:22:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1362) — We read, who is to condemn Christ Jesus is the one who died more than that who was raised, who is at the right hand of God, who indeed is interceding for us.
+- [00:22:53](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1373) — By the way, intercession, is that a kingly duty?
+- [00:22:58](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1378) — Is that a kingly prerogative?
+- [00:23:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1381) — No, it is a priestly duty and a priestly prerogative.
+- [00:23:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1389) — In Ephesians chapter 1, verses 19 and 20, we read, and what is the immeasurable greatness of his power toward us who believe according to the working of his great might that he worked in Christ when he raised him from the dead and seated him at his right hand in the heavenly places until I make your enemies your footstool.
+- [00:23:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1418) — The latter part of Psalm 110, verse 1 reads.
+- [00:23:43](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1423) — So ancient kings were often portrayed as resting their feet upon their defeated enemies.
+- [00:23:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1432) — It shows the submission of their enemies.
+- [00:23:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1434) — It shows the lower status of their enemies, and it shows the
+- [00:24:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1440) — The position of strength and dominance of the victor king.
+- [00:24:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1448) — Okay, in Hebrews chapter 10, verses 12 and 13, but when Christ had offered for all time a single sacrifice for sins, he sat down at the right hand of God, waiting from that time until his enemies should be made a footstool for his feet.
+- [00:24:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1469) — Now that verse I just read, I'm going to reread it.
+- [00:24:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1489) — I'm going to read those verses again.
+- [00:24:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1491) — Hebrews 10, 12, and 13.
+- [00:24:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1492) — But when Christ had offered for all time a single sacrifice for sins, that's the duty of the priest, he sat down at the right hand of God, waiting from that time until his enemies should be made a footstool for his feet.
+- [00:25:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1509) — That would not be a description of a priest.
+- [00:25:12](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1512) — That would be a description of a conquering king.
+- [00:25:18](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1518) — Okay, let's look at verse 2.
+- [00:25:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1520) — Verse 2, Psalm 110, verse 2.
+- [00:25:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1522) — The Lord sends forth from Zion your mighty scepter, rule in the midst of your enemies.
+- [00:25:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1529) — So here from the city of God, from Zion, the city of God, comes the Messiah's scepter.
+- [00:25:39](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1539) — This is the king's instrument.
+- [00:25:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1542) — This deliverer, then, this Messiah is a mighty king who possesses authority from heaven, from Zion.
+- [00:25:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1551) — So not only will his enemies fail to defeat him, not only will he stand up to his enemies, but when it says, rule in the midst of your enemies, this is conquest.
+- [00:26:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1565) — This is conquest.
+- [00:26:06](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1566) — In other words, the defeat of all of his enemies who cannot stand against him.
+- [00:26:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1575) — Now, verse 3.
+- [00:26:17](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1577) — Verse 3 is considered one of the more obscure verses as far as the task of translating in the whole book of Psalms.
+- [00:26:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1589) — Okay.
+- [00:26:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1591) — Your people will offer themselves freely on the day of your power in holy garments.
+- [00:26:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1598) — From the womb of the morning, the dew of your youth will be yours.
+- [00:26:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1604) — So look at that.
+- [00:26:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1605) — Your people will offer themselves freely.
+- [00:26:47](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1607) — Literally, your people will be free will offerings.
+- [00:26:53](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1613) — On the day of your power, or the day of your army, or on the day you lead your forces in holy garments or holy array, it could be translated on the holy mountain or in the splendor of holiness.
+- [00:27:12](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1632) — From the womb of the morning, the dew of your youth will be yours, or the youth are to you as the dew.
+- [00:27:27](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1647) — Waiting through all of those conveys, does indeed convey to us certain ideas.
+- [00:27:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1657) — Okay.
+- [00:27:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1658) — We have, and if you keep your eye and you trace along the verses here, we have as the king leads his army to battle, that he possesses the unwavering, freely offered loyalty of his people.
+- [00:27:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1674) — The voluntary, freely offered, unwavering loyalty of his people, who themselves
+- [00:28:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1680) — Have been clothed with holiness, a holiness that has been imputed to them.
+- [00:28:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1688) — Okay.
+- [00:28:12](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1692) — And from the very dawn itself, from the crack of dawn, from the very beginning, the young men are eager to wage battle on his behalf.
+- [00:28:25](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1705) — Saying to the Messiah, your able, strong, ready servants are always in a mode to stand for and fight for their king.
+- [00:28:40](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1720) — Okay.
+- [00:28:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1722) — Then we come, and we will spend probably our most time this morning on verse 4.
+- [00:28:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1729) — We come to what would have been, actually, verse 4 is somewhat of an unexpected expression, and yet it turns out to carry enormous weight of significance about God's revelation of his kingdom as well as the Messiah.
+- [00:29:06](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1746) — The Lord has sworn and will not change his mind.
+- [00:29:10](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1750) — You are a priest forever after the order of Melchizedek.
+- [00:29:13](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1753) — So, Messiah as king, savior, warrior, and prophet.
+- [00:29:18](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1758) — These were the most commonly understood aspects of the Messiah, and those that were that were clearly latched onto by God's people.
+- [00:29:28](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1768) — But this verse introduces something else, something that the New Testament writer of Hebrews is going to unpack for all of its gargantuan significance.
+- [00:29:39](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1779) — And that is that the Messiah would be a priest king.
+- [00:29:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1785) — The Messiah would be a priest king.
+- [00:29:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1789) — So we're going to return to that in about two minutes.
+- [00:29:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1792) — We're going to go ahead and read the last three verses here of Psalm 110.
+- [00:29:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1797) — The Lord is at your right hand.
+- [00:30:13](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1813) — Now, one of the things that's unexpected about the structure of the psalm is verse 1 right away highlights his kingship.
+- [00:30:25](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1825) — And then two and three continue to expound on that.
+- [00:30:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1829) — Verse 4 is highlighting something about his priesthood, and we might expect the verses that follow to sort of commentate or expound on that aspect of the Messiah.
+- [00:30:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1842) — But that's not what happens.
+- [00:30:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1844) — He returns right to talking about his kingship.
+- [00:30:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1852) — The Lord is at your right hand.
+- [00:30:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1857) — So we we had.
+- [00:31:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1917) — You are a priest forever after the order of Melchizedek.
+- [00:32:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1921) — The you is still referring to the Messiah, David's Lord.
+- [00:32:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1928) — The Messiah is a priest, and he is one in the order of Melchizedek.
+- [00:32:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1935) — Now, before we get to Melchizedek, this is already very curious because when David wrote this, the offices of priest and king did not mix.
+- [00:32:36](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1956) — David would have been well aware of this.
+- [00:32:41](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1961) — The priestly offices and duties were the domain of the Levites, and those Levites who were not descended from Aaron specifically were only priestly assistants, even though it was all considered the Levitical priesthood.
+- [00:32:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1974) — Those who were designated as full official priests were to have been the Levites of Aaronic descent, descended from Aaron.
+- [00:33:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=1985) — And there was a major historical incident that vividly illustrates this, which would have been well known to the Israelites and David, which was when David's predecessor King Saul, recorded in 1 Samuel chapter 13, he took upon himself, King Saul took upon himself to offer burnt offerings to the Lord in a direct violation of the prohibition of non-priests to do that.
+- [00:33:35](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2015) — The result was that God rejected Saul as his king.
+- [00:33:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2024) — But here, after in Psalm 110, after highlighting his kingly attributes, God proclaims that the Messiah is also in fact a priest.
+- [00:33:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2037) — A priest intercedes.
+- [00:34:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2071) — Never again even referred to outside of this Psalm.
+- [00:34:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2078) — So, if you have your Bible, go ahead and turn to Genesis chapter 14.
+- [00:34:43](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2083) — Turn to Genesis chapter 14.
+- [00:34:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2091) — Genesis 14, I'm going to read verses 17 to 20.
+- [00:35:03](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2103) — After his return, the his there, well, we'll see.
+- [00:35:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2108) — It identifies him.
+- [00:35:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2109) — After his return from the defeat of Kedar Laomer and the kings who were with him.
+- [00:35:16](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2116) — The king of Sodom went out to meet him at the valley of Shava, that is the king's valley.
+- [00:35:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2122) — And Melchizedek, king of Salem, brought out bread and wine.
+- [00:35:26](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2126) — He was a priest of God most high.
+- [00:35:28](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2128) — And he blessed him and said, Blessed be Abram by God most high, a possessor of heaven and earth, and blessed be God most high, who has delivered your enemies into your hand.
+- [00:35:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2145) — And Abram gave him a tenth of everything.
+- [00:35:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2149) — So the his and the hymn is Abram.
+- [00:35:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2152) — Melchizedek goes out to meet Abram.
+- [00:35:58](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2158) — So that's it.
+- [00:36:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2161) — That's the whole parcel of Melchizedek.
+- [00:36:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2168) — Now here's the broader context.
+- [00:36:12](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2172) — You can read it, but I'm going to round it out for you.
+- [00:36:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2175) — Genesis 14 records a regional conflict between several local kings.
+- [00:36:21](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2181) — These were not the major kings of large nations, but more like governors over smaller provinces.
+- [00:36:30](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2190) — So there's a coalition of four kings led by Kedar Laomer, who fought against five kings, who included the kings of Sodom and Gomorrah.
+- [00:36:41](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2201) — Now, this is before God's judgment on Sodom and Gomorrah.
+- [00:36:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2205) — Now the kings of Sodom and Gomorrah were defeated by Kador Laomer.
+- [00:36:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2211) — And in the process, Lot is taken captive and carried away.
+- [00:36:56](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2216) — And so this is how Abraham, who is actually still Abram at this point.
+- [00:37:02](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2222) — This is how Abram becomes involved.
+- [00:37:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2225) — Because prior to this, he did not have involvement in these wars that were being waged.
+- [00:37:13](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2233) — So news then comes to Abram that Lot has been taken captive.
+- [00:37:19](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2239) — Lot is Abram's nephew.
+- [00:37:21](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2241) — And so Abram gathered his 318 trained men.
+- [00:37:26](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2246) — Now these would not be probably like our special forces training today.
+- [00:37:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2251) — It just means that they had more training in fighting than the average farmhand, okay?
+- [00:37:36](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2256) — And they go off and pursue and overtake and defeat Kedar Laomer, and so they free Lot and the others who have been taken along with him.
+- [00:37:50](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2270) — And then we have verses 18 to 20.
+- [00:37:56](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2276) — Now there's some remarkable things about these few verses right here.
+- [00:38:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2281) — First of all, number one, if you took verses 18 to 20 right out of the story, you'd have no idea they were missed.
+- [00:38:11](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2291) — You can't read seamlessly of this account from verse 17 and skip into 21.
+- [00:38:18](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2298) — Verse 21 returns to the main narrative with no reference here immediately or ever again to what has transpired between Abram and Melchizedek.
+- [00:38:30](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2310) — Verses 18 through 20 don't really add any content or flavor necessarily to the main narrative here of Genesis 14.
+- [00:38:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2322) — In fact, as far as their inclusion right here, it seems, it appears somewhat out of place or abrupt.
+- [00:38:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2329) — I know that it's part of the chronology, it's given here.
+- [00:38:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2332) — This is a narrative, but it seems in the narrative rather abrupt.
+- [00:38:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2337) — And again, except for Psalm 110, there's no other reference to it in the Old Testament.
+- [00:39:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2344) — Number two, Melchizedek is a priest king.
+- [00:39:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2348) — We've talked about this a little bit already.
+- [00:39:10](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2350) — Not only under Moses later than this, but even in the ancient times, it was very
+- [00:39:16](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2356) — Strange that you would have the bringing together of these roles.
+- [00:39:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2362) — Okay.
+- [00:39:23](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2363) — And in particular, in the time that Psalm 110 was written, this would have been unacceptable as a combination of roles for God's people.
+- [00:39:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2372) — So simply put, a priest is not generally understood to be, if not prohibited from being a king, and a king cannot be a priest.
+- [00:39:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2382) — In the Bible, ladies and gentlemen, there are two exceptions to this rule.
+- [00:39:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2386) — Melchizedek and Jesus.
+- [00:39:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2391) — That's it.
+- [00:39:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2394) — Now, what else do we know about Melchizedek?
+- [00:39:59](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2399) — Well, Melchizedek's name means king of righteousness, and he's presented to us as the king of Salem.
+- [00:40:06](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2406) — So yes, he is a king.
+- [00:40:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2408) — The name Salem itself is derived from the Hebrew word shalom or peace.
+- [00:40:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2415) — There were several towns or areas known as Salem in those times.
+- [00:40:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2420) — Many commentators suggest that Melchizedek may have been the ancient king of Jerusalem, but we do not know this for sure.
+- [00:40:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2431) — So he is identified here as priest of God most high.
+- [00:40:35](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2435) — That is the Hebrew word koen for priest of El Elyon, God Most High.
+- [00:40:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2442) — Melchizedek, by the way, is the first person in the Bible to be called a priest, much less a priest of the one true God, who is the last priest, Jesus, besides the fact that we indeed, as the body of Christ, are also a priesthood of believers.
+- [00:41:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2464) — Other than being a priest and king, we know nothing of Melchizedek's lineage.
+- [00:41:10](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2470) — And so that brings us to point number three about Melchizedek.
+- [00:41:14](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2474) — There's no genealogy that's given.
+- [00:41:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2491) — But not Melchizedek.
+- [00:41:33](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2493) — There's no line we see before him, no line after him.
+- [00:41:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2498) — We don't see anything else about his circumstances or his context.
+- [00:41:41](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2501) — Now, he is clearly someone who Abram sees as superior, and Abram receives a blessing from him and presents offerings to him.
+- [00:41:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2514) — Some take Melchizedek as being a preincarnate Christ.
+- [00:42:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2529) — Some good Bible teachers see this, but it's it's a point that's not universally held.
+- [00:42:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2540) — It's possible, and even if it is or is not, it doesn't greatly alter the meaning of the passage.
+- [00:42:28](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2548) — I do not take Melchizedek as a preincarnate Christ.
+- [00:42:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2557) — And we see that Christ came in the order of Melchizedek, not identified as Melchizedek or another Melchizedek.
+- [00:42:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2566) — So we can see Melchizedek as a Christ type.
+- [00:42:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2571) — Like Moses is also seen as a Christ type.
+- [00:42:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2574) — But Melchizedek does not appear to be the son of God, the second person of the Trinity.
+- [00:43:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2584) — But nevertheless, the lack of genealogy, genealogy does show his uniqueness, and the lack of Melchizedek being attacked.
+- [00:43:16](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2596) — To other parts of the Genesis narrative.
+- [00:43:19](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2599) — He stands alone.
+- [00:43:21](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2601) — So that's Melchizedek.
+- [00:43:23](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2603) — So then what does it mean in Psalm 110 that the Messiah comes in the order of Melchizedek?
+- [00:43:30](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2610) — And at this point, we're going to turn to the New Testament book of Hebrews for help in this.
+- [00:43:35](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2615) — So go ahead, take your Bible and turn to Hebrews chapter 7.
+- [00:43:39](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2619) — Hebrews chapter 7.
+- [00:43:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2626) — I'm going to begin in verse 1.
+- [00:43:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2629) — For this Melchizedek, king of Salem, priest of the most high God, met Abraham, returning from the slaughter of the kings, and blessed him.
+- [00:44:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2641) — Isn't it great that we can read this now that we've got we've just even just here in the last few minutes established some of this context and gone back to Genesis 14.
+- [00:44:14](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2654) — We can read with such fresh ears here this seventh chapter of Hebrews.
+- [00:44:19](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2659) — Verse 2, and to him, Abraham apportioned the tenth part of everything.
+- [00:44:24](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2664) — He is first, by translation of his name, king of righteousness, and then he is also king of Salem, that is king of peace.
+- [00:44:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2672) — Okay, so we we've read that already and seen that.
+- [00:44:36](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2676) — Now verse 3.
+- [00:44:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2678) — He is without father or mother or genealogy, having neither beginning of days nor end of life, but resembling the Son of God, he continues a priest forever.
+- [00:44:50](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2690) — Now some will see in this support for the idea that Melchizedek was a preincarnate Christ.
+- [00:44:56](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2696) — Others will see this as referring to the fact that there is no record or remembrance of his father or mother.
+- [00:45:02](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2702) — There is no record or remembrance of his birth, his beginning or end of life.
+- [00:45:11](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2711) — And then we see that his his order, his order stands like that of Christ, apart from the old law.
+- [00:45:25](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2725) — Verse 4.
+- [00:45:26](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2726) — See how great this man was to whom Abraham the Patriarch gave a tenth of the spoils.
+- [00:45:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2732) — And those descendants of Levi, who received the priestly office, have a commandment in the law to take tithes from the people, that is from their brothers, though these are also descended from Abraham.
+- [00:45:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2744) — But this man who does not have his descent from them received tithes from Abraham and blessed him who had the promises.
+- [00:46:06](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2766) — One might even say that Levi himself, who receives tithes, paid tithes through Abraham.
+- [00:46:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2775) — For he was still in the loins of his ancestor when Melchizedek met him.
+- [00:46:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2780) — So here, the Hebrew writer, he is explaining this text in Psalm 110.
+- [00:46:30](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2790) — And he's explaining the meaning related to what's happening in Genesis 14, that Melchizedek is superior to Abram, and that his priesthood is superior to the Levitical priesthood.
+- [00:46:41](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2801) — Verse 11.
+- [00:46:42](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2802) — Now, if perfection had been attainable through the Levitical priesthood, for under it the people received the law, what further need would there have been for another priest to arise after the order of Melchizedek rather than one named after the order of Aaron?
+- [00:46:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2817) — So it's a bit of a rhetorical question, but it's very instructive about the old covenant and the new covenant.
+- [00:47:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2824) — This is what Hebrews is all about.
+- [00:47:07](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2827) — In God's large program, the old law was a guardian.
+- [00:47:16](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2836) — And a teacher, and a temporary instrument of God's forbearance.
+- [00:47:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2842) — I'm going to turn, just look, keep your finger there and look just three chapters later in Hebrews chapter 10.
+- [00:47:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2849) — Hebrews chapter 10.
+- [00:47:35](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2855) — You'll be there before beating.
+- [00:47:38](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2858) — Hebrews chapter 10, verse 1, for since the law has but a shadow of the good things to come, instead of the true form of these realities, it can never, by the same sacrifices that are continually offered every year, make perfect those who draw near.
+- [00:47:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2872) — Otherwise, they would not have ceased to be offered, since the worshippers, having once been cleansed, would no longer have any consciousness of sins.
+- [00:48:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2880) — But in these sacrifices, there is a reminder of sins every year.
+- [00:48:05](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2885) — For it is impossible for the blood of bulls and goats to take away sins.
+- [00:48:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2895) — Back to chapter 7, verse 12.
+- [00:48:18](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2898) — For when there is a change, I'll refer to this in a minute.
+- [00:48:21](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2901) — For when there is a change in the priesthood, there is necessarily a change in the law as well.
+- [00:48:27](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2907) — So what he's saying is the priesthood is bonded to its law or its order.
+- [00:48:34](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2914) — Verse 13.
+- [00:48:35](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2915) — For the one of whom these things are spoken belong to another tribe, from which no one has ever served at the altar, for it is evident that our Lord was descended from Judah.
+- [00:48:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2925) — And in connection with that tribe, Moses said nothing about priests.
+- [00:48:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2932) — So the Messiah prophesied in Psalm 110 is not a Levitical priest, and neither is Jesus a descendant of Levi.
+- [00:48:59](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2939) — Verse 15.
+- [00:48:59](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2939) — This becomes even more evident when another priest arises in the likeness of Melchizedek, in the likeness of Melchizedek, who has become a priest, not on the basis of a legal requirement concerning bodily descent, but by the power of an indestructible light.
+- [00:49:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2955) — So at this point, he's beginning to deepen and clarify the connection of Melchizedek to Jesus as Messiah and priest of a different or new covenant.
+- [00:49:25](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2965) — Verse 17, for it is witnessed of him, you are a priest forever after the order of Melchizedek.
+- [00:49:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2971) — Psalm 110 itself was a foreshadowing that the Messiah was going to usher in a new order after the order of Melchizedek, which would supersede the Levitical one.
+- [00:49:45](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2985) — Verse 18, for on the one hand, a former commandment is set aside because of its weakness and uselessness.
+- [00:49:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=2994) — For the law made nothing perfect, but on the other hand, a better hope is introduced through which we draw near to God.
+- [00:50:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3001) — Okay, again, and we we need to be clear about this.
+- [00:50:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3008) — We're not, and I'm gonna use a loaded term.
+- [00:50:11](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3011) — We're not saying we need to unhitch from the Old Testament.
+- [00:50:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3015) — That is nothing to do with the truth that we're bringing out here.
+- [00:50:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3020) — But Psalm 110, talking about the Messiah and his ministry and the new covenant, is speaking of it superseding in God's grace, the old law.
+- [00:50:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3032) — The old law was never a fully sufficient system.
+- [00:50:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3037) — The sacrifices were a stand-in for Christ.
+- [00:50:41](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3041) — There's no intrinsic value to sacrificing a bull.
+- [00:50:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3046) — A bull doesn't actually, there's a vicarious illustration in the bull, but he doesn't actually take our sins upon himself.
+- [00:50:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3057) — A bull is not a truly perfect substitute that can pay for my sins.
+- [00:51:03](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3063) — These are found in Jesus Christ.
+- [00:51:08](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3068) — Furthermore, God's revelation has always been beautifully progressive, and the New Testament shines a bright light of understanding.
+- [00:51:16](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3076) — Upon the Old Testament, which always points to Christ and the new covenant.
+- [00:51:23](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3083) — Verse 20.
+- [00:51:25](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3085) — And it was not without an oath.
+- [00:51:27](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3087) — For those who formerly became priests were made such without an oath.
+- [00:51:31](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3091) — There was no prescribed oath that the Levitical priests took.
+- [00:51:35](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3095) — Their declaration was a declaration by lineage.
+- [00:51:43](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3103) — Verse 21.
+- [00:51:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3104) — But this one was made a priest with an oath by the one who said to him.
+- [00:51:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3109) — An oath here, referring to it is an oracle of God.
+- [00:51:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3112) — It is a declaration of God.
+- [00:52:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3120) — You are a priest forever.
+- [00:52:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3124) — Hebrews 7, now verse 22.
+- [00:52:06](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3126) — This makes Jesus the guarantor of a better covenant.
+- [00:52:09](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3129) — It is of the order of Melchizedek, who's superior priest.
+- [00:52:13](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3133) — He was a superior to Abraham, who was who Moses would come through.
+- [00:52:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3140) — Verse 23.
+- [00:52:28](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3148) — But he holds his priesthood permanently because he continues forever.
+- [00:52:32](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3152) — Consequently, he is able to save to the uttermost those who draw near to God through him, since he always lives to make intercession for them.
+- [00:52:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3164) — And he does this seated at the right hand of the Father.
+- [00:52:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3169) — Verse 26.
+- [00:52:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3171) — For it was indeed fitting that we should have such a high priest, holy, innocent, unstained, separated from sinners, and exalted above the heavens.
+- [00:53:10](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3190) — Since he did this once for all when he offered up himself.
+- [00:53:34](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3214) — Amen.
+- [00:53:36](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3216) — I know you know this, but Jesus is the Messiah.
+- [00:53:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3224) — Jesus is our Messiah.
+- [00:53:57](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3237) — And he came to deliver all of us.
+- [00:54:04](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3244) — Do you know the season of the year when oftentimes the aspect of Jesus' Messiahship is highlighted the most?
+- [00:54:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3255) — It's Christmas.
+- [00:54:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3262) — That's a messianic carol.
+- [00:54:29](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3269) — Come thou long expected Jesus, born to set thy people free.
+- [00:54:36](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3276) — He is the hope.
+- [00:54:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3277) — He is the hope for Israel.
+- [00:54:40](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3280) — He is the hope for all mankind.
+- [00:54:44](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3284) — He is our deliverer.
+- [00:54:46](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3286) — We all we all need this Savior.
+- [00:54:49](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3289) — We all need this redeemer.
+- [00:54:51](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3291) — We all need this deliverer.
+- [00:54:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3292) — We all need this Messiah.
+- [00:54:54](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3294) — As such, he's not only our king, but our intercessor, our priest.
+- [00:55:00](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3300) — So his perfect sacrifice was by way of propitiation, that is satisfying the wrath of God on account of our sins.
+- [00:55:13](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3313) — That's his priestly sacrifice.
+- [00:55:16](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3316) — Offered as he offered himself to the Father.
+- [00:55:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3322) — And still today, his intercession works in concert with the Holy Spirit who dwells in us.
+- [00:55:28](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3328) — So while Satan accuses us, Jesus intercedes for those who know and trust him.
+- [00:55:36](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3336) — If you've ever been mystified by the book of Hebrews, because the book of Hebrews is not a light read.
+- [00:55:50](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3350) — It elucidates about Jesus as the high priest, the king, about sacrificing himself, not in an earthly tempo that's a shadow of heaven, but laying himself before God the Father as the priest and the sacrifice, the perfect one, and the ruler.
+- [00:56:16](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3376) — Jesus.
+- [00:56:17](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3377) — Jesus is our Messiah.
+- [00:56:20](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3380) — Amen.
+- [00:56:21](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3381) — Let's pray.
+- [00:56:22](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3382) — Lord God, we thank you for this morning.
+- [00:56:25](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3385) — That we could worship together and that we can unpack these sacred truths, Lord God.
+- [00:56:37](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3397) — I'm just reminded of how much you have for us, even just in the worship Psalter right in the middle of our Bibles.
+- [00:56:52](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3412) — And you're a great gift to us in the book of Psalms.
+- [00:56:59](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3419) — And Lord, as we go from here today, may we continue to honor you, our Lord, our high priest, our deliverer, our King, our Savior.
+- [00:57:13](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3433) — We love you and praise you.
+- [00:57:15](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3435) — In Jesus' name we pray.
+- [00:57:17](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3437) — Amen.
+- [00:57:17](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3437) — And so as a benediction for us today, I want to read just a couple of more verses from Hebrews chapter 10, and this will send us out of here today.
+- [00:57:26](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3446) — The writer of Hebrews says in 10 verse 19, therefore, brothers, since we have confidence to enter the holy places by the blood of Jesus, by the new and living way that he opened for us through the curtain that is through his flesh.
+- [00:57:40](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3460) — And since we have a great priest over the house of God, let us draw near with a true heart in full assurance of faith, with our hearts sprinkled clean from an evil conscience, and our bodies washed with pure water, let us hold fast the confession of our hope without wavering, for he who promised is faithful.
+- [00:58:01](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3481) — Amen and amen.
+- [00:58:02](https://www.youtube.com/watch?v=i2ms2tgmcuo&t=3482) — God bless you.

@@ -1,0 +1,607 @@
+---
+title: "Remember and Tell"
+passage: "Psalm 78"
+youtube: "https://www.youtube.com/watch?v=nTa5NOiyKNY"
+speaker: "Rob Tompkins"
+date: 2024-04-07
+church: "Sardis Baptist Church"
+---
+
+# Remember and Tell
+
+[Watch on YouTube](https://www.youtube.com/watch?v=nTa5NOiyKNY)
+
+**Passage:** Psalm 78
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=0) — So today we're looking at this this somewhat lengthy Psalm number seventy-eight, and we're going to begin by going ahead and reading this Psalm.
+- [00:00:08](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=8) — So follow along as I read Psalm 78.
+- [00:00:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=13) — A maskil of Asaph.
+- [00:00:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=17) — Give ear, O my people to my teaching.
+- [00:00:20](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=20) — Incline your ears to the words of my mouth.
+- [00:00:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=23) — I will open my mouth in a parable.
+- [00:00:25](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=25) — I will utter dark sayings from of old, things that we have heard and known that our fathers have told us.
+- [00:00:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=33) — We will not hide them from their children, but tell to the coming generation, the glorious deeds of the Lord and His might and the wonders that he has done.
+- [00:00:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=45) — He established a testimony in Jacob and appointed a law in Israel, which he commanded our fathers to teach to their children, that the next generation might know them, the children yet unborn, and arise and tell them to their children, so that they should set their hope in God, and not forget the works of God, but keep his commandments, and that they should not be like their fathers, a stubborn and rebellious generation, a generation whose heart was not steadfast, whose spirit was not faithful to God.
+- [00:01:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=83) — The Ephraimites, armed with the bow, turned back on the day of battle.
+- [00:01:28](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=88) — They did not keep God's covenant, but refused to walk according to his law.
+- [00:01:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=93) — They forgot his works and the wonders that he had shown them.
+- [00:01:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=97) — In the sight of their fathers, he performed wonders in the land of Egypt, in the fields of Zoan, he divided the sea and let them pass through it, and made the waters stand like a heap.
+- [00:01:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=109) — In the daytime he led them with a cloud, and all the night with a fiery light.
+- [00:01:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=114) — He split rocks in the wilderness and gave them drink abundantly as from the deep.
+- [00:02:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=125) — Yet they sinned still more against him, rebelling against the most high in the desert.
+- [00:02:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=131) — They tested God in their heart by demanding the food they craved.
+- [00:02:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=135) — They spoke against God, saying, Can God spread a table in the wilderness?
+- [00:02:20](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=140) — He struck the rock so that water gushed out and streams overflowed.
+- [00:02:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=144) — Can he also give bread to or provide meat for his people?
+- [00:02:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=149) — Therefore, when the Lord heard, he was full of wrath.
+- [00:02:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=153) — A fire was kindled against Jacob, his anger rose against Israel, because they did not believe in God, and did not trust his saving power.
+- [00:02:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=162) — Yet he commanded the skies above and opened the doors of heaven, and he rained down on them manna to eat, and gave them the grain of heaven.
+- [00:02:51](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=171) — Man ate of the bread of angels, he sent them food in abundance, he caused the east wind to blow in the heavens, and by his power he led out the south wind.
+- [00:03:01](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=181) — He rained meat on them like dust, winged birds like the sands of the seas.
+- [00:03:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=187) — He let them fall in the midst of their camp and all around their dwellings, and they ate and were filled, for he gave them what they craved.
+- [00:03:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=196) — But before they had satisfied their craving, while the food was still in their mouths, the anger of God rose against them, and he killed the strongest of them, and laid low the young men of Israel.
+- [00:03:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=209) — In spite of all this, they still sinned.
+- [00:03:32](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=212) — Despite his wonders they did not believe.
+- [00:03:34](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=214) — So he made their days vanish like a breath, and their years in terror.
+- [00:03:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=218) — When he killed them, they sought him.
+- [00:03:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=221) — They repented and God and sought God earnestly.
+- [00:03:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=224) — They remembered that God was their rock, the most high God their redeemer.
+- [00:03:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=229) — But they flattered him with their mouths, they lied to him with their tongues.
+- [00:03:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=233) — Their heart was not steadfast toward him.
+- [00:03:56](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=236) — They were not faithful to his covenant.
+- [00:04:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=240) — Yet he, being compassionate, atoned for their iniquity and did not destroy them.
+- [00:04:08](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=248) — He restrained his anger often and did not stir up all his wrath.
+- [00:04:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=253) — He remembered that they were but flesh, a wind that passes and comes not again.
+- [00:04:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=258) — How often they rebelled against him in the wilderness and grieved him in the desert.
+- [00:04:22](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=262) — They tested God again and again and provoked the holy one of Israel.
+- [00:04:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=266) — They did not remember his power or the day when he redeemed them from the foe, when he performed his signs in Egypt and his marbles in the fields of Zoan.
+- [00:04:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=277) — He turned their rivers to blood, so that they could not drink of their streams.
+- [00:04:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=282) — He sent among them swarms of flies, which devoured them, and frogs which destroyed them.
+- [00:04:46](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=286) — He gave their crops to the destroying locust and the fruit of their labor to the locust.
+- [00:04:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=292) — He destroyed their vines with hail and their sycamores with frost.
+- [00:04:56](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=296) — He gave over the cattle to the hail and their flocks to thunderbolts.
+- [00:05:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=300) — He let loose on them his burning anger, wrath, indignation, and distress, a company of destroying angels.
+- [00:05:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=311) — He did not spare them from death, but gave their lives over to the plague.
+- [00:05:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=315) — He struck down every firstborn in Egypt, the first fruits of their strength and the tents of Ham.
+- [00:05:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=323) — Then he led out his people like sheep, and guided them in the wilderness like a flock.
+- [00:05:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=329) — He led them in safety so that they were not afraid.
+- [00:05:32](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=332) — But the sea overwhelmed their enemies.
+- [00:05:35](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=335) — And he brought them to his holy land, to the mountain which his right hand had won.
+- [00:05:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=340) — He drove out nations before them.
+- [00:05:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=342) — He apportioned them for a possession and settled the tribes of Israel in their tents.
+- [00:05:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=348) — Yet they tested and rebelled against the Most High God and did not keep his testimonies, but turned away and acted treacherously like their fathers.
+- [00:06:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=360) — They twisted like a deceitful bow.
+- [00:06:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=363) — They provoked him to anger with their high places.
+- [00:06:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=366) — They moved him to jealousy with their idols.
+- [00:06:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=369) — When God heard, he was full of wrath, and he utterly rejected Israel.
+- [00:06:20](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=380) — And he delivered his power to captivity, his glory to the hand of the foe.
+- [00:06:25](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=385) — He gave his people over to the sword and vented his wrath on his heritage.
+- [00:06:32](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=392) — Fire devoured their young men, and their young women had no marriage song.
+- [00:06:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=397) — Their priests fell by the sword and their widows made no lamentation.
+- [00:06:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=401) — Then the Lord awoke as from sleep, like a strong man shouting because of wine, and he put his adversaries to rout.
+- [00:06:51](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=411) — He put them to everlasting shame.
+- [00:06:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=413) — He rejected the tent of Joseph, he did not choose the tribe of Ephraim, but he chose the tribe of Judah, Mount Zion, which he loves.
+- [00:07:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=424) — He built his sanctuary like the high heavens, like the earth which he has founded forever.
+- [00:07:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=430) — He chose David, his servant, and took him from the sheepfolds.
+- [00:07:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=435) — And following the nursing use, he brought him to shepherd Jacob, his people, Israel, his inheritance.
+- [00:07:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=443) — With upright heart, he shepherded them and guided them with his skillful hand.
+- [00:07:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=451) — Amen.
+- [00:07:32](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=452) — Amen.
+- [00:07:39](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=459) — Let's pray.
+- [00:07:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=460) — Lord, we thank you for your word.
+- [00:07:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=462) — We thank you for the fullness of your word and the completeness of your word, Lord God.
+- [00:07:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=468) — And we pray that as we as we look at this Psalm this morning, and the lessons in the history that it contains for your people.
+- [00:07:59](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=479) — For us, Lord.
+- [00:08:01](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=481) — We pray that your will will be done among us, that we will be sensitive to how you work through your spirit in each of us and all of us today.
+- [00:08:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=490) — In Jesus' name we pray.
+- [00:08:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=492) — Amen.
+- [00:08:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=493) — So this morning, we're going to talk about remembering and telling.
+- [00:08:20](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=500) — Alright.
+- [00:08:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=501) — Now, from time to time, as God's people talk with one another in the church and even between churches and out and about, we get the privilege of hearing people share their testimonies of how they came to know Jesus as their Lord and Savior.
+- [00:08:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=520) — And this is so often a great time of encouragement to hear one another's testimonies in this sense.
+- [00:08:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=528) — And some of you have heard me talk about how my wife Angela and I have very distinctly different testimonies about our journeys to faith.
+- [00:09:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=554) — And I came from a broken home, and all of that, and then in my later teenage years, after deciding that really I just rejected the idea of God altogether, the Lord indeed humbled me and through various means brought me to my knees, and I came to know Jesus as my Lord and Savior.
+- [00:09:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=578) — That's the 30-second version, I dare you to beat that.
+- [00:09:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=581) — Okay?
+- [00:09:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=582) — Now Angela, on the other hand, she was raised in a home of faith.
+- [00:09:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=588) — And so she she came, she grew up hearing and knowing and learning the Word of God from the youngest of age that she could ever remember.
+- [00:10:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=600) — And so she also through her parents leading her to Jesus, she gave her life to the Lord at a very early age as well.
+- [00:10:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=609) — So two very different testimonies for myself and Angela.
+- [00:10:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=615) — And here's the thing.
+- [00:10:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=617) — As you go out and about and you hear people share their testimonies, sometimes, sometimes, it can be maybe portrayed or maybe just sort of felt that the kind of testimony that I have in my journey to the Lord is a much more exciting testimony, and that the testimony of someone who more identifies with the journey that Angela had is more of a boring testimony, which is that's just an awful thing for me to even say, right?
+- [00:11:02](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=662) — And so, you know, but uh but I think if we stop and think about it, I think we we realize how um upside down that thinking really is.
+- [00:11:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=674) — So I want to consider a couple things.
+- [00:11:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=677) — Um which of those, and this isn't about Rob or Angela, but as we just think about our journeys to faith and and everything that brings us to the Lord, which of those types of testimony do you think I would prefer my own children to have?
+- [00:11:39](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=699) — Okay, well, the answer, that's a rhetorical question, by the way.
+- [00:11:43](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=703) — Alright.
+- [00:11:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=705) — What would be the type of journey in the Lord that we would we would hope and desire and pray for our families to have for their own.
+- [00:12:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=720) — Okay.
+- [00:12:01](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=721) — It would not be the testimony more akin to the path that I took to know the Lord.
+- [00:12:08](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=728) — Okay?
+- [00:12:08](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=728) — That would not be the right answer.
+- [00:12:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=730) — Okay, right?
+- [00:12:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=732) — Now, furthermore, let's look at some hard truths here as well.
+- [00:12:19](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=739) — Angela has three siblings.
+- [00:12:22](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=742) — They all know the Lord.
+- [00:12:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=744) — They're all serving the Lord.
+- [00:12:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=746) — I have several siblings, and I cannot say the same thing.
+- [00:12:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=751) — Okay?
+- [00:12:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=753) — I'm one.
+- [00:12:34](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=754) — I am thankful for the grace of God.
+- [00:12:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=757) — But the pathway of that, you're gonna see why this is important in a few minutes.
+- [00:12:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=765) — That's that's not what we hope as ideal.
+- [00:12:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=770) — Okay, God can save out of that, and he did praise to his name.
+- [00:12:55](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=775) — Okay.
+- [00:12:56](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=776) — So, I mean, really, if you just stop and think about it for a moment, what makes clearly and obviously more sense as to where we're going to be raising Godly generations out of, just hoping that we can just let them do whatever and eventually they're gonna come back, or that we're gonna train them up in the admonition and instruction of the Lord.
+- [00:13:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=801) — Well, obviously, another rhetorical question.
+- [00:13:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=804) — This is in fact the biblical norm.
+- [00:13:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=806) — If you turn to Proverbs 22, verse 6, we many of us can quote this train up a child in the way he should go, and when he is old, he will not depart from it.
+- [00:13:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=817) — Now, this we need to understand is a proverb, meaning it's not the same thing as a promise.
+- [00:13:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=828) — Okay?
+- [00:13:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=828) — And sometimes we get a little bit tied up with that.
+- [00:13:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=832) — Well, isn't this a promise from God?
+- [00:13:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=834) — Well, it's not really a promise from God, it is a proverb.
+- [00:13:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=838) — A proverb is a wise saying based upon a godly principle.
+- [00:14:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=844) — Okay?
+- [00:14:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=844) — And so this is the principle that the Lord gives us, not only in this one verse, but throughout the corpus of Scripture.
+- [00:14:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=852) — Okay?
+- [00:14:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=853) — And so it is a principle because ultimately each person will have his or her own journey to and with the Lord.
+- [00:14:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=864) — Okay, and so as I am faithful to strive to bring up my children, their faith will need to be theirs.
+- [00:14:35](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=875) — So I want to be clear about a couple of things at the outset of this of this message.
+- [00:14:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=881) — Number one, none of us is perfect parents.
+- [00:14:46](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=886) — None of us, or should I say are, is or are.
+- [00:14:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=889) — None of us are perfect parents.
+- [00:14:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=892) — Alright.
+- [00:14:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=893) — We all have, we are all raising sons and daughters to become young men and young women who will make their own choices in life.
+- [00:15:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=906) — And so today's message we're gonna talk a lot about remembering and telling and the generations, but I want I want everyone in here to know, you know, because some of us, some of us have children who are not walking with the Lord.
+- [00:15:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=923) — Of course, some of us do.
+- [00:15:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=926) — I mean, this is not a message that is intended for us to beat ourselves up on, but it is a message intended for us to grow and learn and pray and build and strive and serve and give glory to God.
+- [00:15:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=944) — Okay, and so we pray for and love on even our young family members and even our lost family members.
+- [00:15:56](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=956) — So again, we're we're gonna be talking about generations a bit today, and um.
+- [00:16:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=960) — Today we have labels for generations out there, right?
+- [00:16:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=964) — We have boomers, and we have Generation X, and we have millennials, and then you have Generation Z, okay.
+- [00:16:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=975) — And then don't forget, the greatest generation, it's not my generation, right?
+- [00:16:20](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=980) — The greatest generation that comes before even the boomers.
+- [00:16:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=983) — Now, about 10 years ago or so, the uh rest of the world decided that one of these generations was the absolute worst.
+- [00:16:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=998) — And which generation was that?
+- [00:16:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1001) — Well, of course, it's the millennials.
+- [00:16:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1004) — Okay?
+- [00:16:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1005) — We're having fun here.
+- [00:16:46](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1006) — We're having fun.
+- [00:16:47](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1007) — It's okay to chuckle.
+- [00:16:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1008) — Alright, no offense.
+- [00:16:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1009) — Intended.
+- [00:16:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1010) — Are there any millennials here today?
+- [00:16:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1012) — Yes, there are.
+- [00:16:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1013) — They're totes of dorms.
+- [00:16:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1018) — I'm not gonna go into all the reasons why that was put out there while the millennials are just the worst because we don't want to trigger anyone, and there are just so many.
+- [00:17:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1030) — But in all the hand wrangling about this unfortunate lost generation, and I'm still having fun with this, but there is there is an object lesson here.
+- [00:17:20](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1040) — Do you know?
+- [00:17:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1041) — Do you know what I don't recall really hearing about when there was, I mean, there was a lot of serious rhetoric out there, okay, about this generation that like the when the world gets laid at the feet of the millennials, it's the end.
+- [00:17:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1057) — Okay?
+- [00:17:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1058) — That was pretty much what was out there, all right?
+- [00:17:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1061) — And um, but you know what I didn't hear?
+- [00:17:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1065) — I didn't hear, well, if there's a whole generation that's lost, whose fault is it?
+- [00:17:55](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1075) — Whose fault is it?
+- [00:18:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1083) — Yeah, there is a cultural stream in our world of the evolution of generations.
+- [00:18:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1092) — You know, I can think back to Dr.
+- [00:18:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1094) — Spock and the ruination of a whole generation of parenting.
+- [00:18:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1101) — For us, followers of Jesus, I would suggest, or I would think that there should also be a counter-cultural generational stream in the church that doesn't change its values or truths, or its deepest pursuits of the Lord, though it may indeed look different in different times and different places.
+- [00:18:46](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1126) — So all that said, let's let's turn a little bit more deeply in the word.
+- [00:18:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1132) — Psalm this morning.
+- [00:18:57](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1137) — So the psalm begins with a heading.
+- [00:19:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1158) — But then there is, and it's typically in smaller print, uh, a superscription to the psalm that is a part of the biblical text.
+- [00:19:30](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1170) — Okay.
+- [00:19:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1171) — Not every psalm has one, but many of them do.
+- [00:19:34](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1174) — And this one, the superscription that is a part of God's word here reads a masculine of ASAP.
+- [00:19:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1181) — What is a masculine?
+- [00:19:43](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1183) — Well, 13 of the Psalms are designated as mascules.
+- [00:19:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1189) — They're not just of ASAF, masculines are also attributed to some of the Psalms of David, some of them of the sons of Korah, of Haman the Ezrahite, and Ethan the Ezrahite.
+- [00:20:02](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1202) — And although we're not sure of the precise meaning of this term, mascul is in some way understood to be a literary or musical term.
+- [00:20:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1215) — And in that way, it's similar to other terms we find in the Psalms, such as Selah or Higaon or Miktam.
+- [00:20:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1224) — But there may be some additional connotation that we can understand with this particular term, in that it does relate to the function of the psalm or its place in worship.
+- [00:20:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1240) — Scholars have variously translated this term as a contemplation or an instruction.
+- [00:20:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1248) — A form of this word is found in Amos 513, where it is translated as prudent or insightful.
+- [00:20:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1258) — Psalm 78 exhibits this idea as this mascell is used not simply for praise, but emphatically as a teaching song.
+- [00:21:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1272) — Okay.
+- [00:21:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1273) — A masculine of Asaph.
+- [00:21:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1276) — Twelve of the Psalms carry the scription of Asaph in their heading.
+- [00:21:22](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1282) — Who is Asaph?
+- [00:21:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1283) — In 1 Chronicles 16, it is recorded that after King David brought the Ark of the Covenant to Jerusalem, he appointed a number of Levites as ministers of worship before the Ark.
+- [00:21:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1297) — Among them chief was Asaph.
+- [00:21:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1302) — Asaph is elsewhere described as a skilled musician and even a prophet or seer.
+- [00:21:47](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1307) — But he was the chief of these ministers.
+- [00:21:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1309) — And later would be alluded to the sons of Asaph.
+- [00:21:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1314) — For example, 1 Chronicles 25, also in 2 Chronicles in Ezra, mentions of the sons of Asaph.
+- [00:22:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1320) — And this was likely a line of temple musicians or poets who were dedicated to the service of worship.
+- [00:22:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1330) — And it's possible that a psalm that would carry the ascription to Asaph been an accreditation to the line of Asaph, the sons of Asaph, rather than composed by Asaph himself.
+- [00:22:27](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1347) — Some of those psalms may have been composed later than his lifetime, but from the line of or the sons of Asaph.
+- [00:22:36](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1356) — Now, Psalm 78 divides into two large sections.
+- [00:22:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1362) — Okay?
+- [00:22:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1364) — A smaller introductory section and then a larger section following.
+- [00:22:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1369) — In verses 1 through 8, we have the introduction and purpose of the psalm.
+- [00:22:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1374) — In verses 9 through the end, verse 72, we have this telling of the lesson by way of history.
+- [00:23:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1384) — Okay.
+- [00:23:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1387) — So let's go ahead now into verse 1.
+- [00:23:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1391) — Verse 1.
+- [00:23:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1393) — Give ear, O my people to my teaching, incline your ears to the words of my mouth.
+- [00:23:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1398) — Again, not simply a song of praise, but a teaching, a teaching.
+- [00:23:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1401) — Incline your ears.
+- [00:23:22](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1402) — Pay attention to the lesson that is about to be presented.
+- [00:23:27](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1407) — Who is my here?
+- [00:23:30](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1410) — Who is the speaker?
+- [00:23:32](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1412) — The speaker here is the prophetic narrator or the teacher of this epic song.
+- [00:23:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1417) — Perhaps Asaph, though maybe doubtful due to the content that it contains, or else the sons of Asaph, as the Holy Spirit inspired.
+- [00:23:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1428) — The speaker again is the prophetic narrator, the teacher of this psalm.
+- [00:23:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1433) — Verses 2 and 3, verses 2 and 3.
+- [00:23:55](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1435) — I will open my mouth in a parable, I will utter dark sayings from of old.
+- [00:24:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1440) — Things that we have heard and known that our fathers have told us.
+- [00:24:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1447) — The psalms belong to the literary genre of poetry.
+- [00:24:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1453) — Okay.
+- [00:24:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1454) — Now that genre is also shared with the book of Job, Proverbs, Song of Solomon, Ecclesiastes, and a great deal of the material of the prophets.
+- [00:24:27](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1467) — So as poetry, there are certain literary devices that are employed to help advance the expression of the author.
+- [00:24:36](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1476) — One of the most common devices, which we found hundreds and hundreds of times in these books, is the category of parallelism, parallelism.
+- [00:24:47](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1487) — Two lines generally that work together in expressing a single idea.
+- [00:24:57](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1497) — There are a few basic types.
+- [00:25:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1500) — We have synonymous parallelism, that means that the second line essentially restates the first line using different words for emphasis.
+- [00:25:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1512) — That's synonymous parallelism.
+- [00:25:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1515) — There's contrasting parallelism.
+- [00:25:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1518) — We have a shared structure typically in the sentences, but they are relating a general idea from opposite angles for emphasis.
+- [00:25:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1529) — For example, Proverbs 22, verse 3.
+- [00:25:32](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1532) — It says, the prudent sees danger and hides himself, but the simple go on and suffer for it.
+- [00:25:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1540) — Okay, that is a contrasting parallelism.
+- [00:25:43](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1543) — And then there's a third type that we might call synthetic parallelism.
+- [00:25:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1550) — In this one, the second portion somehow intensifies the statement of the first portion.
+- [00:25:56](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1556) — It may add to it or elaborate on it.
+- [00:26:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1560) — Okay, so look at verse 2 here for a moment.
+- [00:26:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1564) — Which of those is verse 2?
+- [00:26:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1566) — Just think about that yourself.
+- [00:26:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1567) — Is this the two lines of verse 2?
+- [00:26:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1572) — Is this synonymous parallelism?
+- [00:26:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1574) — Or is it contrasting parallelism?
+- [00:26:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1578) — Or maybe synthetic parallelism.
+- [00:26:20](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1580) — Well, this is synonymous parallelism.
+- [00:26:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1584) — So he's restating to draw the attention of the audience.
+- [00:26:30](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1590) — Okay.
+- [00:26:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1591) — Now, by use of the word dark, we should be clear.
+- [00:26:35](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1595) — This is not using dark in the sense of evil.
+- [00:26:39](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1599) — It's using dark in the sense of obscure, an obscure utterance, some somewhat hidden.
+- [00:26:46](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1606) — This is a tradition that belongs to Israel.
+- [00:26:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1609) — It's not a tradition that belongs to the world at large.
+- [00:26:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1612) — And it's been passed down from the older times.
+- [00:26:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1618) — Verse 3.
+- [00:26:59](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1619) — How did they learn?
+- [00:27:01](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1621) — How did they learn?
+- [00:27:02](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1622) — It was passed from their fathers.
+- [00:27:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1625) — The generation before them passed it down.
+- [00:27:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1631) — Look at verse 4.
+- [00:27:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1636) — We will not hide them from their children, but tell to the coming generation.
+- [00:27:22](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1642) — Hide what?
+- [00:27:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1643) — Hide these sayings from of old.
+- [00:27:25](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1645) — The glorious deeds, which contain this, the glorious deeds of the Lord and his might and the wonders that he has done, which is going to be related to us after this introduction.
+- [00:27:39](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1659) — Alright, the rest of the introduction, verses 5 through 8, he established a testimony in Jacob and appointed a law in Israel.
+- [00:27:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1665) — Here, Jacob and Israel, this is a poetic form.
+- [00:27:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1668) — They are used synonymously.
+- [00:27:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1670) — Jacob was renamed Israel, the father of the twelve tribes of Israel.
+- [00:27:55](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1675) — So he established a testimony in Jacob and appointed a law in Israel, which he commanded our fathers to teach their children that the next generation might know them.
+- [00:28:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1686) — The children yet unborn and arise and tell them to their children.
+- [00:28:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1691) — What is the them and the them?
+- [00:28:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1693) — It is the testimony and the law.
+- [00:28:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1698) — Verse 7 tells us to what end?
+- [00:28:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1703) — To what end.
+- [00:28:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1706) — So that they should set their hope in God and not forget the works of God, but keep his commandments, and that they should not be like their fathers.
+- [00:28:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1717) — Now these are different fathers here.
+- [00:28:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1720) — A stubborn and rebellious generation, a generation whose heart was not steadfast, whose spirit was not faithful to God.
+- [00:28:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1730) — And the second portion then is going to tell us about those fathers.
+- [00:28:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1738) — Now we have an interesting parallelism in verse 5.
+- [00:29:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1743) — The structure and grammar suggests another synonymous parallelism, but it's it's testimony and law.
+- [00:29:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1749) — Now testimony and law aren't exactly the same thing.
+- [00:29:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1751) — They are not total synonyms of one another.
+- [00:29:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1756) — Okay?
+- [00:29:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1757) — You have the testimony of God's works in the law, the commands of God.
+- [00:29:22](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1762) — However, per this parallelism, we understand these are taken as a package.
+- [00:29:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1769) — Okay.
+- [00:29:30](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1770) — They are the works and the commands of God are taken together.
+- [00:29:35](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1775) — You really can't have one without the other.
+- [00:29:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1780) — And these are recorded for them in the book of the books of the law, the Torah, and then in the further history of Israel.
+- [00:29:51](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1791) — How many times do you see here in these first eight verses the word children, fathers, or generation?
+- [00:30:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1803) — A lot.
+- [00:30:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1805) — Some eleven times in these eight verses, we have children, fathers, or generation.
+- [00:30:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1813) — Eight times just in the last four of the verses.
+- [00:30:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1817) — Here's the point.
+- [00:30:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1837) — And then to teach this to the future generations.
+- [00:30:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1844) — Now I think I think we all know that the importance of passing our faith to our children is not a novel concept.
+- [00:30:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1854) — I don't think it's a new idea to any of us.
+- [00:30:59](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1859) — But it's a fully biblical one.
+- [00:31:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1863) — It's echoed, by the way, in multiple psalms, to the extent that we should consider it an important theme of the Psalter.
+- [00:31:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1871) — We have a sampling here.
+- [00:32:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1927) — To another generation.
+- [00:32:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1929) — Your power to all those who come.
+- [00:32:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1932) — Psalm 44, 1.
+- [00:32:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1934) — O God, we've heard with our ears.
+- [00:32:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1936) — Our fathers have told us what deeds you performed in their days, in the days of old.
+- [00:32:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1943) — When God's people were about to enter the promised land, he renewed his covenant with them through Moses in the book of Deuteronomy.
+- [00:32:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1951) — For the generation that was not, this was for the generation that was not at the initial giving of the law of Mount Sinai.
+- [00:32:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1958) — And we read in Deuteronomy chapter 4, verses 9 and 10.
+- [00:32:43](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1963) — Only take care, here are the words, only take care and keep your soul diligently lest you forget things that your eyes have seen, unless they depart from your heart all the days of your life.
+- [00:32:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=1974) — Make them known to your children and your children's children, how on the day that you stood before the Lord your God at Horeb, the Lord said to me, Gather the people to me that I may let them hear my words, so that they may learn to fear me all the days that they live on the earth, and that they may teach their children so.
+- [00:33:46](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2026) — We have reinforcement of this throughout, from the Proverbs to the prophets.
+- [00:33:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2033) — Even arguably the darkest chapter of Israel prior to the exile, which is essentially related in the entire book of Judges, starts in this manner.
+- [00:34:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2047) — Judges chapter 2, starting in verse 6.
+- [00:34:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2052) — And the backdrop here is it follows, you know, the book of Joshua, Judges follows right from the heel on the heels of the book of Joshua, where their leader Joshua has led God's people to the conquest of the promised land.
+- [00:34:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2066) — Now here we are in Judges chapter 2.
+- [00:34:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2069) — Verse 6.
+- [00:34:30](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2070) — When Joshua dismissed the people, the people of Israel went each to his inheritance to take possession of the land.
+- [00:34:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2078) — And the people served the Lord all the days of Joshua and all the days of the elders who outlived Joshua, who had seen all the great work that the Lord had done for Israel.
+- [00:34:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2088) — And Joshua, the son of Nun, the servant of the Lord, died at the age of a hundred and ten years.
+- [00:34:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2094) — And they buried him within the boundaries of his inheritance at Timnah Heras in the hill country of Ephraim, north of the mountain of Gash.
+- [00:35:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2104) — And all that generation also were gathered to their fathers.
+- [00:35:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2110) — And there arose another generation after them who did not know the Lord, for the work that he had done for Israel.
+- [00:35:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2121) — And it all went downhill from there.
+- [00:35:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2129) — It's a cautionary tale for all of us.
+- [00:35:35](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2135) — We pursue the Lord.
+- [00:35:39](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2139) — Seeing how they failed to bring up the next generation to know the Lord.
+- [00:35:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2144) — And the calamity that resulted from their failure.
+- [00:35:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2148) — The younger generation did not learn the faith of the older generation.
+- [00:35:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2153) — A seminal passage about family relationships in the New Testament, we find in Ephesians 5 and 6, and it relates to us in Ephesians 6, verse 4, that fathers are to bring their children up in the discipline and instruction.
+- [00:36:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2167) — Of the Lord.
+- [00:36:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2170) — And so, Psalm 78, verse 8 cautions, its readers, its current generation, to teach the younger generation to learn from the lessons of failure of a former generation of fathers.
+- [00:36:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2186) — Again, verse 8, that they should not be like their fathers, a stubborn and rebellious generation, a generation whose heart was not steadfast, whose spirit was not faithful to God.
+- [00:36:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2198) — So let me say again, they were to learn from God's works and even from Israel's failures to spur them to not make the same mistakes and to be fully devoted to God.
+- [00:36:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2210) — And thus then to teach this to the future generations.
+- [00:36:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2214) — And so now the psalmist uses a selective history of those fathers, those fathers that they should not be like to illustrate this sacred lesson.
+- [00:37:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2225) — So we're going to do just a flyover here for edification in the remainder of this passage, of the remainder of this psalm.
+- [00:37:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2234) — Verses 9 through 11.
+- [00:37:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2236) — The Ephraimites armed with the bow turned back on the day of battle.
+- [00:37:19](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2239) — They did not keep God's covenant, but refused to walk according to his law.
+- [00:37:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2243) — They forgot his works and the wonders that he had shown them.
+- [00:37:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2246) — Who are the Ephraimites?
+- [00:37:28](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2248) — Well, Jacob, the father of the twelve tribes of Israel.
+- [00:37:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2253) — One of those tribes, one of those sons was Joseph.
+- [00:37:36](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2256) — Joseph, we know his story as related through much of the latter part of the book of Genesis, makes his way to Egypt, rises up in Egypt as second hand man to Pharaoh.
+- [00:37:47](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2267) — He marries there.
+- [00:37:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2269) — He has two sons, Ephraim and Manasseh.
+- [00:37:56](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2276) — After Jacob is reunited to his brothers and his family, I should say after Joseph is reunited to his brothers and his family, before his father Jacob's death, as recorded in Genesis chapter 48, Jacob blessed Ephraim and Manasseh, his grandchildren.
+- [00:38:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2301) — And in the blessing, he considered each of them as fully endowed children of his.
+- [00:38:28](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2308) — He claims them.
+- [00:38:34](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2314) — And indeed, they would prosper as such.
+- [00:38:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2318) — Ephraim, for its part, would become the largest tribe in the northern portion of Israel.
+- [00:38:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2325) — So what's going on here in verse 9?
+- [00:38:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2328) — 9, 10, and 11.
+- [00:38:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2329) — Well, common thought is that this is very likely referring to the revolt of the northern tribes against the southern tribes as recorded in 1 Kings chapter 12.
+- [00:39:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2345) — So we remember Israel had its great kings Saul, David, and Solomon.
+- [00:39:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2353) — After Solomon died, his son Rehoboam acted very foolishly, providing for an excuse for the northern tribes to revolt.
+- [00:39:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2364) — And it split the nation of Israel into the northern and southern kingdoms.
+- [00:39:30](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2370) — The southern kingdom, they took on the name of the tribe of Judah.
+- [00:39:35](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2375) — Judah was its representative and its largest, most prominent tribe.
+- [00:39:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2380) — The northern kingdom, incidentally, took on the name Israel.
+- [00:39:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2385) — Okay.
+- [00:39:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2393) — Seen somewhat as a representative of the northern alliance of tribes.
+- [00:39:59](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2399) — It would be the seat of the northern capital city of Shechem.
+- [00:40:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2406) — So it's easy to see how verse 9 is referring to the revolt of the northern tribes, turning away from, seceding from the southern kingdom, and who was the rightful king, the son of Solomon, and turning away from the rightful capital of Jerusalem, and even the rightful temple worship.
+- [00:40:34](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2434) — And as a result, the people of the north also would abandon the proper worship of the Lord, as clearly prescribed.
+- [00:40:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2442) — They would very quickly set up false idols, a false priesthood, a false festival, false altars, and this would lead them down the road to further sin.
+- [00:40:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2453) — The northern kingdom abandoned God.
+- [00:40:56](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2456) — They would never have a righteous king in the north, up until the day that they would be conquered by the invaders from Assyria.
+- [00:41:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2465) — So, yes.
+- [00:41:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2467) — They forgot his works and the wonders he had shown them.
+- [00:41:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2474) — How this plays out, let's continue.
+- [00:41:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2475) — Let's read a few verses from 12.
+- [00:41:19](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2479) — Verse 12.
+- [00:41:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2481) — So at this time, now the dial of time is going to be turned back to their fathers, whose testimony the Ephraimites themselves had forgotten, a testimony of God's wonders, but also again many failures of the people.
+- [00:41:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2498) — So verse 12, in the sight of their fathers, he performed wonders.
+- [00:41:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2502) — In the land of Egypt and the fields of Zoan, he divided the sea and let them pass through it.
+- [00:41:47](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2507) — He made the water stand like a heap.
+- [00:41:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2509) — In the daytime he led them with a cloud, and all the night with a fiery light.
+- [00:41:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2513) — He split the rocks in the wilderness, gave them drink abundantly as from the deep.
+- [00:41:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2518) — He made streams come out of the rock and caused waters to flow down like rivers.
+- [00:42:02](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2522) — What do we have here?
+- [00:42:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2523) — We have the works of the Lord.
+- [00:42:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2524) — We have the works of the Lord.
+- [00:42:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2526) — We have Israel's exodus from Egypt and subsequent journey into the wilderness.
+- [00:42:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2531) — Zoan, referenced here, was a major city in Egypt that at some time would even become its capital.
+- [00:42:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2537) — So it is representative of Zoan.
+- [00:42:19](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2539) — I mean of Egypt.
+- [00:42:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2541) — We have the crossing of the Red Sea, which is related to us in Exodus 14, followed by God's leading of the people by pillars of fire by night and a cloud by day.
+- [00:42:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2553) — Verse 15 here, God split the rocks at Horeb and Merabad to provide water.
+- [00:42:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2558) — These are recorded in Exodus 17 and Numbers 20.
+- [00:42:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2562) — We see here God's works of redemption and mercy and guidance and provision.
+- [00:42:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2570) — Verse 17, yet.
+- [00:42:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2573) — Yet they sinned still more against him, rebelling against the Most High in the desert.
+- [00:42:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2578) — They tested God in their heart by demanding the food they craved.
+- [00:43:01](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2581) — They spoke against God, saying, Can God spread a table in the wilderness?
+- [00:43:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2585) — He struck the rock so that the water gushed out and streams overflowed.
+- [00:43:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2589) — Can he also give bread to provide meat for his people?
+- [00:43:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2592) — So instead of responding to God's works with their devotion, yet they sinned still more.
+- [00:43:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2598) — They tested God in their hearts, they made demands of God, they spoke against God, and they doubted God.
+- [00:43:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2609) — Therefore, verse 21.
+- [00:43:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2613) — Therefore, when the Lord heard, he was full of wrath.
+- [00:43:36](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2616) — The fire was kindled against Jacob, his anger rose against Israel, because they did not believe in God and did not trust his saving power.
+- [00:43:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2625) — So the Lord responds in anger upon these people.
+- [00:43:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2630) — Why?
+- [00:43:51](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2631) — Because they did not respond in belief and trust to God's kindness or his revelation of himself in his works.
+- [00:44:08](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2648) — And the people complained in the hearing of the Lord about their misfortunes.
+- [00:44:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2652) — And when the Lord heard it, his anger was kindled, and the fire of the Lord burned among them and consumed some outlying parts of the camp.
+- [00:44:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2663) — This is akin to the type of thing that Paul refers to in Romans 2, verse 4, presuming on the riches of his kindness and forbearance and patience, not knowing that God's kindness is meant to lead you to repentance.
+- [00:44:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2682) — Paul talks of the troubled church in Corinth, in 2 Corinthians chapter 6, verse 1, he talks of the potential that they may be receiving the grace of God, but only in vain.
+- [00:44:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2698) — We continue, verse 23, yet he commanded the skies above and opened the doors of heaven.
+- [00:45:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2703) — What's he going to do?
+- [00:45:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2704) — He's going to continue to provide for them.
+- [00:45:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2706) — He rained down on them manna to eat and gave them the grain of heaven.
+- [00:45:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2710) — Men ate of the bread of angels, he sent them food in abundance.
+- [00:45:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2713) — He caused the east wind to blow in the heavens, and by his power he led them, he led out the south wind.
+- [00:45:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2718) — He rained meat on them like dust, winged birds like the sand of the seas.
+- [00:45:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2723) — He let them fall in the midst of their camp, all around their dwellings, and they ate and were well filled, for he gave them what they craved.
+- [00:45:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2731) — But before they had satisfied their cravings, while the food was still in their mouths, the anger of God rose against them, and he killed the strongest of them and laid low the young men of Israel.
+- [00:45:42](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2742) — So, yes, indeed, we know.
+- [00:45:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2745) — That God graciously provided manna for his people while they were in the wilderness.
+- [00:45:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2749) — We can read of this in Exodus 16.
+- [00:45:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2752) — But they would complain and complain.
+- [00:45:55](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2755) — Now they're complaining about not having meat.
+- [00:45:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2758) — God provided quail.
+- [00:46:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2760) — However, we can read in uh still in Numbers chapter 11, in verses 30 and 31 and 32 and 33, we read that while the meat was yet between their teeth.
+- [00:46:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2770) — See how this parallels what the psalmist is saying.
+- [00:46:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2772) — While the meat was yet between their teeth before it was consumed, the anger of the Lord was kindled against the people, and the Lord struck down the people with a very great plague.
+- [00:46:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2786) — Verse 32.
+- [00:46:28](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2788) — In spite of all this, we have another yet.
+- [00:46:34](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2794) — In spite of all this, they still sinned.
+- [00:46:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2797) — Despite his wonders, they did not believe.
+- [00:46:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2800) — So he made their days vanish like a breath, and their years in terror.
+- [00:46:46](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2806) — So that generation died in the wilderness.
+- [00:46:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2813) — That generation was not permitted to go into the promised land.
+- [00:47:00](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2820) — And then we see this all too familiar cycle referenced, beginning here or related to us in verse 34.
+- [00:47:10](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2830) — When he, when the Lord, when he killed them, they sought him.
+- [00:47:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2834) — They repented and sought God earnestly.
+- [00:47:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2836) — They remembered that God was their rock, the most high God, their redeemer.
+- [00:47:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2841) — But they flattered him with their mouths.
+- [00:47:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2843) — They lied to him with their tongues.
+- [00:47:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2844) — Their heart was not steadfast toward him.
+- [00:47:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2846) — They were not faithful to his covenant.
+- [00:47:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2849) — This cycle of the Israelites, for them, in a corporate res in a corporate sense, they would respond to God's discipline with some type of short-lived repentance, and ultimately show themselves unfaithful to his covenant.
+- [00:47:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2869) — Verse 38.
+- [00:47:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2878) — He restrained his anger often and did not stir up all his wrath.
+- [00:48:01](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2881) — He remembered that they were but flesh, a wind that passes and comes not again.
+- [00:48:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2885) — So for all their iniquity, God's compassion was all the more.
+- [00:48:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2891) — God had a plan for his people.
+- [00:48:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2894) — Even in their weakness, he granted grace.
+- [00:48:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2903) — And even now in verse 40, the cycle continues.
+- [00:48:27](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2907) — How often they rebelled against him in the wilderness and grieved him in the desert.
+- [00:48:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2911) — They tested God again and again and provoked the holy one of Israel.
+- [00:48:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2917) — They did not what?
+- [00:48:39](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2919) — Remember.
+- [00:48:39](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2919) — They did not remember his power or the day when he redeemed them from the foe.
+- [00:48:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2924) — When he performed his signs in Egypt and his marvels in the fields of Zoan, that is Egypt.
+- [00:48:51](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2931) — So now he turns the dial back again to when they were in Egypt, back to the wonders that God did in bringing them out of captivity.
+- [00:48:59](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2939) — Wonders that they do not remember.
+- [00:49:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2944) — Verse 44 returned the rivers to blood so that they could not drink of their streams.
+- [00:49:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2949) — He sent among them swarms of flies.
+- [00:49:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2951) — What are we referring to?
+- [00:49:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2952) — We're referring to the plagues.
+- [00:49:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2954) — Not all ten of the plagues are related in here.
+- [00:49:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2956) — Six of them are.
+- [00:49:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2958) — Verse 45, he sent them the swarms of flies which devoured them, and frogs which destroyed them.
+- [00:49:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2963) — He gave their crops to the destroying locust, and the fruit of their labor to the locust.
+- [00:49:28](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2968) — He destroyed their vines with hail, and the sycamores with frost.
+- [00:49:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2971) — He gave over their cattle to the hail, and their flocks to thunderbolts.
+- [00:49:35](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2975) — He let loose on them his burning anger, wrath, indignation, and distress, a company of destroying angels.
+- [00:49:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2981) — He made a path for his anger.
+- [00:49:43](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2983) — He did not spare them from death, but gave their lives over to the plague.
+- [00:49:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2993) — The first fruits of their strength in the tents of Ham.
+- [00:49:57](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=2997) — So it's come even to the final of the plagues.
+- [00:50:01](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3001) — The plague of the firstborn, the death of the firstborn, which would be for the people of God the Passover, become the Passover for them, as they followed the Lord's instruction.
+- [00:50:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3014) — And he would lead them out of Egypt.
+- [00:50:15](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3015) — Verse 52, then he led out his people like sheep and guided them in the wilderness like a flock.
+- [00:50:21](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3021) — He led them to safety so that they were not afraid.
+- [00:50:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3024) — But the sea overwhelmed their enemies, and he brought them to his holy land, to the mountain which his right hand had won.
+- [00:50:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3031) — He drove out nations before them.
+- [00:50:34](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3034) — This is the conquest.
+- [00:50:35](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3035) — He apportioned them for a possession and settled the tribes of Israel in their tents.
+- [00:50:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3041) — So God has fulfilled his promise to bring them to the promised land, to the holy land, and he's commissioned them on their conquest to drive out the inhabiting nations.
+- [00:50:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3054) — Verse 56.
+- [00:50:55](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3055) — Yet they tested and rebelled against the most high God and did not keep his testimonies, but turned away and acted treacherously like their fathers.
+- [00:51:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3066) — They twisted like a deceitful bow, for they provoked him to anger with their high places.
+- [00:51:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3072) — Those high places were shrines to other gods.
+- [00:51:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3077) — They moved him to jealousy with their idols.
+- [00:51:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3083) — So a 56 is another yet, or in spite of, just like we've seen before.
+- [00:51:30](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3090) — Their response to God's wonders and God's mercy is that they still sinned more against him.
+- [00:51:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3101) — Verse 59, when God heard, he was full of wrath, and he utterly rejected Israel.
+- [00:51:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3114) — Shiloh is in Ephraim, the tent where he dwelt among mankind, and delivered his power to captivity, his glory to the hand of the foe.
+- [00:52:02](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3122) — He gave his people over to the sword and vented his wrath on his heritage.
+- [00:52:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3127) — Fire devoured their young men, and their young women had no marriage song.
+- [00:52:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3131) — Their priests fell by the sword, and their widows made no lamentation.
+- [00:52:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3136) — What is this chapter in the psalmist's history lesson?
+- [00:52:19](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3139) — Well, after the conquest under Joshua, the tabernacle and the Ark of the Covenant were set or established in the city of Shiloh.
+- [00:52:30](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3150) — This is referring to God in his wrath, allowing the Philistines to defeat Israel in battle and capture the ark.
+- [00:52:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3161) — This is recorded in 1 Samuel chapters 4 through 6.
+- [00:52:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3170) — This is quite a marvelous history.
+- [00:52:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3172) — It's a marvelous lesson for them.
+- [00:52:56](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3176) — Verse 65.
+- [00:52:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3178) — Then, this is a turning point.
+- [00:53:01](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3181) — Then the Lord awoke as from sleep, like a strong man shouting because of wine.
+- [00:53:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3186) — Now, this is a return to God's mighty favor and works as if with the vigor of a warrior.
+- [00:53:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3194) — Verse 66, and he put his adversaries to rout.
+- [00:53:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3197) — He put them to everlasting shame.
+- [00:53:19](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3199) — He rejected the tent of Joseph.
+- [00:53:22](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3202) — He did not choose the tribe of Ephraim.
+- [00:53:27](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3207) — But he chose the tribe of Judah, Mount Zion, which he loves.
+- [00:53:31](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3211) — Mount Zion is a reference to Jerusalem.
+- [00:53:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3213) — Verse 69, he built his sanctuary like the high heavens, like the earth which he has founded forever.
+- [00:53:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3220) — Somewhat of a full circle here from the beginning of this history, but it's actually a different historical context.
+- [00:53:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3228) — Shiloh in the territory of Ephraim would not be the host of the temple.
+- [00:53:55](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3235) — God chose Jerusalem in Judah for the location of his glorious temple.
+- [00:54:04](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3244) — And he rounds this history out, speaking of King David, verse 70.
+- [00:54:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3249) — He chose David his servant, took him from the sheepfolds from following the nursing use and brought him to shepherd Jacob, his people, Israel, his inheritance.
+- [00:54:18](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3258) — With upright heart he shepherded them and guided them with his skillful hand.
+- [00:54:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3263) — We have the great King David.
+- [00:54:27](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3267) — Throughout the Psalms, many of the Psalms have an important theme of rejoicing over the king.
+- [00:54:36](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3276) — The king as a head over the people of God.
+- [00:54:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3280) — He is representative, the glory of the king would be a representation of the glory of God's people, which is supposed to reflect the glory of God, the might of the nation as God's people.
+- [00:54:51](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3291) — David was of the line of Judah, and he was revered as the great warrior king who would lead Israel and who led Israel into its greatest days of history.
+- [00:55:02](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3302) — And so the Psalm requires no further conclusion, as the central purpose should be present throughout the told history here.
+- [00:55:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3313) — So we must understand the importance of learning from the past.
+- [00:55:22](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3322) — Learning from the past.
+- [00:55:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3324) — God's works remind us of who he is.
+- [00:55:28](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3328) — God's relationship with his people, Old Testament Israel, and the New Testament church contain endless testimonies of the grace of God in so many ways.
+- [00:55:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3349) — And God's mercy.
+- [00:55:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3353) — Sometimes the consequences and the discipline as well.
+- [00:55:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3358) — But as we strive for the Lord, we seek his mercy.
+- [00:56:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3363) — But the second lesson illustrated in this psalm is the importance of genuinely passing the faith to the next generation.
+- [00:56:11](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3371) — We know this.
+- [00:56:12](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3372) — We know this.
+- [00:56:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3374) — Do we do this?
+- [00:56:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3376) — Do we do this?
+- [00:56:17](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3377) — For a handful of years now, we've seen another type of exodus.
+- [00:56:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3383) — You may have heard there are this grisly statistics out there about kids who are raised in Bible believing churches who leave the faith when they leave their parents' homes.
+- [00:56:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3398) — We read earlier from Judges chapter 2, following the death of Joshua.
+- [00:56:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3404) — The last verse there I read was verse 10.
+- [00:56:47](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3407) — All that generation, Joshua's generation, were gathered to their fathers.
+- [00:56:51](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3411) — And there arose another generation after them who did not know the Lord or the work that he had done for Israel.
+- [00:56:57](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3417) — That passage continues.
+- [00:57:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3423) — Did what was evil in the sight of the Lord, and they served the Baals.
+- [00:57:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3427) — They served false gods.
+- [00:57:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3429) — They abandoned, it reads, they abandoned the Lord, the God of their fathers who had brought them out of the land of Egypt.
+- [00:57:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3436) — They went after other gods from among the gods of the peoples who were around them and bowed down to them.
+- [00:57:24](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3444) — And they provoked the Lord to anger.
+- [00:57:26](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3446) — They abandoned the Lord and served the Baals and the Astra.
+- [00:57:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3453) — By contrast, consider the testimony of Timothy, as Paul relates in the passage Pastor Mike read earlier this morning.
+- [00:57:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3465) — Paul writes to Timothy, as for you, continue in what you have learned and firmly believed, knowing from whom you learned it, and how from childhood you have been acquainted with the sacred writings which are able to make you wise for salvation through faith in Christ Jesus.
+- [00:58:06](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3486) — One might wonder if at times or how well we grapple with the temptation of expending more of our energy, making sure the next generation has the best worldly goods, a full slate of experiences, a strong education, a robust experience in sports or extracurricular activities, even the proper political persuasions, versus expending our energy on the development of the faith of the next generation.
+- [00:58:44](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3524) — Not just with our words of instruction, but our example to the next generation.
+- [00:58:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3530) — The devotions of our times and energies.
+- [00:58:53](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3533) — The prophet Joel wrote in the opening of his prophecy.
+- [00:58:58](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3538) — He said, Hear this, you elders, give year all inhabitants of the land.
+- [00:59:02](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3542) — Has such a thing happened in your days or in the days of your fathers?
+- [00:59:05](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3545) — Tell it to your children.
+- [00:59:07](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3547) — And let your children tell their children and their children to another generation.
+- [00:59:14](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3554) — We should have an eye not just to our children, but even our children's children.
+- [00:59:19](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3559) — How are we raising up the next generation so they can raise up the next generation?
+- [00:59:25](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3565) — What if you don't have kids or don't have kids in the house?
+- [00:59:27](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3567) — If your kids are out of the house, you can pray for them.
+- [00:59:29](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3569) — You can still minister to them depending on your relationship or setting.
+- [00:59:33](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3573) — We can support them, we can support one another in the growth of our faith, or even in reaching them with the gospel.
+- [00:59:45](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3585) — How do we minister to our extended families?
+- [00:59:49](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3589) — Our church family as we minister to one another, disciple one another, serve with one another.
+- [00:59:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3594) — And one fresh example, by the way, and I'm not going to call this a gratuitous plug because it's not.
+- [01:00:02](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3602) — As we gear up for VBS, as we reach out to our community with the gospel to change lives, to impact families, and to minister to the generations around us.
+- [01:00:16](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3616) — May we be faithful.
+- [01:00:19](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3619) — May we be faithful.
+- [01:00:23](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3623) — May we strive together.
+- [01:00:25](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3625) — May we learn from God's mighty works and the testimonies of one another and his people that have gone before us.
+- [01:00:36](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3636) — Amen.
+- [01:00:37](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3637) — Amen.
+- [01:00:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3638) — Let's pray.
+- [01:00:38](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3638) — Lord, we give you great thanks this morning.
+- [01:00:40](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3640) — You are so good.
+- [01:00:41](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3641) — You have revealed yourself, shown yourself to us, Lord, in so many ways, and we praise you.
+- [01:00:47](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3647) — We praise you.
+- [01:00:48](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3648) — We give you great thanks.
+- [01:00:50](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3650) — Have your way among us, Lord God.
+- [01:00:52](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3652) — In Jesus' name we pray.
+- [01:00:54](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3654) — Amen.
+- [01:00:55](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3655) — By way of benediction, Psalm 112, 1 and 2 says, Praise the Lord.
+- [01:00:59](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3659) — Blessed is the man who fears the Lord, who greatly delights in his commandments.
+- [01:01:03](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3663) — His offspring will be mighty in the land, the generation of the upright will be blessed.
+- [01:01:09](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3669) — Church, you're dismissed for five minutes before we meet to talk about BBS.
+- [01:01:13](https://www.youtube.com/watch?v=nTa5NOiyKNY&t=3673) — God bless you.

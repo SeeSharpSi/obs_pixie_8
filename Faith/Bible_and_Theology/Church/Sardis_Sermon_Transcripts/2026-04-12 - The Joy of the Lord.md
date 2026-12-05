@@ -1,0 +1,340 @@
+---
+title: "The Joy of the Lord"
+passage: "1 Peter 1:8-9"
+youtube: "https://www.youtube.com/watch?v=W6vwFlk0BwQ"
+speaker: "Rob Tompkins"
+date: 2026-04-12
+church: "Sardis Baptist Church"
+---
+
+# The Joy of the Lord
+
+[Watch on YouTube](https://www.youtube.com/watch?v=W6vwFlk0BwQ)
+
+**Passage:** 1 Peter 1:8-9
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=0) — Well good morning, everybody.
+- [00:00:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1) — Good morning.
+- [00:00:02](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2) — Morning.
+- [00:00:03](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=3) — Good morning.
+- [00:00:14](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=14) — Please take your Bibles and turn over to 1 Peter.
+- [00:00:21](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=21) — First Peter, chapter 1.
+- [00:00:35](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=35) — First Peter chapter 1.
+- [00:00:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=43) — We'll consider a little bit more of this chapter a little later in our message this morning.
+- [00:00:49](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=49) — But look at verse 8, verses 8 and 9.
+- [00:00:55](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=55) — I'm going to read these two verses.
+- [00:01:02](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=62) — Though you have not seen him, you love him.
+- [00:01:05](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=65) — Though you do not now see him, you believe in him and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the salvation of your souls.
+- [00:01:27](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=87) — Psalm 84 begins with these words.
+- [00:01:53](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=113) — Let's pray.
+- [00:01:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=116) — Lord God, thank you so much for allowing us to gather together this morning as the body of Christ to fellowship together and to sing and worship together.
+- [00:02:11](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=131) — And Lord, we uh just thank you that we're just able to have this time on this first day of the week to magnify you corporately.
+- [00:02:23](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=143) — And we pray that you would have your way in this message now.
+- [00:02:30](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=150) — And as we consider the joy of the Lord, the joy of you, our Lord.
+- [00:02:39](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=159) — In Jesus' name we pray.
+- [00:02:41](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=161) — Amen.
+- [00:02:44](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=164) — C.S.
+- [00:02:45](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=165) — Lewis wrote a book published in 1955 about his journey to Christ.
+- [00:02:52](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=172) — And he titled it Surprised by Joy.
+- [00:02:57](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=177) — Now you've probably heard of C.S.
+- [00:03:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=180) — Lewis and know some things or another about C.S.
+- [00:03:03](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=183) — Lewis.
+- [00:03:04](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=184) — So as you may or may not know, he was a British author and scholar, and he was a very influential Christian apologist.
+- [00:03:13](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=193) — He was born in 1898.
+- [00:03:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=196) — Did you realize that long ago?
+- [00:03:17](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=197) — And he died in 1963.
+- [00:03:20](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=200) — So he lived through both of the world wars.
+- [00:03:23](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=203) — Not only that, he actually served in the British army in both world wars.
+- [00:03:29](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=209) — Between those two world wars, he experiences conversion to Christ in 1931.
+- [00:03:35](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=215) — He is probably best known for his Chronicles of Narnia and even the best known of the books of the Chronicles, The Lion, The Witch, and the Wardrobe.
+- [00:03:48](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=228) — Now this book, Surprised by Joy, the full title of the book is Surprised by Joy, The Shape of My Early Life.
+- [00:03:57](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=237) — And here Lewis presents.
+- [00:04:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=240) — His journey to Christianity, to the Lordship of Christ in his life, and that it sprang out of a search for joy.
+- [00:04:13](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=253) — Now, when he says that it sprang out of a search for joy, he wasn't just pursuing pleasures and happiness, but for him, it was a search for something that would be transcendent, deeper than something based simply on his circumstances or pleasure.
+- [00:04:35](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=275) — So as C.S.
+- [00:04:36](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=276) — Lewis considered life and time and even pain and existence, his goal was to root this pursuit, this search in what he understood to be really true.
+- [00:04:57](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=297) — Alright.
+- [00:04:59](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=299) — So he wanted to divorce it from things that would be fanciful or just opinion or feelings, and certainly from falsehoods.
+- [00:05:12](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=312) — And this pursuit would lead C.S.
+- [00:05:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=316) — Lewis initially out of atheism to theism, so out of his perspective that there was no God and materialism to a belief that God was real, but he realized he wasn't done yet.
+- [00:05:38](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=338) — And this pursuit would in fact eventually lead him to the Lord and Savior, Jesus Christ and his Christian faith.
+- [00:05:49](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=349) — So he would through this, and he details in his book, Surprised by Joy, that this pursuit would lead him to understand that ultimate joy, real joy, transcendent joy is found only in God.
+- [00:06:07](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=367) — So as we consider this joy this morning, we're going to ask some questions.
+- [00:06:13](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=373) — The first question we're going to ask is what is this joy?
+- [00:06:17](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=377) — What's the nature of this joy?
+- [00:06:20](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=380) — Where does it, where does it come from?
+- [00:06:25](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=385) — In Psalm 43, the psalmist prays to God in the midst of his turmoil, send out your light and your truth.
+- [00:06:39](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=399) — Let them lead me, let them bring me to your holy hill and to your dwelling.
+- [00:06:45](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=405) — Then I will go to the altar of God, to God, my exceeding joy, and I will praise you with the liar.
+- [00:06:53](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=413) — O God, my God.
+- [00:06:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=416) — Now, when we talk about joy in terms of the Christian faith, a lot of times these discussions and conversations take up this in terms of a setting a deeper abiding joy versus a circumstantial and fleeting happiness.
+- [00:07:26](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=446) — We might pit it as joy versus happiness.
+- [00:07:31](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=451) — Now let's be clear about a couple of things.
+- [00:07:36](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=456) — What we're talking about in these concepts isn't something that is about the English definitions of these words, which are vastly overlapping.
+- [00:07:45](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=465) — But we're talking about biblical concepts here.
+- [00:07:47](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=467) — And really, also to be clear, in Scripture, and you can take it all the way back to the original languages of the Hebrew and the Greek, there are many words that are used to.
+- [00:08:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=480) — Express joy and happiness throughout the pages of Scripture.
+- [00:08:04](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=484) — A lot of times they're used synonymously or in variously different or even overlapping senses, but still the idea of a deep abiding joy versus a fleeting temporal happiness is a dynamic that is absolutely biblical and important.
+- [00:08:36](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=516) — You could express this as far as the dynamic of a genuine spiritual joy versus a transient or sometimes even false worldly happiness.
+- [00:08:51](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=531) — So I will often use the phrases here this morning of a Christian joy versus a worldly happiness to demarcate those.
+- [00:09:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=541) — Now then Christian joy differs in several respects from worldly happiness.
+- [00:09:11](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=551) — And chief among those respects is how they relate to our circumstances.
+- [00:09:18](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=558) — And I don't think that I'm talking about anything at this point that's really too terribly novel to any of us in here, all right.
+- [00:09:26](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=566) — The world typically tends to understand happiness as an emotion, an emotion that stems from our present experiences, all right.
+- [00:09:41](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=581) — Christian joy, however, operates on a deeper level than emotion.
+- [00:09:48](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=588) — And so, for example, Paul, the apostle could exhort believers to rejoice in the Lord always, despite their circumstances, and even why he, while he himself was facing imprisonment and execution to rejoice in the Lord.
+- [00:10:10](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=610) — Experiencing true Christian joy means to orient one's core emotional well-being and disposition around the gospel and one's relationship with God and God's purposes and truth.
+- [00:10:35](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=635) — These then will empower the believer to respond in faith to his circumstances.
+- [00:10:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=643) — Okay.
+- [00:11:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=660) — Christian joy, on the other hand, while not denying these things, denying them in the world at large or personally in each of our lives, it meets them head on.
+- [00:11:17](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=677) — It acknowledges them, realizes them, and meets them head on.
+- [00:11:21](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=681) — Christian joy, folks, is not about putting on a happy face.
+- [00:11:28](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=688) — Amen.
+- [00:11:32](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=692) — Christian joy is rooted in who God is, the gospel, and the ultimate expectation of future glory.
+- [00:11:42](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=702) — In John chapter 15, Jesus is relating to his disciples the analogy of the vine and the branches.
+- [00:11:50](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=710) — All right.
+- [00:11:51](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=711) — So in this chapter and in this analogy, Jesus is the vine.
+- [00:11:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=716) — Jesus is the source of.
+- [00:12:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=720) — Life.
+- [00:12:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=721) — And his followers, his people are the branches.
+- [00:12:07](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=727) — We, the branches, find our life and nourishment from Jesus, the vine.
+- [00:12:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=736) — In verse 4, Jesus says, abide in me, and I in you.
+- [00:12:23](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=743) — As the branch cannot bear fruit by itself, okay, that is the fruit of the Christian faith, the fruit of the kingdom of God.
+- [00:12:31](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=751) — So as the branch cannot bear fruit by itself unless it abides in the vine, neither can you, unless you abide in me.
+- [00:12:41](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=761) — Jesus would continue over the next several verses to unpack this a bit more, and then conclude in verse 11, these things I have spoken to you, that my joy may be in you, and that your joy may be full.
+- [00:13:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=796) — And the enjoyment of him is the only happiness with which our souls can be satisfied.
+- [00:13:25](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=805) — To go to heaven fully to enjoy God is infinitely better than the most pleasant accommodations here.
+- [00:13:33](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=813) — He says, Fathers and mothers, husbands, wives, or children, or the company of earthly friends are but shadows, but the enjoyment of God is the substance.
+- [00:13:46](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=826) — These are but scattered beams, but God is the sun.
+- [00:13:50](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=830) — These are but streams, but God is the fountain.
+- [00:13:54](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=834) — These are but drops, but God is the ocean.
+- [00:14:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=840) — Turn over in your Bibles, if you would, to Psalm 16.
+- [00:14:05](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=845) — Psalm 16.
+- [00:14:20](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=860) — And we could consider the entirety of the Psalm.
+- [00:14:23](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=863) — It's not a long one, but for time, I'm actually going to begin in verse 7.
+- [00:14:28](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=868) — I'm going to begin in verse 7.
+- [00:14:37](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=877) — Okay.
+- [00:14:38](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=878) — I bless the Lord, who gives me counsel.
+- [00:14:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=883) — In the night also my heart instructs me.
+- [00:14:48](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=888) — I have set the Lord always before me.
+- [00:14:55](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=895) — Because he is at my right hand, I shall not be shaken.
+- [00:15:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=900) — Therefore, verse 9, therefore my heart is glad.
+- [00:15:04](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=904) — See, it's not the word joy here, but we're talking about the same idea here.
+- [00:15:08](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=908) — And my whole being rejoices, my flesh also dwells secure.
+- [00:15:14](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=914) — For you will not abandon my soul to Sheol, that is the grave, or let your holy one see corruption.
+- [00:15:24](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=924) — You make known to me the path of life.
+- [00:15:28](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=928) — In your presence there is fullness of joy.
+- [00:15:32](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=932) — At your right hand are pleasures forevermore.
+- [00:15:40](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=940) — And even in even greater definition, our joy is rooted in Jesus Christ and the gospel.
+- [00:15:55](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=955) — In Isaiah, yes, in the Old Testament, Isaiah chapter 60.
+- [00:16:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=960) — This is one example, okay, of a foreshadowing of the Messiah and the gospel.
+- [00:16:08](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=968) — Isaiah 61, the prophet Isaiah, he keys into what at that time was a future hope of Messiah and gospel.
+- [00:16:22](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=982) — And in verse 10, the prophet exclaims, I will greatly rejoice.
+- [00:16:28](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=988) — I will greatly rejoice in the Lord.
+- [00:16:31](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=991) — My soul shall exult in my God.
+- [00:16:34](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=994) — For he has clothed me with garments of salvation.
+- [00:16:39](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=999) — He has covered me with the robe of righteousness.
+- [00:16:42](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1002) — He has placed these on me.
+- [00:16:45](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1005) — He has imputed righteousness to me.
+- [00:16:50](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1010) — And thus I exult, I rejoice, I have deep ultimate joy in him.
+- [00:16:59](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1019) — Now back to the first chapter of 1 Peter.
+- [00:17:04](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1024) — Okay, we're gonna turn back there.
+- [00:17:20](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1040) — In this letter, after his opening, Peter encourages the brothers and sisters with this, starting in verse 3.
+- [00:17:35](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1055) — Blessed be the God and Father of our Lord Jesus Christ, according to his great mercy.
+- [00:17:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1063) — Now I want you to see the gospel in all of this.
+- [00:17:45](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1065) — According to his great mercy, he has caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead, to an inheritance that is imperishable, undefiled and unfading, kept in heaven for you, who by God's power are being guarded through faith for a salvation, ready to be revealed in the last time.
+- [00:18:09](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1089) — Now that salvation ready to be revealed in the last time, that's the sense of glorification, the final consummation of our salvation.
+- [00:18:19](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1099) — Verse 6.
+- [00:18:21](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1101) — In this you rejoice, though, now for a little while, if necessary, you have been grieved by various trials.
+- [00:18:32](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1112) — And he talks about the reason for those trials in verse 7, so that the tested genuineness of your faith, more precious than gold that perishes, though it is tested by fire, may be found to be to result in praise and glory and honor at the revelation of Jesus Christ.
+- [00:18:47](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1127) — In verse 8.
+- [00:18:52](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1132) — Though you do not now see him, you believe in him and rejoice with joy that is inexpressible and filled with glory, obtaining the outcome of your faith, the salvation of your souls.
+- [00:19:08](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1148) — In high definition, we rejoice in Jesus Christ by way of and virtue of the gospel.
+- [00:19:19](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1159) — Amen.
+- [00:19:33](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1173) — No, I'm sorry, George Whitefield didn't write this.
+- [00:19:36](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1176) — This devotional was influential on George Whitefield of the Great Awakening, all right.
+- [00:19:41](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1181) — But Henry Scougal wrote this devotional, and he relates this.
+- [00:19:45](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1185) — Never does a soul know what solid joy and substantial pleasure is till that soul gives itself up to the author of its being and can say from an inward sense and feeling.
+- [00:20:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1200) — My beloved is mine and I am his.
+- [00:20:05](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1205) — I am content to be anything for him and care not for myself, but that I may serve him.
+- [00:20:11](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1211) — That is our Lord Jesus.
+- [00:20:14](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1214) — This is the joy of the Lord from the Lord by virtue of the gospel of Jesus Christ.
+- [00:20:26](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1226) — This is the joy of the Christian faith.
+- [00:20:29](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1229) — This is the joy that is genuine and ultimate that is spiritual.
+- [00:20:36](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1236) — The Bible relates is the privilege of God's people.
+- [00:20:44](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1244) — And so let's consider how our joy in the Lord may play out in three different types of life circumstances.
+- [00:20:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1256) — Namely, good times, hardship, and uncertainty.
+- [00:21:02](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1262) — Each of these could be a sermon or sermon series of their own.
+- [00:21:08](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1268) — So we're going to sort of skip a rock across the surface of these, but hopefully in ways that are edifying, honoring the Lord, and meaningful for us today.
+- [00:21:18](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1278) — So think about the good times, the good times.
+- [00:21:23](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1283) — Psalm 4, 7.
+- [00:21:25](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1285) — You, O Lord, have put more joy in my heart than they have when their grain and wine abound.
+- [00:21:38](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1298) — All right, which don't define our joy, but in those good times, nonetheless, we have joy.
+- [00:21:52](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1312) — They bring positive feelings very naturally.
+- [00:21:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1316) — Now, but again, as believers, we should not be satisfied merely with pleasure, but to understand, take in and filter this through the lens of true joy.
+- [00:22:22](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1342) — And so we would be reminded to give thanks.
+- [00:22:28](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1348) — We would also think to situate these blessings per God's grace, God's goodness to us.
+- [00:22:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1363) — Furthermore, this is where it can get can get actually hard for us.
+- [00:22:50](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1370) — We in the good times we would want to beware of by setting these as a potential source of joy, we would want to be aware of drifting into idolatry.
+- [00:23:07](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1387) — In other words, again, deriving a false joy or a deeper joy from these earthly blessings which could cause us to pursue them with wrong motives or with wrong means.
+- [00:23:33](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1413) — For example, when we have the blessings of comfort and security and provision, we would make sure not to derive our deeper joy from those, or begin to pursue comfort, pursue security,
+- [00:24:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1440) — Pursue success, pursue the esteem of other people in idolatrous ways, in the ways that we should only be pursuing the Lord.
+- [00:24:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1456) — Also in good times, because of our rest in the joy of the Lord, it allows us greater freedom to steward these earthly blessings, these temporal blessings, and leverage them for ministry, for the church, for the gospel, and to remember first the kingdom of God.
+- [00:24:52](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1492) — In First Chronicles chapter 29, first Chronicles chapter 29.
+- [00:25:03](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1503) — In this moment in the life of the Israelites.
+- [00:25:09](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1509) — So King David has been moved to build God a temple.
+- [00:25:33](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1533) — But David was given the blessing of helping to plan for it and gather the resources.
+- [00:25:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1543) — And so they gathered resources from the people for the temple.
+- [00:25:52](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1552) — And in 1 Chronicles 29, they've gathered these resources for the temple, and now they're coming together and they're going to worship together.
+- [00:26:03](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1563) — Again, they've not gone into the building phase, as it were, but they are rejoicing together and giving thanks for, yes, for God's provision.
+- [00:26:14](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1574) — And David is very, very thankful for the response of the people in giving of the resources.
+- [00:26:22](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1582) — And as they're gathered together, David prays, and in 1 Chronicles 29, verses 14 to 17, David prays, King David prays before the people.
+- [00:26:39](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1599) — But who am I, and what is my people, that we should be able thus to offer willingly?
+- [00:26:48](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1608) — For all things come from you, and of your own have we given you.
+- [00:26:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1616) — For we are strangers before you and sojourners as all our fathers were.
+- [00:27:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1621) — Our days on earth are like a shadow, and there's no abiding, no abiding on this earth.
+- [00:27:06](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1626) — Okay.
+- [00:27:07](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1627) — Oh Lord God, all this abundance that we have provided for building you a house and for your holy name comes from your hand and is all your own.
+- [00:27:18](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1638) — I know, my God, that you test the heart and have pleasure in uprightness.
+- [00:27:24](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1644) — In the uprightness of my heart, I have freely offered all these things, and now I have seen your people who are present here offering freely and joyously to you.
+- [00:27:39](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1659) — In the good times, in the blessings, we root our joy always and anchor it in the Lord.
+- [00:27:53](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1673) — Now, let's consider the next circumstance, the circumstance of hardship.
+- [00:28:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1681) — Scripture tackles joy in hardship head on, folks.
+- [00:28:10](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1690) — There are so many scriptures that we can go to to help us to see God's truth and blessing and the joy that is that is ours to not forfeit in hardship.
+- [00:28:32](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1712) — For example, as the apostle James opens his letter, James chapter one, verses two and two to four recount, count it all joy, my brothers, when you meet trials of various kinds.
+- [00:28:52](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1732) — And he tells them, God has a purpose for them.
+- [00:28:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1736) — He says, For you know that the testing of your faith produces steadfastness, and let steadfastness have its full effect, that you may be perfect and complete, lacking in nothing.
+- [00:29:08](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1748) — It has a sanctifying value.
+- [00:29:17](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1757) — Now in the fire, this can be hard.
+- [00:29:36](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1776) — Suffering.
+- [00:29:40](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1780) — Whether that suffering stems from persecution or sin or God's rod of discipline, or from what we might even call natural suffering, that's sickness and natural disasters.
+- [00:29:58](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1798) — Having joy in hardship isn't about denying pain or hurt.
+- [00:30:09](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1809) — But rather it's in the recognition of the pain and the hurt, working through it, exercising our faith in it, that we realize that our anchor and our refuge is bigger than our circumstances.
+- [00:30:34](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1834) — So this deep abiding joy rests in God's sovereignty and God's goodness.
+- [00:30:46](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1846) — Again, through the gospel, that God is with us, and that God is faithful.
+- [00:30:57](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1857) — It's probably an often quoted verse from John 16, where Jesus tells his disciples.
+- [00:31:11](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1871) — He says, I've said these things that in me you may have peace, that in me you may have peace.
+- [00:31:19](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1879) — In the world you will have, not might have, will have tribulation, but take heart.
+- [00:31:27](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1887) — I have overcome the world.
+- [00:31:33](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1893) — But even more than that, we have joy in the Lord, and this is what Peter keys into more.
+- [00:31:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1903) — We have joy in the Lord because of our ultimate hope.
+- [00:31:48](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1908) — An eternal perspective which ultimately trumps our worldly struggles.
+- [00:31:52](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1912) — Again, we saw that in the first Peter chapter one passage.
+- [00:31:57](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1917) — We know this marvelous promise from Romans.
+- [00:32:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1920) — 8 verse 18, Paul says, I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.
+- [00:32:12](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1932) — So, brothers and sisters, hardship need not in the pain, hardship need not steal our deep abiding joy in the Lord.
+- [00:32:29](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1949) — God has purpose.
+- [00:32:32](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1952) — We have hope.
+- [00:32:38](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1958) — Let's consider the testimony of Corey Tenboom.
+- [00:32:44](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1964) — You may know about Cory Tenboom.
+- [00:32:47](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1967) — She and her family lived in the Netherlands during World War II, where they ran a watch repair shop.
+- [00:32:59](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1979) — Okay.
+- [00:33:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1980) — But beneath their home, they built a secret hiding place to shelter Jews fleeing Nazi persecution.
+- [00:33:10](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1990) — Despite the risk, they chose to act out of their Christian love and faith.
+- [00:33:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=1996) — But in 1944, they were discovered.
+- [00:33:21](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2001) — And the Gestapo came and arrested Corey and her sister Betsy and their elderly father.
+- [00:33:31](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2011) — Shortly after the arrest, their father passed away, and Corey and Betsy were taken to one of the Nazi concentration camps, which, as you can imagine, was full of terrible conditions and evil and death.
+- [00:33:51](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2031) — She details much of this in her book, The Hiding Place.
+- [00:33:57](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2037) — Now, despite this hardship all around them, Corey's sister, Betsy, provided an anchor for Corey in her unwavering faith and joy.
+- [00:34:17](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2057) — Corey relates that to her it shone ever brightly.
+- [00:34:26](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2066) — Betsy would tell Cory, there is no pit so deep that God's love is not deeper still.
+- [00:34:34](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2074) — These words became a source of strength not only for Corey, but even many of the other prisoners who were around them.
+- [00:34:41](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2081) — Betsy's faith remained steadfast until the end when she passed away in the camp.
+- [00:34:50](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2090) — Corey would survive, and she would go on to speak and write of a gospel message of forgiveness and joy that comes from trusting God even in the darkest valleys.
+- [00:35:12](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2112) — Corey often said, joy runs deeper than despair.
+- [00:35:18](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2118) — To her, it was a testimony of the sustaining power of God's presence.
+- [00:35:29](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2129) — The third type of circumstance that we'll consider for a moment is the circumstance of uncertainty.
+- [00:35:40](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2140) — Now, as believers, we should grapple with uncertainty in much the same respect as how we grapple with hardship.
+- [00:35:54](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2154) — Okay, which is also to say that we need not forfeit our joy on account of uncertainty.
+- [00:36:06](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2166) — Resting in his peace, resting in our Lord as our rock and our hope, practicing his presence, realize his sovereignty and purposes in uncertainty.
+- [00:36:28](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2188) — And so even as we search for wisdom in decisions that need to be made in uncertain times, we can trust the promise of again Romans chapter 8, now verse 28, that all things work for the good for those who are called according to his purpose.
+- [00:36:54](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2214) — The world can't say that.
+- [00:36:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2216) — The unbeliever cannot rest in that promise.
+- [00:37:06](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2226) — But the child of God can must.
+- [00:37:14](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2234) — And then we can agree with the prophet Nehemiah that the joy of the Lord is my strength.
+- [00:37:23](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2243) — My strength.
+- [00:37:28](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2248) — And so in all of this, we are a people of joy.
+- [00:37:37](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2257) — We are a people of joy.
+- [00:37:39](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2259) — And joy is a mark of the people of God.
+- [00:38:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2281) — So soundly.
+- [00:38:02](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2282) — I mean, just a couple from Psalm chapter 5.
+- [00:38:05](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2285) — But let all who take refuge in you rejoice.
+- [00:38:08](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2288) — Let them ever sing for joy and spread your protection over them, that those who love your name may exalt you.
+- [00:38:17](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2297) — In Psalm 20, may we shout for joy over your salvation, and in the name of our God set up our banners.
+- [00:38:25](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2305) — Psalm 40, which we heard earlier, but may all may all who seek you rejoice and be glad in you.
+- [00:38:33](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2313) — May those who love your salvation say continually, great is the Lord.
+- [00:38:38](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2318) — Psalm 68, but the righteous shall be glad.
+- [00:38:42](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2322) — They shall exult before God.
+- [00:38:44](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2324) — They shall be jubilant with joy.
+- [00:38:48](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2328) — So many more expressions in the New Testament, or Philippians 4, 4, rejoice in the Lord always.
+- [00:38:58](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2338) — And again I say, rejoice.
+- [00:39:02](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2342) — In Romans 14, 17, for the kingdom of God, for the kingdom of God is not a matter of eating and drinking, but of righteousness and peace and joy in the Holy Spirit.
+- [00:39:20](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2360) — So in conclusion,
+- [00:39:25](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2365) — This morning, brothers and sisters, if you are a child of God, if you are a child of God, understand.
+- [00:39:42](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2382) — We don't manufacture this joy.
+- [00:39:53](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2393) — We seek to understand it, to grow in it, to realize it.
+- [00:39:57](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2397) — We don't earn it.
+- [00:39:59](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2399) — We don't manufacture it.
+- [00:40:00](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2400) — We don't earn it.
+- [00:40:04](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2404) — We realize it.
+- [00:40:07](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2407) — We reckon it.
+- [00:40:11](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2411) — From God by the gospel.
+- [00:40:19](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2419) — Of his presence, his promises, future hope, and present blessing.
+- [00:40:31](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2431) — Then we strive to not forfeit this joy when we encounter the circumstances of life.
+- [00:40:41](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2441) — The good times, the hard times and the uncertainties.
+- [00:40:46](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2446) — So consider.
+- [00:40:49](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2449) — I'm sure all of us have work to do in some areas of our lives in this regard.
+- [00:40:55](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2455) — I know I do.
+- [00:40:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2456) — I know I do.
+- [00:40:57](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2457) — I know I do.
+- [00:40:59](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2459) — I've got it right here.
+- [00:41:02](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2462) — And I pray God will continue to reveal to me where I need to do work, where my faith needs to grow.
+- [00:41:15](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2475) — Now for others, and this is for anyone in here, or a message for us to take.
+- [00:41:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2503) — The promises, and we say this, pleading and in love.
+- [00:41:51](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2511) — The promises are not for the person still in the darkness of his sin, who's without Christ.
+- [00:42:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2521) — They cannot realize these promises.
+- [00:42:04](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2524) — They don't possess the indwelling presence of God.
+- [00:42:08](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2528) — They don't have the future hope.
+- [00:42:11](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2531) — There is no personal basis of reality for this abiding joy.
+- [00:42:18](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2538) — There's deception.
+- [00:42:21](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2541) — There's subjective feeling, but not truth.
+- [00:42:31](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2551) — But this is the offer of the gospel.
+- [00:42:41](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2561) — Accepting.
+- [00:42:43](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2563) — Admitting, confessing the sin that's in my life, that I am a sinner separated from God and in need of saving.
+- [00:42:53](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2573) — I am separated and condemned because of my sinfulness.
+- [00:42:59](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2579) — But Christ died to pay the penalty for my sin.
+- [00:43:06](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2586) — To reconcile me to God.
+- [00:43:08](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2588) — And this gift, this gift of salvation must be received by faith.
+- [00:43:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2596) — Faith in who Christ is, faith in what Jesus has done, and the faith.
+- [00:43:26](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2606) — That turns my life over to the Lordship of Jesus Christ.
+- [00:43:38](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2618) — We'd love to talk to anyone more today about the gospel and your relationship with Jesus.
+- [00:43:50](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2630) — And friends, this is the message to the world.
+- [00:43:55](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2635) — The psalmist has written also in chapter 13, verses five and six.
+- [00:44:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2641) — But I have trusted in your steadfast love.
+- [00:44:14](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2654) — Let's pray.
+- [00:44:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2656) — Lord, we praise you today.
+- [00:44:18](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2658) — Thank you for the joy of the Lord.
+- [00:44:21](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2661) — Thank you that it gives me strength.
+- [00:44:23](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2663) — I thank you for the relationship that we can have with you, Lord God for all of these things.
+- [00:44:37](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2677) — Oh Lord.
+- [00:44:41](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2681) — Have your way with us.
+- [00:44:42](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2682) — Help us, Lord.
+- [00:44:52](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2692) — Give you full reign of our hearts, Lord.
+- [00:44:58](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2698) — To pursue holiness.
+- [00:45:01](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2701) — And to more and more fully realize the joy that you have for us as your people.
+- [00:45:10](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2710) — We pray this in Jesus' name.
+- [00:45:12](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2712) — Amen.
+- [00:45:12](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2712) — Amen.
+- [00:45:14](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2714) — Well, we're going to conclude with a song.
+- [00:45:16](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2716) — And so grab your hymnal as you stand.
+- [00:45:20](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2720) — Turn to number five hundred nine.
+- [00:45:23](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2723) — Five hundred and nine.
+- [00:45:27](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2727) — Looks up to me.
+- [00:45:28](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2728) — Oh, my faith looks up to me out of the land of Calvary.
+- [00:45:56](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2756) — Now hear me while I pray.
+- [00:46:53](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2813) — And one star is high to raise the ground.
+- [00:47:40](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2860) — Shine.
+- [00:48:06](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2886) — Amen.
+- [00:48:07](https://www.youtube.com/watch?v=W6vwFlk0BwQ&t=2887) — May the Lord bless you this week, brothers and sisters.

@@ -1,0 +1,361 @@
+---
+title: "Our Long Awaited Savior"
+passage: "Matthew 1:1-17"
+youtube: "https://www.youtube.com/watch?v=O1a51TpCz2E"
+speaker: "Rob Tompkins"
+date: 2024-12-15
+church: "Sardis Baptist Church"
+---
+
+# Our Long Awaited Savior
+
+[Watch on YouTube](https://www.youtube.com/watch?v=O1a51TpCz2E)
+
+**Passage:** Matthew 1:1-17
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=0) — The coming of the kingdom was the message of the good news.
+- [00:00:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=5) — Christ's birth announced the renewal of the kingdom.
+- [00:00:16](https://www.youtube.com/watch?v=O1a51TpCz2E&t=16) — Good morning, church family.
+- [00:00:19](https://www.youtube.com/watch?v=O1a51TpCz2E&t=19) — I just took special note just before Pastor Mike came and brought this scripture reading of the line within one of those verses of little town of Bethlehem, the hopes and fears of all the years, the hopes and fears of all the years are met in thee tonight.
+- [00:00:44](https://www.youtube.com/watch?v=O1a51TpCz2E&t=44) — And referenced that line as I was preparing the message today, but that, as you'll see, has much to do with our message this morning.
+- [00:01:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=60) — You know, as those of us who are devoted to Jesus Christ, we of course understand that Christmas is not simply about wishing Jesus a happy birthday.
+- [00:01:17](https://www.youtube.com/watch?v=O1a51TpCz2E&t=77) — Much is it merely a holiday for special season greetings and gathering together, although those can and ought to be very special as well.
+- [00:01:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=92) — But Christmas celebrates something that I would even say is beyond miraculous.
+- [00:01:39](https://www.youtube.com/watch?v=O1a51TpCz2E&t=99) — And that sounds like I'm speaking in hyperbole, beyond miraculous, but when we think about all that Christmas really is I don't think we can ever be amazed enough.
+- [00:01:57](https://www.youtube.com/watch?v=O1a51TpCz2E&t=117) — The full splendor and majesty of the many different aspects about Christmas, the aspects of the story itself, the humble aspects of Mary and Joseph, and there being no room at the inn for them, and the laying of the Christ child in the manger, the cattle feeding trough, the awesome aspects surrounding Christmas of prophecy and angelic visits, the virgin conception, the shepherds, the magi, even just God in the flesh, if nothing else, that should bring us to our knees and blow our minds.
+- [00:02:52](https://www.youtube.com/watch?v=O1a51TpCz2E&t=172) — We have in the Christmas story, we have actually the inauguration of the message of the gospel, following four hundred years of prophetic silence.
+- [00:03:09](https://www.youtube.com/watch?v=O1a51TpCz2E&t=189) — We have God with us, we have other aspects to rejoice in Christmas.
+- [00:03:17](https://www.youtube.com/watch?v=O1a51TpCz2E&t=197) — Today we're going to concentrate on the aspect of Christmas that is the coming of the long awaited Savior.
+- [00:03:28](https://www.youtube.com/watch?v=O1a51TpCz2E&t=208) — The coming of the long awaited Savior.
+- [00:03:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=212) — And even as the name of the season is called Advent, which means coming, I think perhaps sometimes as I don't know, twenty first century believers who few within our evangelical communities, a relatively small proportion come from a Jewish background.
+- [00:03:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=238) — I think there's a tendency for us to perhaps undervalue, to undervalue so much of what's behind the message of the long awaited Savior.
+- [00:04:13](https://www.youtube.com/watch?v=O1a51TpCz2E&t=253) — So let's go ahead and turn to our passage this morning in the book of Matthew, while Pastor Mike read from the second half of the first chapter and the account, when in verse 18, Matthew records now the birth of Jesus Christ took place in this way.
+- [00:04:31](https://www.youtube.com/watch?v=O1a51TpCz2E&t=271) — We're going to go back to verse 1 now and read the first part of this chapter, how Matthew begins his gospel.
+- [00:04:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=282) — So Matthew chapter 1, beginning in verse 1.
+- [00:04:47](https://www.youtube.com/watch?v=O1a51TpCz2E&t=287) — The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.
+- [00:04:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=293) — Abraham was the father of Isaac, and Isaac the father of Jacob, and Jacob the father of Judah and his brothers, and Judah, the father of Perez and Zerah by Tamar, and Perez, the father of Hezron, and Hezron the father of Ram, and Ram the father of Amenadab, and Amenadab, the father of Nashon, and Nashon the father of Salmon, and Salmon, the father of Boaz by Rahab, and Boaz the father of Obed by Ruth, and Obed, the father of Jesse, and Jesse the father of David, the king.
+- [00:05:29](https://www.youtube.com/watch?v=O1a51TpCz2E&t=329) — And David was the father of Solomon by the wife of Uriah, and Solomon, the father of Rehoboam, Rehobam the father of Abijah, and Abijah the father of Asaph, and Asap the father of Jehoshaphat, and Jehoshaphat the father of Joram, and Joam the father of Uzziah, and Uzziah the father of Jotham, and Jotham the father of Ahaz, and Ahaz the father of Hezekiah, and Hezekiah the father of Manasseh, Manasseh the father of Amos, and Amos the father of Josiah, and Josiah the father of Jeconiah and his brothers, at the time of the deportation to Babylon.
+- [00:06:09](https://www.youtube.com/watch?v=O1a51TpCz2E&t=369) — After the deportation to Babylon, Jechaniah was the father of Shaltiel, and Shaltiel the father of Zerubbabel, and Zerubbabel the father of Abid, and Abiah the father of Eliakim, and Eliakim the father of Azor, and Azor the father of Zadok, and Zadok the father of Achim, and Achim the father of Eliad, and Eliad the father of Eleazar, and Eleazar, the father of Methan, and Mathan the father of Jacob, and Jacob the father of Joseph, the husband of Mary, of whom Jesus was born, who is called Christ.
+- [00:06:44](https://www.youtube.com/watch?v=O1a51TpCz2E&t=404) — So all the generations from Abraham to David were 14 generations, and from David to the deportation to Babylon, 14 generations, and from the deportation to Babylon to Christ, 14 generations.
+- [00:07:07](https://www.youtube.com/watch?v=O1a51TpCz2E&t=427) — Let's pray.
+- [00:07:11](https://www.youtube.com/watch?v=O1a51TpCz2E&t=431) — Lord, we thank you for your holy word.
+- [00:07:13](https://www.youtube.com/watch?v=O1a51TpCz2E&t=433) — This morning, we thank you for the opportunity on this beautiful Lord's Day to gather together, worship, and fellowship, and to glorify you in our gathering together, Lord God.
+- [00:07:26](https://www.youtube.com/watch?v=O1a51TpCz2E&t=446) — And we pray that you will indeed be glorified in our message today, and as we just look closely at your word and the uh one particular aspect of the magnificence of this Advent season.
+- [00:07:47](https://www.youtube.com/watch?v=O1a51TpCz2E&t=467) — Have your way among us as we pray these things.
+- [00:07:49](https://www.youtube.com/watch?v=O1a51TpCz2E&t=469) — In Jesus' name we pray.
+- [00:07:50](https://www.youtube.com/watch?v=O1a51TpCz2E&t=470) — Amen.
+- [00:07:51](https://www.youtube.com/watch?v=O1a51TpCz2E&t=471) — So let's begin now by asking a question.
+- [00:07:56](https://www.youtube.com/watch?v=O1a51TpCz2E&t=476) — I'd like to ask a question.
+- [00:07:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=478) — As Christians, why do we study the Old Testament?
+- [00:08:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=485) — Isn't that an interesting question?
+- [00:08:07](https://www.youtube.com/watch?v=O1a51TpCz2E&t=487) — As believers of Jesus, why do we study the Old Testament?
+- [00:08:12](https://www.youtube.com/watch?v=O1a51TpCz2E&t=492) — Some might put out there that you know, as new covenant followers of Christ, we're not under the Old Testament law, and that's the Old Covenant, and we're under a new covenant.
+- [00:08:26](https://www.youtube.com/watch?v=O1a51TpCz2E&t=506) — I follow Jesus, and so I find the Old Testament to not be relevant, or maybe not just not very relevant.
+- [00:08:37](https://www.youtube.com/watch?v=O1a51TpCz2E&t=517) — Or, you know, maybe we'll just kind of loosely familiarize ourselves with the main stories of the Old Testament.
+- [00:08:48](https://www.youtube.com/watch?v=O1a51TpCz2E&t=528) — We need to have those stories down.
+- [00:08:50](https://www.youtube.com/watch?v=O1a51TpCz2E&t=530) — Noah and the Ark and David and Goliath and all of those.
+- [00:08:56](https://www.youtube.com/watch?v=O1a51TpCz2E&t=536) — Well, of course, there are many reasons why we absolutely should be studying the Old Testament as followers of Jesus Christ.
+- [00:09:09](https://www.youtube.com/watch?v=O1a51TpCz2E&t=549) — Number one, plain and simple, it is the Word of God.
+- [00:09:16](https://www.youtube.com/watch?v=O1a51TpCz2E&t=556) — All of it.
+- [00:09:17](https://www.youtube.com/watch?v=O1a51TpCz2E&t=557) — All sixty-six books, not only the twenty-seven books of the New Testament.
+- [00:09:22](https://www.youtube.com/watch?v=O1a51TpCz2E&t=562) — This is the Word of God.
+- [00:09:25](https://www.youtube.com/watch?v=O1a51TpCz2E&t=565) — All Scripture, as Paul the Apostle wrote to Timothy, and we're familiar with this Bible verse, really two verses in 2 Timothy 3, 16 and 17.
+- [00:09:34](https://www.youtube.com/watch?v=O1a51TpCz2E&t=574) — All scripture is God breathed and useful for teaching, reproof, correction, and training in righteousness, so that the man of God may be fully equipped for every good work.
+- [00:09:47](https://www.youtube.com/watch?v=O1a51TpCz2E&t=587) — All scripture is the word of God.
+- [00:09:51](https://www.youtube.com/watch?v=O1a51TpCz2E&t=591) — And it is 100% true, by the way.
+- [00:09:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=593) — It is 100% true today.
+- [00:09:57](https://www.youtube.com/watch?v=O1a51TpCz2E&t=597) — Now, it does not find the same application in our lives as what it would have found to those who lived during the days of the Old Covenant, but it is still fully true, fully God breathed, and fully useful for God's people today.
+- [00:10:22](https://www.youtube.com/watch?v=O1a51TpCz2E&t=622) — In fact, if we want a complete theology, if we want to possess a complete theology, we must study the complete revelation of God's word.
+- [00:10:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=632) — We must.
+- [00:10:34](https://www.youtube.com/watch?v=O1a51TpCz2E&t=634) — If we want to understand God fully, then we must understand how he teaches us through the full corpus of scripture.
+- [00:10:45](https://www.youtube.com/watch?v=O1a51TpCz2E&t=645) — Old Testament and New Testament.
+- [00:10:48](https://www.youtube.com/watch?v=O1a51TpCz2E&t=648) — But there's another reason that I think can be lost upon us sometimes.
+- [00:10:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=653) — The Old Testament, the Old Testament carries the spiritual heritage that we are adopted into.
+- [00:11:08](https://www.youtube.com/watch?v=O1a51TpCz2E&t=668) — The Old Testament shows us our spiritual heritage as the people of God.
+- [00:11:20](https://www.youtube.com/watch?v=O1a51TpCz2E&t=680) — So we understand the gospel and our own faith more properly by understanding the Old Testament.
+- [00:11:29](https://www.youtube.com/watch?v=O1a51TpCz2E&t=689) — The Old Testament indeed is not to be ignored, it must be studied and embraced.
+- [00:11:37](https://www.youtube.com/watch?v=O1a51TpCz2E&t=697) — Now consider this well known Christmas carol.
+- [00:11:43](https://www.youtube.com/watch?v=O1a51TpCz2E&t=703) — O come o come Emmanuel and ransom captive Israel that mourns in lonely exile here until the Son of God appear.
+- [00:11:54](https://www.youtube.com/watch?v=O1a51TpCz2E&t=714) — Rejoice, rejoice, Emmanuel shall come to thee, O Israel.
+- [00:12:01](https://www.youtube.com/watch?v=O1a51TpCz2E&t=721) — Or another.
+- [00:12:03](https://www.youtube.com/watch?v=O1a51TpCz2E&t=723) — Come, thou long expected Jesus, born to set thy people free.
+- [00:12:08](https://www.youtube.com/watch?v=O1a51TpCz2E&t=728) — From our fears and sins release us, let us find our rest in thee.
+- [00:12:13](https://www.youtube.com/watch?v=O1a51TpCz2E&t=733) — Israel, strength and consolation, hope of all the earth thou art, dear desire of every nation, joy of every longing heart.
+- [00:12:24](https://www.youtube.com/watch?v=O1a51TpCz2E&t=744) — These point to the spiritual setting behind the coming of Jesus Christ.
+- [00:12:33](https://www.youtube.com/watch?v=O1a51TpCz2E&t=753) — And even more, they connect it with all mankind's need for a Savior.
+- [00:12:41](https://www.youtube.com/watch?v=O1a51TpCz2E&t=761) — You know, when we are looking to share the gospel with somebody, we will rightly understand that before someone can receive or even really comprehend the good news of the gospel, sometimes they have to first, and well, all the time, they need to first understand what we might just call the bad news, right?
+- [00:13:09](https://www.youtube.com/watch?v=O1a51TpCz2E&t=789) — Which is the need whatsoever of a Savior, that we are separated from God, that we are depraved in our sin.
+- [00:13:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=798) — This is the bad news of human depravity and the condition of all people that has to be understood before we can therefore rejoice in and receive the good news of Christ's sacrifice on the cross, dying for us, dying as a propitiation of God's wrath and bringing atonement for our sins.
+- [00:13:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=822) — All of us, all of us, we have this bad news, we have this problem.
+- [00:13:50](https://www.youtube.com/watch?v=O1a51TpCz2E&t=830) — We may not even, you know, before we're brought face to face with it, we may not even fully realize it, but in a lot of ways, I think we do.
+- [00:14:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=840) — We long for peace, we long for purpose.
+- [00:14:06](https://www.youtube.com/watch?v=O1a51TpCz2E&t=846) — And in truth, the gospel shows us that our problem is sin and separation from God.
+- [00:14:14](https://www.youtube.com/watch?v=O1a51TpCz2E&t=854) — We need God.
+- [00:14:15](https://www.youtube.com/watch?v=O1a51TpCz2E&t=855) — We need a Savior.
+- [00:14:19](https://www.youtube.com/watch?v=O1a51TpCz2E&t=859) — Now, verse 17 in our passage, the last verse we just read, the account says this.
+- [00:14:30](https://www.youtube.com/watch?v=O1a51TpCz2E&t=870) — So all the generations from Abraham to David were fourteen generations, and from David to the deportation to Babylon, fourteen generations, and from the deportation to Babylon to Christ, fourteen generations.
+- [00:14:44](https://www.youtube.com/watch?v=O1a51TpCz2E&t=884) — Now, note the major points of demarcation here.
+- [00:14:50](https://www.youtube.com/watch?v=O1a51TpCz2E&t=890) — Abraham to David to the exile, the deportation, to Christ.
+- [00:15:04](https://www.youtube.com/watch?v=O1a51TpCz2E&t=904) — We have the essentially the forming of God's people to the glory of God's people in the kingdom to the captivity of God's people to Christ.
+- [00:15:25](https://www.youtube.com/watch?v=O1a51TpCz2E&t=925) — In Abraham, we have a raising up of a people with a promise.
+- [00:15:33](https://www.youtube.com/watch?v=O1a51TpCz2E&t=933) — In David, we have the height of glory of the kingdom and a promise.
+- [00:15:43](https://www.youtube.com/watch?v=O1a51TpCz2E&t=943) — In the exile, the deportation to Babylon, we have the falling of the kingdom with hope and longing and expectation.
+- [00:15:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=958) — And then we have the birth of Christ.
+- [00:16:03](https://www.youtube.com/watch?v=O1a51TpCz2E&t=963) — We're going to dive into these things, but first, let's trim away a few points of this passage that are very notable, but ultimately they will be secondary points for today.
+- [00:16:21](https://www.youtube.com/watch?v=O1a51TpCz2E&t=981) — Okay.
+- [00:16:22](https://www.youtube.com/watch?v=O1a51TpCz2E&t=982) — Four points here.
+- [00:16:24](https://www.youtube.com/watch?v=O1a51TpCz2E&t=984) — Number one, we'll consider that there's a big difference between the genealogy that Matthew records and the genealogy that Luke records in the third chapter of Luke's gospel.
+- [00:16:40](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1000) — In fact, Luke's gospel records the genealogy, not even in the context of the birth of Christ, but in the context of Jesus' baptism as an adult.
+- [00:16:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1013) — We see Luke has a different purpose behind bringing forth the genealogy of Jesus.
+- [00:17:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1020) — Okay?
+- [00:17:01](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1021) — In fact, Mark and John don't even record a genealogy.
+- [00:17:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1025) — They didn't find it necessary for their purposes to bring that out.
+- [00:17:10](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1030) — Luke is bringing it out.
+- [00:17:13](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1033) — Jesus is being baptized, and after stating that Jesus is the Son of God, he goes into the genealogy, going all the way back to not Abraham, but Adam, signifying Jesus' humanity and divinity.
+- [00:17:33](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1053) — Luke has a very different genealogy, even in the names themselves, all the way to apparently the father of Joseph, is given a different name from the Methean account.
+- [00:17:49](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1069) — Most take this as a literary maneuver to what is actually the line of Mary, so the biological line versus the legal line that Matthew is bringing forth.
+- [00:18:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1085) — So that's number one, the difference in these genealogies.
+- [00:18:08](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1088) — Number two, important observation of the genealogy in Matthew, is, and in modern readers, we may not as quickly pick up on this, but the inclusion of women.
+- [00:18:23](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1103) — And not only women, but Gentile women, non-Jewish women in the genealogy.
+- [00:18:30](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1110) — You see, a royal genealogy wouldn't normally include women, unless they were a part of the direct descendancy of the line, which is not the case.
+- [00:18:46](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1126) — All four of the women recorded here are the wives of those men who were the direct descendants of the line of Christ.
+- [00:18:55](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1135) — Okay.
+- [00:18:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1138) — So we have that is notable, and by the way, a genealogy that would make an Israelite proud, if you will, would also contain no Gentiles.
+- [00:19:11](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1151) — This genealogy contains four women who were all Gentiles.
+- [00:19:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1158) — We have Tamar in verse 3, which refers to a shameful story in Israel's history.
+- [00:19:25](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1165) — We see it in Genesis chapter 38 of Judah going to a prostitute, who, as it turns out, was really his daughter-in-law.
+- [00:19:35](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1175) — And from that came the twins, Perez and Zara, who we find in the genealogy.
+- [00:19:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1182) — In verse 5, we have Rahab, who likewise was a prostitute in Jericho.
+- [00:19:48](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1188) — She is known for hiding the spies as they spied out the city of Jericho, recording the first portion of Joshua.
+- [00:19:55](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1195) — She's also, by the way, commended for her faith in the hall of faith, as we say, of chapter 11 of Hebrews.
+- [00:20:03](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1203) — Also in verse 5, we have Ruth.
+- [00:20:07](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1207) — This is the namesake of the Old Testament book.
+- [00:20:09](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1209) — And then finally in verse 6, we have Uriah's wife, though unnamed.
+- [00:20:14](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1214) — We all know who this is.
+- [00:20:15](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1215) — This is Bathsheba.
+- [00:20:17](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1217) — Bathsheba of David's adultery and the subsequent murder of her husband Uriah.
+- [00:20:25](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1225) — This is recorded in 2 Samuel chapter 11.
+- [00:20:29](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1229) — Now, Bathsheba may have been Jewish, but it's likely that she was not, as her husband also was not Jewish.
+- [00:20:39](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1239) — Uriah was a Hittite.
+- [00:20:43](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1243) — All of these were from then Gentile backgrounds, but they came to worship Yahweh.
+- [00:20:55](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1255) — They all ended up worshiping Yahweh.
+- [00:21:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1260) — And from this, we can see a picture of God accepting into his people even those from outside.
+- [00:21:09](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1269) — We see, much like the gospel in the gospel, God accepting as his people those from all nations.
+- [00:21:19](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1279) — And we also see then this picture of male and female who are equally created in God's image and of equal worth in his sight.
+- [00:21:31](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1291) — The third notable point, but still secondary for today, but notable, is that if you take a cursory look at this genealogy, you will discover that there are gaps in it.
+- [00:21:45](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1305) — If you study it a little bit, there are gaps, and there are not in actuality 14 generations between these points of demarcation.
+- [00:21:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1318) — And so this is where in uh this is a um, I guess a literary technique, if you will.
+- [00:22:07](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1327) — Often genealogies were presented, as we've seen already by looking at Luke.
+- [00:22:12](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1332) — They were presented for purposes rather than just raw exhaustive data.
+- [00:22:17](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1337) — Alright?
+- [00:22:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1338) — So they were selective, and they were expected to line up with the purpose of their presentation.
+- [00:22:25](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1345) — This is exactly what we have in Matthew's account here.
+- [00:22:30](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1350) — And so that brings us to number four.
+- [00:22:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1352) — Given these gaps, why this number 14?
+- [00:22:36](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1356) — And I'll have to leave you unsatisfied on this one, because ultimately we really don't know.
+- [00:22:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1362) — We really don't know what the significance of 14 is.
+- [00:22:47](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1367) — But there are several theories about it, perhaps by using the parallelism of the numbers.
+- [00:22:54](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1374) — It may have made it easier to remember for oral tradition.
+- [00:22:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1378) — That's a possibility.
+- [00:22:59](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1379) — We also understand that there are significant numerological references throughout Scripture.
+- [00:23:07](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1387) — The number seven is one of the most important numbers that's utilized in Scripture to symbolize completion or perfection.
+- [00:23:15](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1395) — We don't know if perhaps that has something to do with doubling that number for the number 14.
+- [00:23:30](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1410) — But I don't today.
+- [00:23:33](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1413) — But what is certain, but what is certain is that Matthew's genealogy is arranged with a design.
+- [00:23:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1422) — And there is this structure that's here that we can unpack with a purpose.
+- [00:23:50](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1430) — So, after verse 1, verses 2 through 16 present the names and the tracing of this genealogy, and then we come.
+- [00:24:01](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1441) — At the end of that to verse 17, I want to read verse 17 again.
+- [00:24:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1445) — So all the generations from Abraham to David were 14 generations, and from David to the deportation to Babylon, 14 generations, and from the deportation to Babylon to Christ, 14 generations.
+- [00:24:21](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1461) — Okay, at this point, it would be worthwhile for us to consider Matthew's audience.
+- [00:24:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1472) — And Matthew is Jewish.
+- [00:24:35](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1475) — He's writing to a Jewish audience.
+- [00:24:46](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1486) — Forgive me if I should know that, and I don't.
+- [00:24:49](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1489) — But it all the same, it's important.
+- [00:24:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1493) — It's important for us to hear this.
+- [00:24:56](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1496) — It's significant.
+- [00:24:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1498) — Not only was Matthew a Jew, but he directed his account toward a Jewish-minded audience.
+- [00:25:07](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1507) — He was aware of the longing in his day for a prophesied Messiah, and Matthew is seeking to establish that Jesus was everything they expected and more.
+- [00:25:22](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1522) — Matthew buttressed his gospel with more Old Testament references than any of the other Gospels.
+- [00:25:29](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1529) — And by doing this, he addressed concerns that those who are familiar with the Old Testament would have, such as, how could the Messiah end up being crucified?
+- [00:25:39](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1539) — If Jesus is really the king of the Jews, what happened to the kingdom?
+- [00:25:44](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1544) — Matthew wrote above all else to prove that Jesus of Nazareth was the promised Messiah King, and that the king, or sorry, the kingdom was arriving and being restored through the new covenant.
+- [00:26:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1560) — And so, in the very first verse of his account, the book or the record of the genealogy of Jesus Christ, Christ is the Greek form, Christus of Messiah, the son of David, the son of Abraham.
+- [00:26:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1578) — In Abraham, we have a people of promise, of blessing and kingdom.
+- [00:26:23](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1583) — In David, we have a promised Messiah and the glory of Israel.
+- [00:26:29](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1589) — The Jews were waiting for their deliverer, their Messiah, their king, and the filling of Abraham's promises and the restoration of the kingdom.
+- [00:26:44](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1604) — Matthew refers directly to the kingdom of God or the kingdom of heaven more than any of the other gospels.
+- [00:26:51](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1611) — Approximately 50 times Matthew refers to the kingdom, the kingdom of God or the kingdom of heaven.
+- [00:26:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1618) — We see a few examples I want to highlight.
+- [00:27:01](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1621) — In Matthew chapter 3, verse 2, the message of John the Baptist is repent, for the kingdom of heaven is at hand.
+- [00:27:12](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1632) — In chapter 4, we read that Jesus went throughout all Galilee, teaching in their synagogues and proclaiming the gospel of the kingdom.
+- [00:27:24](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1644) — Matthew chapter 6 in the Lord's Prayer, Jesus teaches us to pray akin to this, and he says, Your kingdom come, your will be done on earth, as it is in heaven.
+- [00:27:37](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1657) — In chapter 8, Jesus says to the religious leaders, he says, I tell you, many will come from east and west and recline at the table with Abraham, Isaac, and Jacob in the kingdom of heaven, while the sons of the kingdom will be thrown into outer darkness.
+- [00:27:57](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1677) — And late in his ministry, Jesus also said to the religious leaders have you never read in the scriptures, the stone that the builders rejected, it's become the cornerstone.
+- [00:28:08](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1688) — This was the Lord's doing, and it is marvelous in our eyes.
+- [00:28:12](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1692) — Therefore I tell you, the kingdom of God will be taken away from you and given to a people producing its fruits.
+- [00:28:20](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1700) — Now there's a whole theology of the kingdom that we're not going to dive deeply into today, but the restoration of the kingdom was a great hope and expectation for the first century Jews in Palestine.
+- [00:28:36](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1716) — The coming of the kingdom, the kingdom is at hand, the kingdom is near.
+- [00:28:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1722) — The coming of the kingdom was the message of the good news.
+- [00:28:47](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1727) — Christ's birth announced the renewal of the kingdom.
+- [00:28:55](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1735) — Christ's death and resurrection accomplished the renewal of the kingdom by way of the new covenant.
+- [00:29:02](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1742) — And Christ's return and final victory over evil will consummate the kingdom in eternal glory.
+- [00:29:13](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1753) — Now let's flesh out this yearning even a bit more with a sketch of the Jewish historical backdrop of the birth of Christ and their expectation and hope.
+- [00:29:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1772) — Now, I'm going to give you some dates.
+- [00:29:35](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1775) — And there's space on your service sheets to write notes if you are someone who likes to do that.
+- [00:29:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1782) — But to track with me, if nothing else, you might want to even just write the dates.
+- [00:29:51](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1791) — Perhaps, so that you're able to track with me a little bit.
+- [00:29:56](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1796) — So we have, you know, from the time of Abraham, who's the patriarch of the nation of Israel.
+- [00:30:01](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1801) — That goes all the way back to approximately 2,000 BC.
+- [00:30:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1805) — Alright.
+- [00:30:06](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1806) — A thousand years later, we have King David.
+- [00:30:11](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1811) — So he's about a thousand years after Abraham, and he's about a thousand years before Christ.
+- [00:30:17](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1817) — And he, once again, he represents the height of glory of Israel.
+- [00:30:24](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1824) — Then after wise King Solomon, who ended his reign, perhaps less than wisely, and after him, we have the split of the kingdom, the split of the kingdom into the northern and the southern kingdoms.
+- [00:30:41](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1841) — And this occurred around 930 BC.
+- [00:30:45](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1845) — Around 930 BC.
+- [00:30:47](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1847) — Excuse me, about 200 years later, in 72 BC, we have the fall of the northern kingdom to Assyria.
+- [00:31:02](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1862) — And then about 140 or so years later, in 586 BC, we have the fall of the southern kingdom to Babylon.
+- [00:31:16](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1876) — And this fall to Babylon represents the finality of Israel's fall and going into exile.
+- [00:31:25](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1885) — This is the deportation to Babylon.
+- [00:31:31](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1891) — This would be the low point of God's people.
+- [00:31:38](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1898) — The people of God's kingdom.
+- [00:31:41](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1901) — And so Jesus' message, then about 600 years later of the kingdom of heaven is at hand, would ring at the very least with much curiosity.
+- [00:31:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1918) — And of course, so much more.
+- [00:32:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1920) — Now, we're going to keep going though.
+- [00:32:03](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1923) — So, 586, the deportation of Babylon.
+- [00:32:06](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1926) — In 539, in 539 BC, we have Persia, who to date is the largest empire the world has seen to this date.
+- [00:32:19](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1939) — Okay, they conquer Babylon, and the territory of Palestine comes under Persian rule.
+- [00:32:26](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1946) — And just a few years later, King Cyrus allows the Jews to return to their homeland.
+- [00:32:33](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1953) — And shortly thereafter, they allow for the construction of the new temple.
+- [00:32:38](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1958) — Now it took them some twenty years to rebuild the temple, and we can read about its final rebuilding in Ezra.
+- [00:32:48](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1968) — And note that Matthew's genealogy is conspicuously silent about this return.
+- [00:33:03](https://www.youtube.com/watch?v=O1a51TpCz2E&t=1983) — And to Matthew, in God's program, in God's program, that return carried little lasting consequence for the kingdom.
+- [00:33:21](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2001) — It brought no Messiah and it brought no restoration of the kingdom.
+- [00:33:30](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2010) — Around 450 BC, 450 BC, we have in that area the ministries of Nehemiah and Ezra.
+- [00:33:41](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2021) — And in 430 BC, we have the composition of the final prophetic book of the Old Testament, Malachi, followed by these approximately 400 years of silence until John the Baptist.
+- [00:33:59](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2039) — But in these years of prophetic silence, a lot still happens.
+- [00:34:12](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2052) — In the year 330 BC, 330 BC, the Greeks out of Macedonia, and led by Alexander the Great, they conquered the Persians.
+- [00:34:28](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2068) — And with that, the Greek language and culture swept all across its conquered lands, including Palestine.
+- [00:34:36](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2076) — Shortly after Alexander conquered these territories, he died, and his generals would fight for territorial powers.
+- [00:34:46](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2086) — And this would jockey for a while, which would also weaken the empire, and you had you had the two main areas of the Greek empire.
+- [00:34:57](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2097) — You had the what we know as the Seleucids in the north and the Ptolemies of the South.
+- [00:35:03](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2103) — Alright.
+- [00:35:06](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2106) — Now we scroll forward just a little bit to a real important chapter.
+- [00:35:13](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2113) — In 167 BC, the Seleucid, he was given the title King.
+- [00:35:23](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2123) — His name was Antiochus IV.
+- [00:35:26](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2126) — And it was his desire to fortify his position in Palestine.
+- [00:35:31](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2131) — And so he made a decree over all Jews in Palestine.
+- [00:35:38](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2138) — And his decree was that they would be required to worship certain prescribed pagan deities.
+- [00:35:48](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2148) — They were to burn their copies of the Torah.
+- [00:35:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2153) — They would be forbidden to observe the Sabbath, the religious feasts, and even the practice of circumcision, and that the temple in Jerusalem was to be rededicated to Zeus.
+- [00:36:13](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2173) — How do you think that went over?
+- [00:36:17](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2177) — And thus began the Jewish revolt, known as the Maccabean Revolution, after their leader Judas Maccabeas, and that revolt continued over about twenty years until they actually succeeded in gaining independence, complete and recognized independence in 142 BC.
+- [00:36:43](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2203) — Now we're starting to creep into up to the birth of Christ here.
+- [00:36:50](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2210) — So that independence beginning in 142 BC of this Jewish state lasted for eighty years until 63.
+- [00:37:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2225) — This is a major chapter in the life of the Jews.
+- [00:37:15](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2235) — This is the first time that they had been a sovereign state since the Babylonian deportion.
+- [00:37:23](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2243) — But far from being a golden age anew, this independence of theirs was actually a rather dark one.
+- [00:37:33](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2253) — The political and religious hierarchies that were in place were riddled with instability and corruption, and there was a great deal, a great deal of bloody infighting among the Jews of Palestine.
+- [00:37:56](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2276) — Now, meanwhile, there's another empire that's coming on the scene.
+- [00:38:04](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2284) — The Romans.
+- [00:38:07](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2287) — Romans had been taking their place as the preeminent world power with their defeat and annexation of the Greeks.
+- [00:38:16](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2296) — And in this year of 63 BC, 63 BC, the Roman general Pompeii besieges and conquers Jerusalem.
+- [00:38:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2312) — When he did that, he had his Roman soldiers go all the way into the temple area and kill some twelve thousand Jews on the spot.
+- [00:38:45](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2325) — And with that, Jewish self-rule comes to an end.
+- [00:38:51](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2331) — A little bit later, in the year forty BC, we have Herod the Great appointed as a regional king over Judea.
+- [00:39:03](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2343) — Herod the Great was known for lavish projects, including the refurbishing and expansion of the Jerusalem temple.
+- [00:39:11](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2351) — He was also well known as being cruel, paranoid, and given to rage.
+- [00:39:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2358) — Does sound familiar?
+- [00:39:21](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2361) — In fact, he had a wife and two sons murdered among uncounted others who he merely suspected of opposing him.
+- [00:39:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2372) — Matthew's account of Herod's infanticide in chapter two is entirely in character with what's known about Herod.
+- [00:39:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2382) — And so, at the time of the birth of Christ, we've had four centuries of prophetic silence, but a great deal taking place.
+- [00:39:52](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2392) — And it really hadn't been that long since they could recall a measure of independent statehood.
+- [00:40:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2400) — They're now under what's called the pox romana, the Roman peace.
+- [00:40:06](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2406) — The Roman peace is a period of time where great stability and peace was brought about across the empire because of the strong thumb of the Roman military.
+- [00:40:19](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2419) — They imposed and enforced this peace across the Roman Empire.
+- [00:40:24](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2424) — It led to their ability to generate great projects of civilization and infrastructure, such as the road system.
+- [00:40:33](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2433) — Okay.
+- [00:40:34](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2434) — But by this time then, Jewish nationalism, although it was frayed, there was still a strong vein among those who were devoted to God or perhaps even just devoted to their own nationalism.
+- [00:40:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2453) — They hated Roman rule, and longing was deep for a deliverer to bring restoration of the kingdom.
+- [00:41:02](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2462) — And so, this is the time and setting that God orchestrated for the arrival of Jesus, the Christ, the son of David, the son of Abraham.
+- [00:41:19](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2479) — As in the song, Ocamo come Emanuel and ransom captive Israel.
+- [00:41:31](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2491) — Again, in verse 1 in Matthew's opening, the book of the genealogy of Jesus Christ, the son of David, the son of Abraham.
+- [00:41:41](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2501) — Now there is a curiosity that we would do well to visit, which is why does Matthew not refer to Moses?
+- [00:41:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2513) — Why does Matthew not refer to Moses and the Mosaic covenant or the Mosaic law?
+- [00:41:59](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2519) — These were obviously keystones of the Old Testament.
+- [00:42:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2525) — Well, what we have in Matthew's genealogy is reference to Abraham and David as unconditional covenant promises.
+- [00:42:15](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2535) — Unconditional covenant promises.
+- [00:42:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2538) — In Abraham, we have the promise to multiply the people as a distinct people of God and that they would possess a homeland.
+- [00:42:26](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2546) — We see this all the way back beginning in Genesis chapter 12, stated several times, stated to Isaac, stated to Jason, Jacob, and referred to time and time again in the history of Israel.
+- [00:42:40](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2560) — In David, we have the promise of a future king and the future Messiah, who would be their eternal king and their shepherd and their deliverer.
+- [00:42:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2573) — We see this promise first uttered in 2 Samuel chapter 7.
+- [00:42:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2578) — We see the prophets referring to it, such as the famous prophecy in Isaiah chapter 9.
+- [00:43:02](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2582) — We'll actually read that in just a little bit.
+- [00:43:05](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2585) — The Mosaic covenant, by contrast, was a conditional contract between God and his people, revealing both moral principles and instructions to be obeyed for God's glory.
+- [00:43:20](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2600) — In the Mosaic covenant, indeed, we see the revelation of moral principles that were fundamental and lasting.
+- [00:43:27](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2607) — Jesus and the apostles affirmed these principles in a number of ways.
+- [00:43:31](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2611) — But the specific rites and particular expressions of obedience were largely temporal under the old covenant until the new covenant fulfilled and superseded them.
+- [00:43:46](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2626) — This is why we can read, and we have to be careful when we read this, we're going to see a word obsolete.
+- [00:43:51](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2631) — We need to treat that word with care.
+- [00:43:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2633) — But when we see in Hebrews chapter 8,
+- [00:43:56](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2636) — Beginning second part of verse 8, we read the writer of Hebrews says, Behold the days are coming, declares the Lord, when I will establish a new covenant with the house of Israel and with the house of Judah, not like the covenant I made with their fathers on the day when I took them by the hand to lead them out of Egypt.
+- [00:44:15](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2655) — And speaking of a new covenant, he makes the first one obsolete.
+- [00:44:21](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2661) — The Mosaic covenant, the old covenant, was the setting for how God's people were to relate to God.
+- [00:44:27](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2667) — But it was not itself an unconditional promise, as were the promises given to Abraham and David.
+- [00:44:35](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2675) — It was, as Paul says, a guardian until Christ.
+- [00:44:41](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2681) — Galatians chapter 3, verses 19 and 20.
+- [00:44:45](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2685) — Paul writes, now before faith came, we were held captive under the law, imprisoned until the coming faith would be revealed.
+- [00:44:54](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2694) — So then the law was our guardian until Christ came, in order that we might be justified by faith.
+- [00:45:03](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2703) — But now that faith is come, we are no longer under a guardian, for in Christ Jesus, you are all sons of God through faith.
+- [00:45:10](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2710) — For as many of you as were baptized into Christ, have put on Christ.
+- [00:45:16](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2716) — There is neither Jew nor Greek, there is neither slave nor free, there is no male and female, for you are all one in Christ Jesus.
+- [00:45:26](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2726) — And if you are Christ's, then you are Abraham's offspring according to the promise.
+- [00:45:51](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2751) — But folks, what they really needed was what all of us need.
+- [00:45:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2758) — Freedom from the rule of sin.
+- [00:46:02](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2762) — And a Savior King to restore us to fellowship with God.
+- [00:46:07](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2767) — Come thou long expected Jesus, born to set thy people free.
+- [00:46:14](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2774) — Luke records, oh no, I'm not there yet.
+- [00:46:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2778) — A little bit later in the passage that Pastor Mike read a little bit ago, in the angelic announcement to Joseph in verse 21, the angel announced that she, Mary, will bear a son, and you shall call his name Jesus, for he will save his people from their sins.
+- [00:46:33](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2793) — He will save his people from what?
+- [00:46:36](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2796) — From their sins.
+- [00:46:46](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2806) — Then Luke records the angel Gabriel saying to Mary in chapter 1, verses 32 and 33, Gabriel proclaims, he will be great.
+- [00:46:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2818) — He's talking of Jesus, he will be great and will be called the Son of the Most High, and the Lord will give to him the throne of his father David, and he will reign over the house of Jacob forever, and of his kingdom, there will be no end.
+- [00:47:14](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2834) — Jesus was and is the plan for all people, Jews and Gentiles alike.
+- [00:47:23](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2843) — There is not a plan B for those who reject God.
+- [00:47:27](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2847) — Abraham and David, the unconditional promises, looking forward to their fulfillment in the advent of Christ.
+- [00:47:42](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2862) — The benefits of these promises would then be realized for the faithful.
+- [00:47:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2873) — We have the promise of
+- [00:47:56](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2876) — People of God, the kingdom of God, the blessing of God, by way of a person, a king, a deliverer, a messiah.
+- [00:48:09](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2889) — For the Jews in the first century, and really still today, this is the hope of glory.
+- [00:48:15](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2895) — A people through Christ, only through Christ by the gospel, saved by grace through faith, restored to God, united and bonded to one another by the Holy Spirit.
+- [00:48:26](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2906) — And this is our spiritual heritage.
+- [00:48:31](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2911) — For us, non-Jews, Gentiles, if you will, it's the same gospel.
+- [00:48:37](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2917) — This is our spiritual heritage of the people of God into which we are brought through the same Christ, the same gospel, united, the same and bonded all the same together by the Spirit.
+- [00:48:50](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2930) — Do you know?
+- [00:48:55](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2935) — This long expected Jesus.
+- [00:49:00](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2940) — We celebrate this one who was longed for and yearned for brought forth.
+- [00:49:14](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2954) — And what about then, as we have our gatherings, and wish one another our Merry Christmas in this beautiful season.
+- [00:49:28](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2968) — Your neighbors, your loved ones, your family members.
+- [00:49:32](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2972) — Do they know the long-awaited Messiah, the King, the Christ child.
+- [00:49:39](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2979) — Israel's strength and consolation, hope of all the earth thou art, dear desire of every nation, joy of every longing heart.
+- [00:49:53](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2993) — I'll conclude with prayer.
+- [00:49:58](https://www.youtube.com/watch?v=O1a51TpCz2E&t=2998) — And as a programming note, I'll also pray over our meal.
+- [00:50:02](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3002) — Because we're going to continue our fellowship this morning right next door.
+- [00:50:06](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3006) — Let's pray.
+- [00:50:08](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3008) — Lord God, we thank you so much for your presence with us.
+- [00:50:13](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3013) — We thank you for this beautiful season.
+- [00:50:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3018) — The miracle beyond miracles.
+- [00:50:24](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3024) — We thank you that at just the right time, you sent a Savior.
+- [00:50:36](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3036) — We praise you.
+- [00:50:37](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3037) — And may we, we always talk about, Lord, we always, those of us who follow you, Lord, we talk about remembering the reason for the season.
+- [00:50:44](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3044) — And I just pray that, and I know that that's I believe that that's important to all of us here today, Lord.
+- [00:50:52](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3052) — But I just pray that you really help us to set time aside and energies aside.
+- [00:50:59](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3059) — Really to worship you this season in our families and in our gatherings.
+- [00:51:04](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3064) — And as we continue to fellowship in just a few minutes, Lord God, we fellowship only because of the Spirit by which you unite and bond us together, your people, your church.
+- [00:51:16](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3076) — We love you and we praise you.
+- [00:51:18](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3078) — We give great thanks in praise in Jesus' name.
+- [00:51:20](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3080) — Amen.
+- [00:51:20](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3080) — Amen.
+- [00:51:21](https://www.youtube.com/watch?v=O1a51TpCz2E&t=3081) — All right.

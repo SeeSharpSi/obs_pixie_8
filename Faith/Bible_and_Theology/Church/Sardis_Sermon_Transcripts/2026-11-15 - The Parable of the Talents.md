@@ -1,0 +1,468 @@
+---
+title: "The Parable of the Talents"
+passage: "Matthew 25:14-30"
+youtube: "https://www.youtube.com/watch?v=KxYgRDs_RK8"
+speaker: "Rob Tompkins"
+date: 2026-11-15
+church: "Sardis Baptist Church"
+---
+
+# The Parable of the Talents
+
+[Watch on YouTube](https://www.youtube.com/watch?v=KxYgRDs_RK8)
+
+**Passage:** Matthew 25:14-30
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=0) — So if you have your Bible, please turn.
+- [00:00:03](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3) — We're again in the Gospel of Matthew, but Matthew chapter 25.
+- [00:00:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=10) — Matthew chapter 25.
+- [00:00:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=12) — If you don't have a Bible with you, we do have Bibles in the pew racks right there in front of you.
+- [00:00:22](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=22) — Matthew 25.
+- [00:00:25](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=25) — And I'm going to read verses 14 through 30.
+- [00:00:35](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=35) — All right.
+- [00:00:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=39) — For it will be like a man going on a journey.
+- [00:00:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=43) — He called his servants and entrusted to them his property.
+- [00:00:47](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=47) — To one he gave five talents, to another two, to another one, to each according to his ability.
+- [00:00:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=54) — Then he went away.
+- [00:00:56](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=56) — He who had received the five talents went at once and traded with them, and he made five talents more.
+- [00:01:03](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=63) — So also he who had the two talents made two talents more.
+- [00:01:08](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=68) — But he who had received the one talent went and dug in the ground and hid his master's money.
+- [00:01:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=75) — Now after a long time, the master of those servants came and settled accounts with them.
+- [00:01:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=83) — And he who had received the five talents came forward, bringing five talents more, saying, Master, you delivered to me five talents.
+- [00:01:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=93) — Here I have made five talents more.
+- [00:01:36](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=96) — His master said to him, Well done, good and faithful servant.
+- [00:01:41](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=101) — You have been faithful over a little, I will set you over much.
+- [00:01:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=105) — Enter into the joy of your master.
+- [00:01:48](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=108) — And he also who had the two talents came forward, saying, Master, you delivered to me two talents, here I have made two talents more.
+- [00:01:58](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=118) — His master said to him, Well done, good and faithful servant, you have been faithful over a little, I will set you over much.
+- [00:02:07](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=127) — Enter into the joy of your master.
+- [00:02:11](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=131) — He also, who had received the one talent, came forward, saying, Master, I knew you to be a hard man, reaping where you did not sow, and gathering where you scattered no seed, so I was afraid, and I went and hid your talent in the ground.
+- [00:02:29](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=149) — Here you have what is yours.
+- [00:02:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=153) — But his master answered him, You wicked and slothful servant, you knew that I reap where I have not sown and gather where I scattered no seed, then you ought to have invested my money with the bankers, and at my coming I should have received what was my own with interest.
+- [00:02:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=171) — So take the talent from him and give it to him who has ten talents.
+- [00:02:56](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=176) — For to every one who has will more be given, and he will have an abundance.
+- [00:03:03](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=183) — But from the one who has not, even what he has will be taken away, and cast the worthless servant into the outer darkness.
+- [00:03:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=192) — In that place there will be weeping and gnashing of teeth.
+- [00:03:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=198) — Let's pray again.
+- [00:03:19](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=199) — Lord, we thank you for your word today and your purposes for us by your word, as you minister to us through your Holy Spirit.
+- [00:03:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=211) — Have your way with us this morning.
+- [00:03:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=213) — Help us to love you more, to see your glory.
+- [00:03:41](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=221) — Have your way.
+- [00:03:42](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=222) — In Jesus' name we pray.
+- [00:03:44](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=224) — Amen.
+- [00:03:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=225) — Well, I suppose to just sort of um make sure that you all are fully attentive this morning.
+- [00:04:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=240) — I want to share a thought with you, alright.
+- [00:04:05](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=245) — Because it occurs to me from this parable that that third servant, that that slothful, that lazy servant of our parable, he may have taken too seriously the words of a song by that first century Jewish bluegrass group, the Lonesome River Band.
+- [00:04:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=267) — Okay?
+- [00:04:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=267) — Because they did a song called Hard Work, and it goes like this.
+- [00:04:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=273) — Samuel Campbell, 103, fell over dead chopping a tree.
+- [00:04:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=277) — I'll tell you what that says to me.
+- [00:04:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=279) — Hard work will kill you.
+- [00:04:41](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=281) — Edith Parker, 104, used to run a general store.
+- [00:04:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=285) — I say used to, she don't know more.
+- [00:04:48](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=288) — Hard work will kill you.
+- [00:04:50](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=290) — Here's the chorus.
+- [00:04:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=291) — You gotta learn to relax.
+- [00:04:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=294) — Smell the roses before they're throwing them on your casket.
+- [00:04:57](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=297) — You gotta try to take it easy, or it'll catch up with you.
+- [00:05:01](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=301) — If you don't believe me, ask.
+- [00:05:03](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=303) — Angus Edwards, 105.
+- [00:05:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=306) — Walked to work every day of his life, died one day on his way, ask his wife, hard work will kill you.
+- [00:05:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=315) — Carolyn Cole, 106.
+- [00:05:17](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=317) — Out in the yard picking up sticks.
+- [00:05:19](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=319) — She didn't get them all, but she almost did.
+- [00:05:22](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=322) — She died.
+- [00:05:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=323) — Work will kill you.
+- [00:05:25](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=325) — Harold Thompson, 107.
+- [00:05:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=327) — Might have made it to 11.
+- [00:05:30](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=330) — He wouldn't quit working.
+- [00:05:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=331) — Now he's in heaven.
+- [00:05:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=333) — Hard work will kill you.
+- [00:05:35](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=335) — Then there's Susan Lewis, 108.
+- [00:05:38](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=338) — She retired a little too late.
+- [00:05:40](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=340) — Doctor said it was something she ate.
+- [00:05:42](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=342) — Ah, but it was hard work that killed her.
+- [00:05:46](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=346) — Hard work that killed her.
+- [00:05:48](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=348) — Well, thank you.
+- [00:05:49](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=349) — We're gonna go just a little bit deeper under the hood this morning, including regarding that third servant and the other two.
+- [00:06:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=360) — And in the process, we might even learn something about ourselves.
+- [00:06:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=366) — Alright, so this Matthew 25 parable.
+- [00:06:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=370) — Let's zoom out a little bit and get kind of the context here.
+- [00:06:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=375) — These are obviously the words of Jesus.
+- [00:06:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=378) — Alright, and let's kind of place this in the timeline of his ministry, as Matthew is relating it to us.
+- [00:06:26](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=386) — Okay.
+- [00:06:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=387) — So this falls in Matthew's account of what we often call the olivet discourse, the Olivet Discourse.
+- [00:06:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=399) — And that is found in chapters 24 and 25 of Matthew.
+- [00:06:46](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=406) — Now, this is occurring during Jesus' final week of his earthly ministry.
+- [00:06:53](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=413) — It's going to culminate in his crucifixion and resurrection.
+- [00:06:57](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=417) — Sometimes we call that holy week or Passion Week.
+- [00:07:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=420) — You know, leading up to this, he had been ministering all throughout the area.
+- [00:07:05](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=425) — His ministry was gaining steam, gaining in reputation.
+- [00:07:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=429) — He was growing a following as a healer, as a prophet, as one sent by God, and to many, even as the promised Messiah.
+- [00:07:20](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=440) — And so that Sunday, he enters into Jerusalem with great pomp and celebration from the crowds.
+- [00:07:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=451) — We call this Palm Sunday now.
+- [00:07:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=453) — Alright?
+- [00:07:34](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=454) — We can read from John's Gospel in chapter 12 that the large crowd that had come to the feast heard that Jesus was coming to Jerusalem.
+- [00:07:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=465) — So they took branches of palm trees and went out to meet him, crying, Hosanna, blessed is he who comes in the name of the Lord, even the king of Israel.
+- [00:07:57](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=477) — Of course, there's some irony there with the
+- [00:08:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=480) — Proclaiming him as their king and as their Messiah because they were really looking for a strong earthly sort of military political leader to help them to overthrow the Romans at the time and restore the prominence of the kingdom of God right there in a very physical immediate sense, which would not be at this time Jesus' ministry.
+- [00:08:24](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=504) — And it wouldn't be but a few days later before the crowds were crying out, what?
+- [00:08:29](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=509) — Crucify him, crucify him.
+- [00:08:32](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=512) — But at this point, he's there on Sunday, entered into Jerusalem, and on Monday and Tuesday, he will continue in the area, ministering, speaking to the crowds, even debating the religious leaders, and we have the temple event where he goes in and he turns over the tables on account of the sacrilege that they're bringing to God's temple.
+- [00:08:57](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=537) — And so on Tuesday evening of this week, on Tuesday evening, we find Jesus here, where he's lodging, not in Jerusalem, but in Bethany.
+- [00:09:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=550) — Okay.
+- [00:09:11](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=551) — Bethany is a village that is just a couple of miles from Jerusalem.
+- [00:09:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=555) — It's on the eastern slope of the Mount of Olives, on the Mount of Olives.
+- [00:09:22](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=562) — Bethany is also known as the place that was home to Lazarus and his sisters, Martha and Mary, Lazarus, whom Jesus rose from the dead.
+- [00:09:32](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=572) — Jesus through this week is recorded of having supper with Simon the leper and ministering to him.
+- [00:09:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=579) — And Bethany would also be the location of Jesus' ascension after the resurrection, after the resurrection and his appearances to his disciples, then he would ascend to the Father in heaven.
+- [00:09:52](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=592) — And that took place also in Bethany.
+- [00:09:55](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=595) — Alright?
+- [00:09:56](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=596) — And so we can read at the beginning of the all event discourse in chapter 24, verse 3, as Jesus sat on the Mount of Olives, the disciples came to him privately.
+- [00:10:13](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=613) — Now I'll just note quickly, uh Pastor Mike just wrote from Matthew, uh read from Matthew 13 of several of the parables.
+- [00:10:20](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=620) — In those parables, Jesus is addressing crowds of people, large swaths, including religious leaders, Jews, and those who were purportedly also his followers.
+- [00:10:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=631) — This is a little bit different setting, besides the fact it's a different period of time.
+- [00:10:35](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=635) — Okay, here his close disciples have come to him privately, and he's still going to use parables by way of instruction to them.
+- [00:10:48](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=648) — Now, in the Olivet discourse, there is a common thread weaving through his teaching, and that is that it regards matters related to the end of times and his final return and judgment and eternity.
+- [00:11:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=672) — But inside this framing, Christ is also teaching other and deeper spiritual truths, particularly regarding accountability, having to do with our faith and obedience, the marks of a true disciple versus those who would be false disciples.
+- [00:11:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=705) — And upon his return, which by the way is on a day that no one knows, he has a warning telling of the signs of, again, genuine versus false servants, disciples.
+- [00:12:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=720) — And so into chapter 25, Jesus relates through two parables, admonishments regarding judgment, judgment of the faithful, judgment of the wicked, highlighted by at the end of chapter 25, the judgment of the so-called sheep and goats.
+- [00:12:22](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=742) — Then when we turn over to chapter 26, Matthew returns to the narrative account of the Passion of Jesus and his last days of ministry.
+- [00:12:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=753) — So the parable we've read here in verses 14 through 30 is oftentimes called the parable of the talents.
+- [00:12:42](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=762) — And so this is our focus this morning.
+- [00:12:48](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=768) — Now, before we pick this back up, I want to make a word about parables.
+- [00:12:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=779) — What is a parable in the Bible?
+- [00:13:04](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=784) — A parable is a fictitious story, a fictitious story, that's meant to use a real life type of situation.
+- [00:13:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=795) — So it's not mythical, it doesn't have like animals and those sorts of imagery and symbolism.
+- [00:13:21](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=801) — It uses a real life type of situation to illustrate a spiritual principle.
+- [00:13:29](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=809) — That's what a parable is in the scriptures.
+- [00:13:32](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=812) — And so the major characters and events and details, the major characters and events and details, point to particular aspects of the spiritual teaching.
+- [00:13:50](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=830) — In a parable, not every detail is meant to be a symbol of an aspect of the spiritual teaching.
+- [00:13:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=839) — Minor details are there to help make the picture more vivid, clear, or compelling.
+- [00:14:08](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=848) — But they're not themselves all going to be symbolic.
+- [00:14:11](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=851) — And that's where you have to be careful sometimes in interpreting or understanding parables.
+- [00:14:16](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=856) — We can get in trouble if we try to make a symbol out of every single detail, a complete allegorical interpretation of a parable, when that's not how they're meant to be.
+- [00:14:26](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=866) — And Jesus gives us the example of this in his explanation of the parable of the weeds that Pastor Mike read from chapter 13.
+- [00:14:34](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=874) — Okay.
+- [00:14:36](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=876) — So a parable has a particular scope.
+- [00:14:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=883) — This parable, the parable of the talents, incidentally, it actually doesn't have a lot of minor details, all right, that are woven within there.
+- [00:14:56](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=896) — Pretty much all the details that are in this parable, pretty much those details are all mostly, I would say.
+- [00:15:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=906) — We'll see, we'll unpack this, are important.
+- [00:15:08](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=908) — Doesn't have a lot of extraneous detail in this particular parable.
+- [00:15:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=912) — Alright.
+- [00:15:13](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=913) — So now let's pick up the parable and let's just walk through it in terms of kind of the more surface-level understanding of the story.
+- [00:15:26](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=926) — Alright.
+- [00:15:28](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=928) — So, verses 14 and 50, for it will be like a man going on a journey who called his servants and entrusted to them his property.
+- [00:15:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=939) — To one he gave five talents, to another two, to another one, to each according to his ability.
+- [00:15:44](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=944) — And then he went away.
+- [00:15:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=945) — So we have a master, say a man, we see this is the master.
+- [00:15:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=951) — He is about to go on a journey, and at the end of verse 15, it records him going ahead and departing.
+- [00:15:58](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=958) — Okay, so he's called.
+- [00:16:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=960) — These three servants to manage his property.
+- [00:16:04](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=964) — Property here is valued according to its wealth in the parable.
+- [00:16:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=969) — So we can all already point out a couple of things that just come right out to us.
+- [00:16:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=975) — One is this property, this wealth is given to these servants to manage on behalf of the master.
+- [00:16:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=987) — To manage as stewards on behalf of the master.
+- [00:16:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=991) — And the second thing is that they are given different amounts, clearly, but it says to us, they're given according to their ability.
+- [00:16:41](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1001) — So this is a wise master who has doled out these talents according to the ability of these servants to be able to steward these resources.
+- [00:16:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1014) — Alright.
+- [00:16:56](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1016) — By the way, a talent, a talent is an enormous amount of wealth.
+- [00:17:01](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1021) — Okay?
+- [00:17:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1022) — A talent represents this will, this will make it crystal clear to you.
+- [00:17:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1026) — Six thousand drachmas.
+- [00:17:08](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1028) — Okay?
+- [00:17:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1029) — There we go.
+- [00:17:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1030) — Right that well, a drachma is taken to be approximately a daily wage for a common laborer.
+- [00:17:21](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1041) — Alright.
+- [00:17:22](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1042) — So a talent, if you do the math, is worth calculated of approximately 15 to 20 years worth of labor.
+- [00:17:36](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1056) — Alright.
+- [00:17:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1057) — Now, the the point in the parable is not really about the exact number, but this is a large amount of wealth, a great amount of resource.
+- [00:17:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1074) — Alright, let's read a little more.
+- [00:17:56](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1076) — 16 to 18, 16 to 18.
+- [00:17:58](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1078) — He who had received the five talents went at once and traded with them, and he made five talents more.
+- [00:18:04](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1084) — So also he who had the two talents made two talents more, but he who had received the one talent went and dug in the ground and hid his master's money.
+- [00:18:13](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1093) — Okay.
+- [00:18:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1095) — Two of these servants, the first two, they put these resources to work.
+- [00:18:20](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1100) — Alright, and they reap a return.
+- [00:18:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1103) — The third, he hid it away.
+- [00:18:26](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1106) — Why did he do that?
+- [00:18:28](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1108) — What's his MO?
+- [00:18:29](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1109) — Doesn't say immediately there, but Jesus is going to comment on it in a moment.
+- [00:18:34](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1114) — Alright, so let's read a little bit more.
+- [00:18:36](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1116) — Verse 19.
+- [00:18:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1117) — Now, after a long time, the master of those servants came and settled accounts with them.
+- [00:18:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1125) — Alright.
+- [00:18:46](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1126) — After some period of time, he relates it as a long time, probably longer than they would have expected.
+- [00:18:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1134) — Other places, Jesus uses this terminology, says as if the master delayed.
+- [00:19:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1140) — We know God doesn't delay like he's late, all right, but from our perspective, it may seem so, and it may have seemed so to these servants.
+- [00:19:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1149) — It seemed like a long time.
+- [00:19:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1152) — And the master did what was promised.
+- [00:19:16](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1156) — He returned.
+- [00:19:17](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1157) — He came back, and when he came back, he settled accounts.
+- [00:19:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1163) — So let's see how that goes.
+- [00:19:25](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1165) — Verses 20 to 23.
+- [00:19:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1167) — And he who had received the five talents came forward, bringing five talents more, saying, Master, you delivered to me five talents here, I have made five talents more.
+- [00:19:46](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1186) — And he all and he also who had the two talents came forward, saying, Master, you did you delivered to me two talents.
+- [00:19:52](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1192) — Here I have made two talents more.
+- [00:19:55](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1195) — His master said to him, Well done, good and faithful servant, you have been faithful over a little.
+- [00:20:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1200) — I will set you over much.
+- [00:20:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1202) — Enter into the joy of your master.
+- [00:20:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1206) — So these two have brought their return to present back to the master.
+- [00:20:14](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1214) — And this is a return that is pleasing to the master.
+- [00:20:21](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1221) — Now notice whether it's the five talents or the two talents, the master's response is the same.
+- [00:20:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1231) — So this suggests to us that it's not about the quantity so much.
+- [00:20:36](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1236) — It's not about the number so much, but what's it about?
+- [00:20:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1239) — It's about the faithfulness of the servant.
+- [00:20:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1243) — That's really what is pleasing to the master.
+- [00:20:48](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1248) — The faithfulness of the servant.
+- [00:20:52](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1252) — And notice his words.
+- [00:20:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1259) — So he praises them.
+- [00:21:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1262) — You have been faithful over a little.
+- [00:21:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1266) — I will set you over much.
+- [00:21:08](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1268) — We have affirmation, we have reward.
+- [00:21:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1272) — And then finally, enter into the joy of your master.
+- [00:21:16](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1276) — We have the highest gift and invitation and calling.
+- [00:21:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1283) — But let's keep going, verses 24 and 25.
+- [00:21:28](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1288) — He also had he also who had received the one talent came forward, saying, Master, I knew you to be a hard man, reaping where you did not sow, and gathering where you scattered no seed.
+- [00:21:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1299) — So I was afraid, and I went and hid your talent in the ground.
+- [00:21:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1303) — Here you have what is yours.
+- [00:21:47](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1307) — So we have the third servant's presentation to his master, where he claims that on the basis of the master's character, he hid it, he put it away, hid in the ground, so that he could just give it back to the master.
+- [00:22:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1329) — Well, the master's not gonna buy this.
+- [00:22:14](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1334) — So verses 26 and 27.
+- [00:22:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1338) — But his master answer him, you wicked and slothful servant, you knew that I reap where I have not sown and gather where I scattered no seed.
+- [00:22:29](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1349) — Then you ought to have invested my money with the bankers, and at my coming I should have received what was my own with interest, as if you could have at least done that.
+- [00:22:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1363) — Master calls him what?
+- [00:22:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1365) — He calls him wicked and lazy.
+- [00:22:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1371) — Right through his excuse, and he makes a character judgment on him, this master.
+- [00:23:16](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1396) — That was just dishonesty and disingenuous, because he was in fact lazy.
+- [00:23:24](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1404) — And how do we connect here laziness with wickedness?
+- [00:23:29](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1409) — What would be the connection?
+- [00:23:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1411) — Would be selfishness.
+- [00:23:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1413) — It would not have the master's heart in view or in mind.
+- [00:23:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1419) — So from his selfishness and pride, he was slothful and wicked.
+- [00:23:49](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1429) — And so we see judgment and principle in the last three verses here.
+- [00:23:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1434) — Verse 28 So take the talent from him and give it to him.
+- [00:24:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1440) — Who has the ten talents?
+- [00:24:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1442) — For to everyone who has more will be given, and he will have an abundance.
+- [00:24:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1446) — But from the one who has not, even what he has will be taken away.
+- [00:24:14](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1454) — And cast the worthless servant into the outer darkness.
+- [00:24:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1458) — In that place there will be weeping and gnashing of teeth.
+- [00:24:24](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1464) — We see the first part of the judgment in verse 28.
+- [00:24:28](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1468) — We see a principle expressed, which we'll unpack a little bit more.
+- [00:24:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1473) — And then we see fuller judgment in verse 30 on this wicked servant.
+- [00:24:38](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1478) — Because he essentially took what was the master's, and out of his laziness and his wickedness, he squandered it in dishonor to the master.
+- [00:24:57](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1497) — Now, this is a parable.
+- [00:25:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1502) — Let's unpack this a little bit.
+- [00:25:04](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1504) — What do some of these things mean or represent?
+- [00:25:08](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1508) — Well, interesting.
+- [00:25:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1512) — The very first couple of words, the second word, it, for it will be like a man going on a journey.
+- [00:25:20](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1520) — What is it?
+- [00:25:21](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1521) — It is the kingdom of heaven, the kingdom of God, as he relates as he begins in the parable of the ten virgins earlier, the kingdom of heaven, the kingdom of God, and the dynamic of the scope of this parable in terms of the kingdom of God.
+- [00:25:40](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1540) — It will be like this.
+- [00:25:42](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1542) — And so in this parable, the master represents Jesus.
+- [00:25:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1551) — Okay, the master is Jesus.
+- [00:25:53](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1553) — The master leaves, the master returns, bringing divine judgment.
+- [00:26:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1562) — So this long time between Jesus' departure and return would be that time between Jesus' ascension, going to the Father, after his resurrection, and the time of his second glorious coming.
+- [00:26:26](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1586) — That would be the time between his departing and his return.
+- [00:26:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1591) — And we noted how the common thread in the Olivet discourse, as Matthew relates to us, concerns matters of end times and Jesus' final return and judgment and eternity.
+- [00:26:46](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1606) — But woven into this are other principles about the kingdom of God.
+- [00:26:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1614) — Again, Mark's about true disciples and true discipleship, followers of God in Christ.
+- [00:27:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1622) — Again, chapter 24 spoke about the endurance of the saints.
+- [00:27:08](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1628) — Chapter 25 now, the unprepared maidens upon whom Christ says, I never knew you.
+- [00:27:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1635) — That's in the first part of that chapter.
+- [00:27:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1638) — And here we have the different servants.
+- [00:27:21](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1641) — So three servants are presented in this parable.
+- [00:27:26](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1646) — Now, it's really important that we realize that these three servants, it's not just two of them are faithful and one is unfaithful.
+- [00:27:42](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1662) — It's not just two of them know God in the meaning here.
+- [00:27:48](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1668) — It's not just two of them know God, one of them doesn't know God.
+- [00:27:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1674) — All three of these servants are purportedly servants of the master.
+- [00:28:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1686) — All three of these servants profess.
+- [00:28:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1690) — Devotion to the master.
+- [00:28:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1695) — We actually see that most clearly in the one who's actually false.
+- [00:28:21](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1701) — So bring this up because this isn't a parable about two followers of God and one pagan or an atheist or a Hindu or a Muslim.
+- [00:28:36](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1716) — That's not the referent here.
+- [00:28:40](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1720) — Okay?
+- [00:28:41](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1721) — This is a parable that would relate about two true followers and one false follower.
+- [00:29:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1740) — All three of these servants claim allegiance to the master.
+- [00:29:05](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1745) — Okay, we're gonna now I'm gonna work through a little bit more, and we're gonna come back to these servants.
+- [00:29:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1749) — Let's talk about, let's talk about the talents for a second.
+- [00:29:13](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1753) — What are the talents?
+- [00:29:14](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1754) — The talents, great wealth, monetary value.
+- [00:29:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1758) — They represent the vast resources with which we are entrusted to bring honor to Jesus.
+- [00:29:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1767) — In the parable, it's related in terms of wealth and monetary value, but it really points to all resources that are ours to manage.
+- [00:29:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1783) — Okay, that's the principle here.
+- [00:29:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1785) — And that would include material and immaterial resources because all of those are gifts from God.
+- [00:29:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1799) — So all that I manage, yes, my money and possessions, you know.
+- [00:30:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1809) — But more than that, my time, my energy, my abilities, my gifts, my intellect, my body, anything that I manage is a gift from God to be stewarded for his glory and his kingdom.
+- [00:30:32](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1832) — That's what this is getting at.
+- [00:30:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1837) — Then eventually, this master returns to settle accounts.
+- [00:30:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1843) — Not hard.
+- [00:30:44](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1844) — It's divine judgment, it's divine judgment.
+- [00:30:47](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1847) — And so the fruits of our stewardship are laid bare before God.
+- [00:30:57](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1857) — Okay, now let's circle back even deeper on to these servants, because the idea that Jesus is teaching here is it's a warning to his followers.
+- [00:31:17](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1877) — That they are going to relate apostolically to us.
+- [00:31:22](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1882) — Okay, and that is that any of us might ourselves relate to one of these servants.
+- [00:31:32](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1892) — So again, two of these servants represent true followers of Christ, true disciples of Christ.
+- [00:31:40](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1900) — They brought a return back to the master from what was entrusted.
+- [00:31:46](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1906) — A return that the master is pleased with.
+- [00:31:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1911) — And he calls them a good and faithful servant.
+- [00:31:55](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1915) — They are faithful with what was entrusted, and they are a faithful servant.
+- [00:32:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1920) — Now, they're not just smart, they're not just resourceful, they're not just crafty.
+- [00:32:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1929) — They're faithful.
+- [00:32:11](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1931) — They're faithful.
+- [00:32:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1935) — They show their devotion to their master and the stewardship of the resources he's entrusted to them.
+- [00:32:25](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1945) — Again, it's not about the number five or the number two, who has more, who has less.
+- [00:32:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1951) — The master's response is the same.
+- [00:32:34](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1954) — But he's looking for faithfulness.
+- [00:32:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1957) — So he says to them again, you have been faithful over a little, I will set you over much.
+- [00:32:44](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1964) — Now, this is truly interesting for us because this is referencing a reward.
+- [00:32:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1971) — Now, when I say reward, I don't mean as if earned by our merit, okay, but something that is bestowed as a reward from the master, a grace gift from him to those who show themselves faithful.
+- [00:33:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=1990) — Now, there's a biblical principle that when we're faithful with little, we may be entrusted with more responsibility.
+- [00:33:20](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2000) — That's somewhat of a common sense principle in leadership in general, where leadership is healthy, all right, but it's also a Christian principle.
+- [00:33:30](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2010) — Jesus alludes to it in Luke 16 when he talks about this parable of the shrewd manager and his faithfulness.
+- [00:33:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2019) — It's how we raise up leaders in the church, uh, partially in reference to the model that we see in the pastoral epistles of 1 Timothy and Titus.
+- [00:33:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2031) — So those who are faithful in a little may be called upon or bear the responsibility of more.
+- [00:33:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2039) — But that's actually not specifically what this represents.
+- [00:34:08](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2048) — Because this reward is eschatological.
+- [00:34:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2052) — This reward is coming at the end, at the divine judgment.
+- [00:34:19](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2059) — And so this reward is following the quote unquote settling of accounts, resulting in eternal reward.
+- [00:34:32](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2072) — Like responsibilities in heaven.
+- [00:34:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2077) — Doesn't that sound odd?
+- [00:34:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2079) — Responsibilities in heaven.
+- [00:34:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2083) — Well, we don't maybe talk about this a whole lot, but but this is a reality of our eternal home that we look forward to.
+- [00:34:58](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2098) — And God created man to work before the fall ever happened, recall, and it was good, and it wasn't toilsome, and it wasn't painful, which is what the curse brought to work.
+- [00:35:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2115) — All right.
+- [00:35:20](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2120) — So it's hard to know exactly what this working in heaven, this service in heaven, is going to be like, what it's going to look like, but we can know that it's going to be there.
+- [00:35:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2137) — We will be in heaven eternally serving and glorifying our king in its full joyful bliss.
+- [00:35:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2151) — And so this is somehow what this verse is relating to as a result of the final judgment, the settling of accounts, and the heavenly rewards for the faithful servant.
+- [00:36:06](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2166) — And then what is, I'm going to personally share my favorite line of the whole parable, where the master says, enter into the joy of your master.
+- [00:36:19](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2179) — I love that.
+- [00:36:20](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2180) — I love that.
+- [00:36:26](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2186) — This refers to the sublime joy of the intimate and glorious presence of God that we have to look forward to in our eternal state.
+- [00:36:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2211) — This is the hope of the believer to be contrasted with the outer darkness and the weeping of gnashing teeth.
+- [00:37:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2229) — So that brings us to the third sermon, the false disciple, the third servant, the false disciple.
+- [00:37:16](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2236) — So instead of owning his failures or even repenting, he tries to justify his inaction on the basis of the character of the master.
+- [00:37:34](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2254) — This might remind us of Adam's response when the Lord confronts him with his sin in the garden.
+- [00:37:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2265) — Do you remember what he said?
+- [00:37:47](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2267) — Well, the woman you put here.
+- [00:37:51](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2271) — See the similarity?
+- [00:37:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2274) — Pointing the finger back at God, pointing the finger back at the master.
+- [00:38:01](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2281) — But it doesn't carry water.
+- [00:38:07](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2287) — His excuse is a cover for the true condition of his heart.
+- [00:38:14](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2294) — It's a cover for the condition of his heart.
+- [00:38:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2307) — In devotion to his Lord.
+- [00:38:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2313) — So those are the big pieces of this parable.
+- [00:38:38](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2318) — Let's drill down just a little bit more.
+- [00:38:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2323) — The idea of stewardship, the idea of stewardship, which is the idea that even though we will use the language of ownership, even as believers, like you may own your house, you may own your car, we realize ultimately that we don't truly own anything as my possession, but that we are stewards of what the Lord has provided to manage for his glory.
+- [00:39:17](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2357) — And that again, that includes everything, material and immaterial.
+- [00:39:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2363) — We see all of these things to point back to God, to work unto his kingdom.
+- [00:39:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2373) — That includes, that includes even the things that take care of my basic needs.
+- [00:39:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2383) — My basic needs, my bills, the choices that I make in the
+- [00:39:50](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2390) — What bills I even owe the abundance, my discernment on stewarding of giving, how I use my time, how I use my evenings, how I use my weekends, the rest and the recreation that I in a godly manner partake in stemming from my attitude, stemming from my heart.
+- [00:40:29](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2429) — Do I see when I when I earn this, do I see it as mine?
+- [00:40:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2437) — Or when I earn this, earn this, do I see it as the Lord's?
+- [00:40:47](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2447) — Which I have the privilege and responsibility, sometimes scary responsibility of stewarding.
+- [00:40:58](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2458) — Where's our heart?
+- [00:40:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2459) — Where's my heart?
+- [00:41:03](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2463) — Even noble motives, noble ones.
+- [00:41:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2470) — Well, I want the best for my kids, I want the best for my loved ones.
+- [00:41:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2475) — These can be tinged with or even grow out of idolatry and selfishness.
+- [00:41:24](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2484) — It's a hard thing.
+- [00:41:28](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2488) — Misguided worldly noble intentions abound.
+- [00:41:35](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2495) — God is good though, and his mercy endures.
+- [00:41:42](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2502) — But when my heart of stewardship is rooted in these things that are not there to point to God, that's the picture of that third servant, and his wickedness, his unfaithfulness.
+- [00:42:16](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2536) — And so then Jesus relates the judgment upon this unfaithful servant.
+- [00:42:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2543) — All he has is taken from him and given to the other servant, but all he has, that would be for us everything, because God's given us everything that we have.
+- [00:42:35](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2555) — And then in verse 30, the final judgment of this unrepentant, unfaithful servant is eternal wrath, being cast into the outer dark.
+- [00:42:55](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2575) — Jesus uses this language in other places, and it refers to what is the opposite destiny of the faithful servants.
+- [00:43:04](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2584) — Eternal separation and condemnation.
+- [00:43:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2590) — And wedged between verses twenty-eight and thirty are this principle in verse twenty-nine.
+- [00:43:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2598) — For to everyone who has more will be given, and he will have an abundance, but from the one who has not, even what he has will be taken away.
+- [00:43:26](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2606) — Now, this is a fascinating verse.
+- [00:43:29](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2609) — What does this mean?
+- [00:43:32](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2612) — What is it that one does or doesn't have?
+- [00:43:38](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2618) — And what happens from that?
+- [00:43:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2619) — Because it's on its face, it's a little bit confusing language.
+- [00:43:48](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2628) — So the
+- [00:43:50](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2630) — There's one who has, there's one who doesn't have.
+- [00:43:53](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2633) — The former has something, the latter lacks.
+- [00:44:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2640) — What is that?
+- [00:44:01](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2641) — And I think the key to understanding the principle that's being brought out by Christ is to look at the second part.
+- [00:44:14](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2654) — Because it's given in a way that appears intentionally paradoxical, or at least a play on words.
+- [00:44:24](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2664) — The one who has not what he has will be taken away.
+- [00:44:32](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2672) — So what's going to be taken away from him can't be the same thing that's being referred to that he doesn't have.
+- [00:44:45](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2685) — There's something specific and significant that he lacks that results in him losing everything else.
+- [00:44:56](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2696) — And that the first one here, the former, he has this specific and significant thing from which he will receive blessing.
+- [00:45:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2710) — What is this specific and significant thing?
+- [00:45:14](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2714) — Well, you may have already guessed it.
+- [00:45:17](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2717) — It's a genuine faith.
+- [00:45:19](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2719) — That's what it is.
+- [00:45:21](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2721) — It's a genuine faith.
+- [00:45:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2723) — That's what brings all of this together in terms of this principle in verse 29, and the parable in whole.
+- [00:45:33](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2733) — So look at verse 29.
+- [00:45:36](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2736) — For everyone who has, everyone who has this faith, more will be given, and he will have an abundance.
+- [00:45:44](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2744) — But the one who does not have this genuine faithfulness, even what he has will be taken away.
+- [00:45:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2754) — The genuine devotion to the master.
+- [00:46:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2762) — And so in the parable, the first two servants, the good and faithful servants, not crafty, not geniuses, faithful, honoring the master, the third servant, wicked, lazy, steeped in selfishness, the outworking of the good steward is the mark of his faithfulness.
+- [00:46:38](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2798) — All right.
+- [00:46:41](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2801) — Let's wrap this up.
+- [00:46:44](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2804) — Bring this together.
+- [00:46:47](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2807) — What does this mean for us today?
+- [00:46:52](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2812) — Well, there's two key points.
+- [00:46:55](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2815) — The first is a bit of a precursor, but it's so crucial.
+- [00:46:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2819) — It's to understand from this.
+- [00:47:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2822) — I hope you have not heard me to say, and us to say that we are saved by works.
+- [00:47:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2830) — That is not what we're saying.
+- [00:47:13](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2833) — It's not the point of the parable.
+- [00:47:15](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2835) — That's not what made the servant faithful and gain his reward.
+- [00:47:22](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2842) — But that the obedience is a function of the servant's faith, that he is judged on his faithfulness, his devotion to the master.
+- [00:47:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2859) — God so loved the world that he gave his only son that whoever does this, does that, no, whoever believes will not.
+- [00:47:50](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2870) — Perish, but be rewarded with everlasting life.
+- [00:47:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2879) — So this is not a parable to teach we're saved by works.
+- [00:48:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2890) — So the big second thing then is, remembering this teaching is for is the target audience is those who are professing Christ.
+- [00:48:25](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2905) — All right.
+- [00:48:27](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2907) — And that your genuine faith or lack of it will be reflected by your stewardship of what the Lord has entrusted to you.
+- [00:48:40](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2920) — That's very black and white.
+- [00:48:42](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2922) — I realize, but that's the teaching.
+- [00:48:46](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2926) — That's the message of the parable.
+- [00:48:49](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2929) — All right?
+- [00:48:50](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2930) — Stay with me for a second.
+- [00:48:52](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2932) — Jesus is presenting this as a black and white principle.
+- [00:48:59](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2939) — There are two options.
+- [00:49:02](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2942) — The faithful servant who stewards well faithfully, the false servant who stewards wickedly and selfishly.
+- [00:49:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2952) — All right.
+- [00:49:14](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2954) — Jesus is not bringing any nuance to this.
+- [00:49:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2958) — It's not his intention, as he's relating to his disciples at this moment.
+- [00:49:25](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2965) — He is giving them a principle to show, to illustrate a real follower versus a false follower.
+- [00:49:38](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2978) — That's not to say that there isn't more nuance to bring to us.
+- [00:49:43](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2983) — You remember how I mentioned the third servant, it's not related, and it wasn't the purpose of the parable to relate that he just simply didn't repent.
+- [00:49:52](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2992) — There's no repentance there.
+- [00:49:54](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=2994) — There's no opportunity for spiritual growth there because this is the day of judgment.
+- [00:50:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3000) — Jesus is relating a very firm principle in relation to our stewardship and the condition of our heart.
+- [00:50:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3009) — But Jesus does allow the Holy Spirit and the teachings of the apostles that we have in the remainder of Scripture to actually unpack this some more for us.
+- [00:50:23](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3023) — Namely, there are, I would say, to some degree, all of us may fall into the category of the Christian who needs some conviction in this area.
+- [00:50:39](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3039) — Not because I've lost salvation, not because I'm not a real Christian, but a truly devoted Christian may come around and realize that his faith is an immature faith.
+- [00:50:57](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3057) — His faith has areas of sinfulness that need to be purged to bring back into alignment or in greater alignment with the revealed will of God.
+- [00:51:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3070) — So while this parable punctuates the principle that a genuine disciple will strive to steward his gifts and resources to honor Christ, and that we will be judged according to the genuineness of our faith, not just our professed faith, this we can also understand that we can be convicted in our own spiritual journeys as followers of Christ, and we need to do serious business in our hearts.
+- [00:51:41](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3101) — So I won't beat around the bush.
+- [00:51:46](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3106) — I want you to ask yourself now or today.
+- [00:51:50](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3110) — What is my stewardship reflect as I ponder?
+- [00:51:58](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3118) — What does my stewardship reflect about my devotion to God?
+- [00:52:04](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3124) — It might reflect that I don't have a true understanding of the gospel and I need to be saved.
+- [00:52:12](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3132) — That I need to bow the knee to Jesus.
+- [00:52:18](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3138) — It may reflect, Lord, thank you for this reminder.
+- [00:52:25](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3145) — I really am trying to steward my resources to you, and I know I've got a long way to go.
+- [00:52:31](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3151) — Please help me.
+- [00:52:37](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3157) — And so as we are just about to partake in these beautiful resources of a meal together, I want to put it out here for you.
+- [00:52:53](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3173) — I'll be up front after the service if you'd like to talk some more.
+- [00:53:00](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3180) — That we do business with the Lord in our hearts.
+- [00:53:04](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3184) — He's good, amen?
+- [00:53:07](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3187) — Amen.
+- [00:53:07](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3187) — Amen?
+- [00:53:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3189) — Amen.
+- [00:53:09](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3189) — He is.
+- [00:53:10](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3190) — He is.
+- [00:53:11](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3191) — Alright, I'm going to pray for our meal now.
+- [00:53:13](https://www.youtube.com/watch?v=KxYgRDs_RK8&t=3193) — Let's go ahead and stand together.

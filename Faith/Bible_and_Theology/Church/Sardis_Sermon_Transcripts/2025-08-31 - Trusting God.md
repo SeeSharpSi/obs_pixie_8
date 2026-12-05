@@ -1,0 +1,486 @@
+---
+title: "Trusting God"
+passage: "1 Peter 5:6-11"
+youtube: "https://www.youtube.com/watch?v=E8cFwF9SmIo"
+speaker: "Rob Tompkins"
+date: 2025-08-31
+church: "Sardis Baptist Church"
+---
+
+# Trusting God
+
+[Watch on YouTube](https://www.youtube.com/watch?v=E8cFwF9SmIo)
+
+**Passage:** 1 Peter 5:6-11
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=0) — Please go ahead and take your Bibles and turn to our passage for this morning.
+- [00:00:06](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=6) — 1 Peter chapter 5, verses 6 through 11.
+- [00:00:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=12) — 1 Peter chapter 5.
+- [00:00:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=14) — And if by chance you don't have your Bible, grab one of those pew Bibles in the rack right in front of you.
+- [00:00:20](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=20) — Passage is found on page 955 in your pew Bible.
+- [00:00:25](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=25) — 1 Peter chapter 5.
+- [00:00:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=29) — We'll begin by reading this passage.
+- [00:00:32](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=32) — Again, verses 6 through 11.
+- [00:00:40](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=40) — This is the word of the Lord.
+- [00:00:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=43) — Humble yourselves, therefore, under the mighty hand of God, so that at the proper time he may exalt you, casting all your anxieties on him because he cares for you.
+- [00:00:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=55) — Be sober minded, be watchful.
+- [00:00:58](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=58) — Your adversary the devil prowls around like a roaring lion, seeking someone to devour.
+- [00:01:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=64) — Resist him, firm in your faith, knowing that the same kinds of suffering are being experienced by your brotherhood throughout the world.
+- [00:01:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=74) — And after you have suffered a little while, the God of all grace, who has called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.
+- [00:01:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=88) — To him be the dominion forever and ever.
+- [00:01:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=91) — Amen.
+- [00:01:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=93) — Let's pray.
+- [00:01:36](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=96) — Lord, we thank you once again for your word.
+- [00:01:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=98) — We thank you that we can be gathered this morning to worship and to hear from you.
+- [00:01:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=104) — We pray for the ministry of your spirit among us, each of us and us together, as we desire to glorify you, Lord.
+- [00:01:54](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=114) — We pray this in Jesus' name.
+- [00:01:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=117) — Amen.
+- [00:02:03](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=123) — There are many things that cause us stress and anxiety.
+- [00:02:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=132) — Thoughts about the future, relationships, finances, health, aging, our children and other loved ones, and an awful lot of turmoil in the world.
+- [00:02:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=149) — Amen.
+- [00:02:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=153) — And through this, we wonder, how is this all going to work out?
+- [00:02:37](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=157) — What's going to happen?
+- [00:02:40](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=160) — Will my plans work out?
+- [00:02:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=163) — What about the hopes and the desires and even the dreams that I have?
+- [00:02:50](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=170) — How am I going to handle all these things?
+- [00:02:53](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=173) — Am I smart enough to figure it all out?
+- [00:02:58](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=178) — Do I have the power and the resources to work it all out?
+- [00:03:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=184) — And what if it doesn't work out?
+- [00:03:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=188) — What then?
+- [00:03:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=191) — How am I going to move forward?
+- [00:03:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=193) — How am I going to cope?
+- [00:03:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=196) — And friends, none of us is immune to the pressures of those questions.
+- [00:03:24](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=204) — So we want to think about this morning.
+- [00:03:26](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=206) — How can followers of Christ address and handle these?
+- [00:03:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=213) — For us, how would it be different from the world?
+- [00:03:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=218) — The world has plenty of answers.
+- [00:03:40](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=220) — The world has lots of self help.
+- [00:03:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=223) — The world has, truth be told, lots of ways to mess you up, drug you up, and band aid you up.
+- [00:03:54](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=234) — Rather than guide you to the mighty God who cares for you.
+- [00:04:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=240) — That said, how also do Christians fall to messing this up?
+- [00:04:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=248) — How do we fall fall prey to worldly philosophies?
+- [00:04:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=253) — And conversely, how can we go beyond the, I don't know, easy to say Sunday school answers to a deeper application of God's word in our concerns and anxieties.
+- [00:04:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=271) — What does it really mean to trust God?
+- [00:04:36](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=276) — Now, in a certain sense, it's not terribly complicated.
+- [00:04:46](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=286) — But if we're not careful, we can fail to grasp this and work this out in our lives, in the inner man, in our faith, generally, and as we come to these various trials and situations in life.
+- [00:05:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=304) — So this morning, we're going to work through this passage, and through it, it will allow us to ask some very important questions about what it means to trust God.
+- [00:05:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=319) — Okay.
+- [00:05:22](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=322) — With our passage here in 1 Peter 5, 6 through 11, this is Peter's concluding exhortations of the letter.
+- [00:05:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=338) — Alright, so let's situate this very briefly.
+- [00:05:41](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=341) — All right.
+- [00:05:42](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=342) — We we remember Peter of the Twelve.
+- [00:05:45](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=345) — Um his Hebrew name is Simon, and then Jesus would give him this Greek name, Peter, which is Petros, meaning rock.
+- [00:05:56](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=356) — You might recall his Aramaic name is Cephas.
+- [00:06:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=360) — Peter, one of the twelve, obviously, but he's also, you might remember, one of the closest inner circle of Christ, along with John and James.
+- [00:06:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=372) — The gospel's record of Peter more than any other of the disciples speaking and speaking particularly on behalf of the twelve.
+- [00:06:22](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=382) — And so after Jesus' resurrection and ascension, Peter, in fact, is a primary leader among not only the apostles, but really the church at large.
+- [00:06:37](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=397) — Peter has written for us this apostle, this letter, this, I'm sorry, epistle.
+- [00:06:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=403) — Don't confuse your epistles and your apostles.
+- [00:06:46](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=406) — That's something you can write down for this morning.
+- [00:06:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=408) — Okay?
+- [00:06:59](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=419) — All of the epistles that we have in our scriptures.
+- [00:07:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=422) — He begins in the first couple of verses with a greeting, and then the next few verses are followed with thanksgiving, and he proceeds into the body of the letter, from chapter 1, verse 13 through chapter 5, verse 11, our passage this morning, and then he concludes with just a few verses of sort of personally signing off in a benediction.
+- [00:07:24](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=444) — Okay.
+- [00:07:26](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=446) — So again, our passage is the final portion of the body of the letter.
+- [00:07:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=453) — All right.
+- [00:07:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=453) — Who's Peter writing to?
+- [00:07:35](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=455) — He's writing to, and this is important, he's writing to Christians who are suffering under persecution.
+- [00:07:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=467) — They're actually suffering from both the direct persecution that's taking place, but also the consequences that have befallen them as a result of the persecution.
+- [00:08:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=481) — Their living situations and relationships and their broken plans and at times even just the challenge of meeting their basic needs.
+- [00:08:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=491) — They have dispersed many of them.
+- [00:08:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=494) — Now, I want us to keep in mind this morning that Peter does not instruct the followers of Christ here on how to escape their suffering.
+- [00:08:30](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=510) — He doesn't instruct them on how to make their suffering easier externally, anyhow.
+- [00:08:40](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=520) — Peter addresses them in terms of the deeper struggles that they face, the spiritual aspects of their trials.
+- [00:08:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=532) — And so as he confronts them and teaches them and exhorts them, it's not promising them anything about God's going to take away these earthly troubles and uncertainties, but rather God has purpose in suffering, and for them to stand firm in their faith, strengthened by the truth that they can trust him, and that they can have an eternal perspective.
+- [00:09:25](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=565) — And so, although I don't think probably any of us in here today can relate to the exact types of sufferings, perhaps even the intensity of the external sufferings that they were going through, these are for us in God's timeless word, the spiritual truth that all of us need.
+- [00:09:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=592) — And it hits us, in fact, definitely where the rubber meets the road, where our faith meets life.
+- [00:10:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=601) — Now, a little bit of closer context then to our passage, chapter 5 here.
+- [00:10:07](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=607) — If you go to the first verse, the beginning of the chapter, in the first four verses, if you just glance at this, we're not going to unpack these, but Peter is actually writing an exhortation to the leaders, the elders of the church, in how they in their disposition and ministry to the church, how they shepherd the church.
+- [00:10:30](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=630) — And then when you get to verse five, likewise, you who are younger, now, this younger, uh, if we were to write this letter today, we might put sort of air quotes around that, because it might be simply referring to just those who are not the elders of the church.
+- [00:10:49](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=649) — As he says, be subject to the elders.
+- [00:10:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=652) — Then he says, clothe yourselves, all of you, so all of you here, elder, non-elder, doesn't matter.
+- [00:10:59](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=659) — All of you, you are to clothe yourselves with humility toward one another.
+- [00:11:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=665) — For God opposes the proud, gives grace to the humble, and then he works into this last section, verses six through eleven.
+- [00:11:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=673) — It's joined to what has gone before.
+- [00:11:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=676) — We have in verse six the word therefore.
+- [00:11:20](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=680) — Therefore, is it's really pivoting on the idea of humility.
+- [00:11:26](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=686) — Now, in verse five, he exhorts them to exercise humility toward one another, and this is where he turns in this final portion of scripture to humble themselves now before the Lord.
+- [00:11:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=707) — And this quotation at the end of verse 5 kind of begins to turn it that direction as he's quoting Proverbs 3 34.
+- [00:11:56](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=716) — God opposes the proud but gives grace to the humble.
+- [00:12:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=720) — So now, let's dig into our verses this morning.
+- [00:12:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=728) — Verses six and seven.
+- [00:12:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=733) — Humble yourselves, therefore, under the mighty hand of God, so that at the proper time he may exalt you, casting all your anxieties on him because he cares for you.
+- [00:12:26](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=746) — Once again, humble yourselves.
+- [00:12:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=751) — Would you like a short and simple definition of humility?
+- [00:12:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=758) — Humility is lowering yourself.
+- [00:12:42](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=762) — It's as simple as that.
+- [00:12:45](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=765) — Well, doing it's not always that simple.
+- [00:12:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=768) — But there's a good definition for humility, lowering yourself.
+- [00:12:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=772) — And so you know it's not about me, and I don't strive to make the world and life and all things about me.
+- [00:13:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=784) — And again, here in verse six, he's not talking about humbling themselves to one another, but rather an ultimately under the mighty hand of God.
+- [00:13:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=796) — So I am to lower myself to God, who alone is perfectly powerful and faithful.
+- [00:13:27](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=807) — James 410 says, humble yourselves before the Lord, and he will exalt you.
+- [00:13:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=813) — Remember our definition humility, lowering yourself.
+- [00:13:36](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=816) — So in this verse, humble yourselves, lower yourselves, and God will raise you up.
+- [00:13:46](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=826) — Peter is saying, Don't be arrogant, don't exalt yourself before God, so that then at the proper time he will exalt you.
+- [00:14:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=840) — He will raise you to glory.
+- [00:14:03](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=843) — Our final destination, our eternal hope.
+- [00:14:09](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=849) — Peter, in this clause here, at the proper time he may exalt you, is telling us to have the long view, an eternal perspective.
+- [00:14:20](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=860) — And we're going to recall this again when we get to verse 10.
+- [00:14:26](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=866) — Now, verse 7, there are some translations, not the majority, that begin a new sentence in verse 7.
+- [00:14:36](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=876) — And they say, cast your anxieties on him.
+- [00:14:41](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=881) — But properly, as the ESV has it, it is casting your anxieties.
+- [00:14:46](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=886) — It's not a new sentence.
+- [00:14:50](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=890) — Okay?
+- [00:14:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=892) — You might remember this from English class.
+- [00:14:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=895) — It's what we have here in verse 7, a subordinate clause.
+- [00:14:59](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=899) — Subordinate, you know that word, okay?
+- [00:15:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=901) — Meaning that the clause of verse 7 here is underneath something else.
+- [00:15:07](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=907) — It's underneath another clause.
+- [00:15:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=908) — It's connected to something else.
+- [00:15:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=911) — And what's it connected to?
+- [00:15:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=912) — It connects back to in verse 6, humble yourselves.
+- [00:15:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=919) — So it's humble yourselves, and then connecting these clauses here.
+- [00:15:23](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=923) — Humble yourselves unto God, casting your anxieties on Him.
+- [00:15:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=928) — In the context of suffering, that is not an unnatural connection for us to grasp.
+- [00:15:34](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=934) — Alright?
+- [00:15:35](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=935) — So then here's the question.
+- [00:15:40](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=940) — Why would we cast our anxieties on God?
+- [00:15:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=944) — Why would we cast our anxieties on God?
+- [00:15:49](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=949) — What's that going to do?
+- [00:15:51](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=951) — Why would that be any better than if I didn't?
+- [00:15:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=955) — How is that going to help my situation?
+- [00:16:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=960) — Why not just keep the anxiety all to myself?
+- [00:16:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=964) — Can't I be a big boy?
+- [00:16:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=965) — Can't I handle it?
+- [00:16:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=968) — Well, of course, that would be the opposite of humbling yourself before the mighty hand of God, wouldn't it?
+- [00:16:15](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=975) — Alright?
+- [00:16:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=976) — And moreover, that would sure be quite foolish because it's fairly obvious that we can't handle all of our anxieties and the circumstances that bring them about.
+- [00:16:32](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=992) — So still, why would I cast them on someone else?
+- [00:16:39](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=999) — Well, because we're not casting them on just anyone else.
+- [00:16:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1004) — The exhortation to cast your cares, to cast your anxieties on God, it would in fact ring hollow, but for the power and the goodness of God.
+- [00:16:56](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1016) — Say that again.
+- [00:16:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1017) — That exhortation would ring hollow, but for the power and the goodness of God.
+- [00:17:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1024) — So we have the mighty hand of God who cares for you and will bring all things to their proper place in the end.
+- [00:17:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1033) — Cast your anxieties on him.
+- [00:17:18](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1038) — So we cast our anxieties, we can cast our anxieties on him because we can trust him.
+- [00:17:24](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1044) — We can trust him because he is able, and we can trust him because he is loving, he is faithful.
+- [00:17:32](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1052) — For one to be faithful, they must have the ability and the desire to fulfill a promise.
+- [00:17:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1063) — Peter reminds us that God is mighty and he cares.
+- [00:17:50](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1070) — So we can trust him with our concerns.
+- [00:18:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1082) — We're going to return to it in just a minute or two, though.
+- [00:18:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1085) — But let's let's move forward into verse 8 here.
+- [00:18:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1088) — In verse 8, we have two imperatives.
+- [00:18:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1091) — Be sober-minded, be watchful.
+- [00:18:15](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1095) — And then followed by your adversary, the devil, prowls aloud or prowls around like a roaring lion seeking someone to devour.
+- [00:18:26](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1106) — Be sober-minded.
+- [00:18:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1108) — Take seriously this spiritual battle.
+- [00:18:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1111) — Be watchful.
+- [00:18:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1113) — Be ready to act.
+- [00:18:35](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1115) — Here it's ready to put your faith to work.
+- [00:18:40](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1120) — And Peter in this verse identifies the devil, and he also calls him our adversary.
+- [00:18:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1127) — We might note that the Hebrew word for Satan in the Old Testament literally can be translated adversary.
+- [00:18:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1137) — And so we would make no mistake that in this dynamic of the spiritual battle, Peter is highlighting Satan's goal, which is to devour us, to devour someone.
+- [00:19:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1154) — And that is to make a shipwreck of the believer's faith.
+- [00:19:21](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1161) — Not that you lose your salvation, but to cause very serious injury to your faith.
+- [00:19:30](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1170) — Among other things, to deceive you from truth, to see you forfeit your joy and peace, and to render you an ineffective witness for our Lord Jesus.
+- [00:19:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1188) — And so Peter says in verse nine resist him, firm in your faith, knowing that the same kinds of suffering are being experienced by your brotherhood throughout the world.
+- [00:20:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1202) — You've got to put your faith to work.
+- [00:20:10](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1210) — Resist.
+- [00:20:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1212) — It's to stand against.
+- [00:20:15](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1215) — He's exhorting them to resist, exhorting them to stand against the schemes of the devil.
+- [00:20:25](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1225) — It assumes by the power and direction of God, and it's the working out of your faith.
+- [00:20:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1233) — It's the working out of what?
+- [00:20:34](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1234) — It's the working out of your faith.
+- [00:20:37](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1237) — Not your street smarts, not your personal strength, not psychological pseudo-remedies or coping mechanisms.
+- [00:20:53](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1253) — You stand against the devil through the power of the Holy Spirit by standing firm in your faith.
+- [00:21:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1265) — Standing in the knowledge that comes from God via His Word, and the working out of which is our spiritual walk of life.
+- [00:21:18](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1278) — This is the practice, surrender and leading, the practice, surrender to the leading and strength of the Holy Spirit.
+- [00:21:27](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1287) — And it starts with truly believing God, trust.
+- [00:21:35](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1295) — Starts with trust, hence the hymn that we love so well.
+- [00:21:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1298) — We even referred to it in our Bible discipleship time over there.
+- [00:21:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1303) — Joe likes to refer to it a lot.
+- [00:21:45](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1305) — Joe, what hymn am I talking about?
+- [00:21:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1307) — Trust the Lord.
+- [00:21:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1308) — That's right.
+- [00:21:50](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1310) — Should be one of our top hymns.
+- [00:21:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1315) — Consider the passage that Pastor Mike read for us a few minutes ago from Matthew chapter six.
+- [00:22:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1321) — You can turn there, you don't have to.
+- [00:22:03](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1323) — In verse 25, Jesus says, Do not be anxious about your life, about what you're going to eat, drink, your body, what you put on.
+- [00:22:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1334) — He uses the example of the splendor of the fields and the lilies and the grass.
+- [00:22:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1339) — And then Jesus says, Will your heavenly father not much more clothe you?
+- [00:22:25](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1345) — Therefore, don't be anxious, saying, What are we going to eat?
+- [00:22:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1348) — What are we going to drink?
+- [00:22:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1349) — What are we going to wear?
+- [00:22:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1351) — Verse 32, he says, your Heavenly Father knows that you need them.
+- [00:22:35](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1355) — And then the next verse, verse 33, so Jesus doesn't say, so just chill out.
+- [00:22:42](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1362) — Just stop stressing about it all.
+- [00:22:46](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1366) — Whew.
+- [00:22:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1367) — Glad he got that off his chest.
+- [00:22:49](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1369) — No.
+- [00:22:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1372) — He doesn't say here's some techniques to help you achieve inner peace.
+- [00:23:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1380) — You know, poses you can do or ways of emptying your mind.
+- [00:23:06](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1386) — He says, but seek first the kingdom of God and his righteousness.
+- [00:23:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1394) — And all these things will be added to you.
+- [00:23:17](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1397) — So given the Lord's care, we are to seek first.
+- [00:23:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1409) — And then we understand that God will give us the ability to provide for these things, or what we can't control is going to play out according to God's purposes.
+- [00:23:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1424) — By the way, don't be anxious, doesn't mean don't do anything.
+- [00:24:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1441) — To his leading and direction and commands.
+- [00:24:06](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1446) — But you have to ask do I really, really believe this?
+- [00:24:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1453) — Do I believe it in this?
+- [00:24:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1459) — This is the real battle.
+- [00:24:24](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1464) — One commentator puts it like this about this passage.
+- [00:24:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1468) — He says, here's the thing.
+- [00:24:30](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1470) — For all that his readers are consumed with anxiety about their earthly enemies, Peter tells them that the spiritual foe is far more deadly.
+- [00:24:41](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1481) — And we feel his pressure upon us, not just through our earthly trials, but especially through the temptation to not face those trials with faith.
+- [00:24:54](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1494) — Now, let's step back for a minute.
+- [00:24:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1497) — Remember that Peter is writing to Christians who are suffering.
+- [00:25:03](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1503) — He's considering great suffering that they're undergoing.
+- [00:25:09](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1509) — And he's revealing through this that the suffering is the outward circumstance resulting in an inner struggle.
+- [00:25:25](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1525) — And so the inner struggle here, that's the spiritual battle.
+- [00:25:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1531) — The inner struggle, that's the spiritual battle.
+- [00:25:34](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1534) — You might call it a crisis of faith.
+- [00:25:39](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1539) — And here the spiritual battle or the crisis of faith is namely anxiety.
+- [00:25:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1547) — And again, we may not share the same circumstances as they had in the first century, but we all know anxiety.
+- [00:25:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1555) — In fact, unless you're a young child or have lived a highly unusual life, you know what it is to not only be anxious, but to be very anxious.
+- [00:26:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1568) — The kinds of things I mentioned at the beginning of the message, um, and decisions and situations and difficulties and uncertainties, and even just smaller things that might add up or cause differing intensities of anxiety.
+- [00:26:32](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1592) — But through those, what then we want to remember as the real struggle for the believer in these things is what are we going to do with these on the inside?
+- [00:26:49](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1609) — This is the spiritual struggle.
+- [00:26:51](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1611) — This is the struggle of my faith.
+- [00:26:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1615) — They are matters of the inner person, the battlefield of the soul.
+- [00:27:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1620) — They are existential related to why am I here?
+- [00:27:03](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1623) — What am I doing here?
+- [00:27:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1625) — They reveal how we understand the world and how we understand God.
+- [00:27:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1631) — So be careful not to be, you know, deceived and just say it's just an emotional thing.
+- [00:27:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1639) — It's not just an emotional thing.
+- [00:27:24](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1644) — If you relegate it to just an emotional thing, you'll have a biblically deficient view of who we are, and you'll short circuit how we are to rightly address it in our faith.
+- [00:27:42](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1662) — We're talking to believers here.
+- [00:27:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1664) — We're talking to believers.
+- [00:27:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1668) — Now, this point, it's really important that we make a distinction between healthy and godly concern and unhealthy, destructive.
+- [00:28:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1682) — Anxiety.
+- [00:28:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1684) — Okay.
+- [00:28:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1685) — Sometimes these words can be used, meaning for one or the other.
+- [00:28:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1691) — Alright?
+- [00:28:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1692) — And in the context helps us with all of that.
+- [00:28:15](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1695) — Even in Scripture, from different translations to even within one translation.
+- [00:28:21](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1701) — We'll find the word concern or cares or troubles or anxiety.
+- [00:28:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1709) — Regardless of the precise word that's used, there's a healthy frame of mind and an unhealthy frame of mind.
+- [00:28:41](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1721) — So I'm going to just paint very broadly here.
+- [00:28:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1724) — Okay, and usually it's fairly easy to see the distinction between what is godly and healthy and what is destructive and unhealthy and ungodly.
+- [00:28:58](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1738) — Okay, generally.
+- [00:29:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1740) — Sometimes it can be harder.
+- [00:29:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1744) — Healthy concern, godly concern, moves us to prioritize certain things and work towards solutions.
+- [00:29:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1753) — Unhealthy anxiety eats incessantly at us, itself making life more difficult.
+- [00:29:22](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1762) — For the believer, healthy concern is held appropriately loosely as we trust God with the outcome.
+- [00:29:32](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1772) — Unhealthy, ungodly anxiety holds our moods in sway, not knowing how on earth will cope if the outcome goes a certain way.
+- [00:29:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1784) — Healthy concern puts its energy into what can and should and is led to control or work toward.
+- [00:29:53](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1793) — Unhealthy anxiety often fixates on what one cannot control.
+- [00:30:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1802) — And healthy concern, if allowed, can snowball and become unhealthy anxiety.
+- [00:30:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1812) — Again, the spiritual battle is on the inside.
+- [00:30:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1819) — It's not the suffering.
+- [00:30:22](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1822) — Suffering is the circumstance.
+- [00:30:23](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1823) — The spiritual battle is how we respond to and deal with the suffering on the inside.
+- [00:30:27](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1827) — So, for example, your spiritual battle won't be losing your job.
+- [00:30:32](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1832) — That's the circumstance.
+- [00:30:34](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1834) — And it's terrible, or generally we would think it to be, all right?
+- [00:30:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1838) — And it means that we've got to work a lot of things out, got to figure a lot of things out.
+- [00:30:42](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1842) — It's painful, but the real deep struggle in the heart of the person will be the spiritual struggle.
+- [00:30:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1855) — What you do with this in terms of your faith, your walk with the Lord.
+- [00:31:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1860) — That's why Peter's words ring just as true today as they did for those persecuted Christians in the first century.
+- [00:31:07](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1867) — It's funny how God's word works, amen.
+- [00:31:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1871) — So Peter's counsel to them from God, and thus God's counsel to us here is number one, humble yourself to the Lord, and secondly, trust him, realize he is sovereign and powerful and good, faithful, and so then you can cast your burdens on him.
+- [00:31:36](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1896) — But the big question I want to come back to is do you really, really trust him?
+- [00:31:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1908) — You're probably familiar with Proverbs 3, 5, and 6.
+- [00:31:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1912) — Trust in the Lord with all your heart and do not lean on your own understanding.
+- [00:31:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1917) — In all your ways, acknowledge him, and he will make straight your paths.
+- [00:32:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1921) — Again, trust in the Lord with all your heart, and do not lean on your own understanding, your limited understanding, your selfish understanding or other worldly understanding.
+- [00:32:18](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1938) — In all your ways, acknowledge him, and he will make straight your paths.
+- [00:32:25](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1945) — He will guide you to the right paths.
+- [00:32:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1949) — Go ahead and in your Bible, turn over to the book of Hebrews.
+- [00:32:34](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1954) — Over to Hebrews chapter 13.
+- [00:32:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1963) — Hebrews chapter 13, verses five and six.
+- [00:32:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1975) — Keep your life free from love of money and be content with what you have, for he has said, I will never leave you nor forsake you.
+- [00:33:07](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1987) — Now, pause.
+- [00:33:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1988) — You have to believe this.
+- [00:33:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1991) — You have to trust this.
+- [00:33:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1993) — Then verse six.
+- [00:33:15](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=1995) — So we can confidently say the Lord is my helper.
+- [00:33:20](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2000) — I will not fear.
+- [00:33:22](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2002) — And then one more little part here, what can man do to me?
+- [00:33:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2009) — Again, we in a sense, it's not complicated, but the working out of it, you can't just let it be stuff that just easily, you know, comes off the lips.
+- [00:33:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2027) — It's not about slogans or cat memes.
+- [00:33:51](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2031) — You have to work this out.
+- [00:33:54](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2034) — We both as an overall frame of mind and in each pressing circumstance.
+- [00:34:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2042) — And what can man do to me?
+- [00:34:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2045) — What can, well, I mean, man can do a lot to me, can't he?
+- [00:34:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2051) — Men are doing a lot of things to a lot of people.
+- [00:34:18](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2058) — But man cannot touch my spirit.
+- [00:34:23](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2063) — A man cannot touch my relationship with my Lord.
+- [00:34:30](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2070) — A man has no control over any of the transcendent blessings that are found in Christ.
+- [00:34:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2078) — Now, we know sticks and stones may break my bones, but words will never hurt me.
+- [00:34:42](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2082) — And we say, well, that is entirely incorrect.
+- [00:34:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2084) — Words are very hurtful.
+- [00:34:46](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2086) — And so, yes, we can hurt one another.
+- [00:34:49](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2089) — We can effect relationships.
+- [00:34:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2095) — But for someone who has reached in as a person, we might say the maturity of accountability for their moral decisions, what we do, even with those, what we do with those as we submit to God, those are our purvey.
+- [00:35:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2128) — What can man do to me in these areas?
+- [00:35:32](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2132) — This is my relationship with the Lord.
+- [00:35:37](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2137) — And be content with what you have, was in that fifth verse of Hebrews 13.
+- [00:35:46](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2146) — So you have to be willing to accept the will of God with contentment.
+- [00:35:51](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2151) — If you can't accept the will of God with contentment, then you are you really trusting him?
+- [00:35:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2157) — Let me say that again.
+- [00:35:58](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2158) — If you can't accept the will of God with contentment,
+- [00:36:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2165) — Are you really trusting him?
+- [00:36:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2171) — There are lots of examples of this from the Old Testament.
+- [00:36:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2174) — One I'll bring out is the wonderful account of Shadrach, Meshach, and Abednego.
+- [00:36:21](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2181) — It's in the book of Daniel, chapter 3.
+- [00:36:24](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2184) — Just bring out a couple of verses here, chapter 3, verses 16 to 18, Shadrach, Meshach, and Abednego answered and said to the king.
+- [00:36:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2193) — So they're before King Nebuchadnezzar, the decree has come across the land, as Nebuchadnezzar has had this golden statue of himself created that when the music plays, all of the subjects of the kingdom are to bow down and worship the statue.
+- [00:36:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2208) — Shadrach, Meshach, and Abemigail refuse to do this, saying their worship is only to Yahweh.
+- [00:36:56](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2216) — Now they're under threat of being thrown into the fiery furnace for not following the decree of the Lord.
+- [00:37:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2222) — I mean, not following the decree of Nebuchadnezzar.
+- [00:37:06](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2226) — They stand before the king and they answer him.
+- [00:37:09](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2229) — O Nebuchadnezzar, we have no need to answer you in this matter.
+- [00:37:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2233) — If this be so, that is to be thrown into the furnace, our God whom we serve is able to deliver us from the burning fiery furnace.
+- [00:37:23](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2243) — And he will deliver us out of your hand, O king.
+- [00:37:26](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2246) — But if not, if not, even if God doesn't keep us from burning up in that fire, if not, be it known to you, O King, that we will not serve your gods or worship the golden image that you have set up.
+- [00:37:45](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2265) — That's not how you're supposed to name it and claim it.
+- [00:37:50](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2270) — No.
+- [00:37:51](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2271) — That's the spiritual maturity of their faith in Yahweh.
+- [00:37:59](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2279) — That's a humble faith, glorifying God through trust in his goodness and power and sovereign purposes, with no assumptions of what God's will is going to be in answering their prayer, but knowing that God is sovereign in it all.
+- [00:38:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2299) — So, what does it really mean then to cast your cares on him?
+- [00:38:27](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2307) — This word casting in verse 7 of 1 Peter chapter 5.
+- [00:38:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2313) — The what the Greek here is conveying is helpful to us.
+- [00:38:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2318) — Okay, it's conveying the intentional act of shifting a burden from one place to another so that the burden no longer rests on the original bearer.
+- [00:38:50](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2330) — Did you catch that?
+- [00:38:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2332) — Casting, this word entails the intentional act of shifting a burden from one place to another so that the burden no longer rests on the original bearer.
+- [00:39:07](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2347) — Casting your anxieties on him, on the Lord.
+- [00:39:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2352) — So casting your cares on the Lord is not merely praying.
+- [00:39:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2368) — Yes, you pray.
+- [00:39:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2369) — You must pray, you should pray, you should always pray.
+- [00:39:32](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2372) — Philippians 4, 6 and 7, do not be anxious about anything, but in everything, by prayer and supplication with thanksgiving, thanksgiving for who he is, his power, his goodness, his holiness, his purposes to trust him.
+- [00:39:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2387) — Let your requests be made known to God, and the peace of God, which surpasses all understanding, will guard your hearts and your minds in Christ Jesus.
+- [00:39:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2395) — So yes, pray.
+- [00:39:58](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2398) — Pray.
+- [00:40:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2401) — And trust God with the outcome.
+- [00:40:03](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2403) — Trust God with the outcome.
+- [00:40:05](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2405) — Trust God with the outcome.
+- [00:40:10](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2410) — Otherwise, have you given it to him?
+- [00:40:18](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2418) — You've pleaded with God, but you haven't cast your burden on him.
+- [00:40:27](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2427) — So when we say we trust him with the outcome, we mean that we trust him no matter the outcome.
+- [00:40:37](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2437) — This is one of the major faults of the prosperity gospel.
+- [00:40:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2443) — Okay?
+- [00:40:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2444) — They'll say, tell God what you want, believing he'll do it, but then if you don't get it, something went wrong.
+- [00:40:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2457) — Probably you didn't believe strong enough, or you didn't claim it right.
+- [00:41:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2464) — Surely it couldn't be because it wasn't actually God's will, or perhaps that your request was wrongly motivated to begin with.
+- [00:41:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2476) — I've seen this in action.
+- [00:41:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2479) — I have seen, I have seen the devastation this can cause to a believer's faith.
+- [00:41:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2491) — The prosperity gospel devours people.
+- [00:41:37](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2497) — It's from the devil.
+- [00:41:41](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2501) — The well loved verse, Romans 8, 28, and we know that for those who love God, all things work together for good for those who are called according to his purposes.
+- [00:41:53](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2513) — Do we really believe this?
+- [00:41:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2515) — Do we really deeply believe this?
+- [00:41:58](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2518) — All things, in all things.
+- [00:42:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2520) — It doesn't mean no things are painful, it doesn't mean no things are hard, but it completely changes the complexion of the suffering and concern in the inner man.
+- [00:42:18](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2538) — It provides very real hope, however, God chooses to work, be it in decisions or tragedy.
+- [00:42:35](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2555) — So this is what casting our anxieties on him means.
+- [00:42:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2563) — Not just that I prayed about it, but I trusted God with it for his glory and for my best.
+- [00:42:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2575) — Brothers and sisters, when we don't deeply trust God, not only do we fail to honor him, but as Peter points out, we fall right into the hands of the enemy who's ready to devour you.
+- [00:43:11](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2591) — Not only growing in anxiety and fear, but even jealousy, envy, bitterness, and even depression.
+- [00:43:25](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2605) — When we don't really trust God, it's a blueprint for forfeiting the joy and peace that God freely offers to those in Christ.
+- [00:43:38](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2618) — When we don't deeply trust God, it can mess up our relationships, it can darken your disposition and even your character.
+- [00:43:52](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2632) — This goes all the way back to the garden.
+- [00:43:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2635) — When the serpent succeeded in tempting Adam and Eve to no longer.
+- [00:44:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2641) — Lower themselves to God and then stop trusting him.
+- [00:44:06](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2646) — Genesis 3, verses 4 through 6.
+- [00:44:10](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2650) — The serpent said to the woman, you will not surely die.
+- [00:44:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2654) — God told them they would die.
+- [00:44:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2656) — So he says, You will not surely die, for God knows that when you eat of it, your eyes will be open, and you will be like God.
+- [00:44:25](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2665) — You will be exalted, knowing good and evil.
+- [00:44:29](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2669) — So when the woman saw that the tree was good for food and that it was a delight to the eyes, and that the tree was to be desired to make one wise, she took of its fruit and ate, and she also gave some to her husband who was with her, and he ate.
+- [00:44:42](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2682) — They saw the opportunity to be exalted, to be like God.
+- [00:44:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2687) — They chose not to believe God, and just like that, Satan had his feast.
+- [00:44:56](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2696) — And would love to in my life and in your life.
+- [00:45:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2708) — In God, whose word I praise, and God I trust, I shall not be afraid.
+- [00:45:12](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2712) — What can flesh do to me?
+- [00:45:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2714) — We don't fear the consequences of trusting God, so we give it all to him.
+- [00:45:24](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2724) — Verse 10 in our passage, verse 10.
+- [00:45:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2733) — And after you have suffered a little while, the God of all grace, who is called you to his eternal glory in Christ, will himself restore, confirm, strengthen, and establish you.
+- [00:45:46](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2746) — So this expands on what we saw in verse 6.
+- [00:45:50](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2750) — At the proper time, he will exalt you.
+- [00:45:54](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2754) — And he's talking about their eternal perspective.
+- [00:45:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2757) — After you've suffered a little while, what's a little while?
+- [00:46:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2760) — Well, it's however long you're suffering.
+- [00:46:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2762) — It a little while may be your entire earthly life.
+- [00:46:08](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2768) — Those four verbs in verse 4, I'm sorry, not for the four verbs in the latter part of verse 10.
+- [00:46:17](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2777) — He will restore, confirm, strengthen, and establish you.
+- [00:46:21](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2781) — These have greatly overlapping and related meanings.
+- [00:46:27](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2787) — Overall conveying that God will restore you and establish you and strengthen you and bring to completion his work in you.
+- [00:46:39](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2799) — This refers to our final completion in Christ.
+- [00:46:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2803) — As Paul referred to in his encouragement in the opening of Philippians 1, 6, he who began a good work in you will bring it to completion at the day of Christ Jesus.
+- [00:46:56](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2816) — So after this little while, I know, doesn't feel like a little while, but after this little while, this comparative little while, we will enter into his full presence and glory, completed in Christ.
+- [00:47:10](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2830) — 2 Corinthians 4, 16 and 17.
+- [00:47:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2833) — So says, so we do not lose heart.
+- [00:47:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2836) — Though our outer self is wasting away, our inner self is being renewed day by day, for this light and momentary affliction.
+- [00:47:24](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2844) — Does it feel light and momentary?
+- [00:47:26](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2846) — I know.
+- [00:47:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2848) — For this light and momentary affliction is preparing for us an eternal weight of glory beyond all comparison.
+- [00:47:37](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2857) — Romans 8 again, verse 18.
+- [00:47:39](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2859) — Paul writes, For I consider that the sufferings of this present time are not worth comparing with the glory that is to be revealed to us.
+- [00:47:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2868) — This is hope upon hope.
+- [00:47:51](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2871) — Why do I say hope upon hope?
+- [00:47:54](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2874) — I wrote that out, and then I asked myself, why did I put it that way?
+- [00:47:57](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2877) — I know why I put it that way.
+- [00:47:58](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2878) — This is what because we have lots of hope and blessing in this life.
+- [00:48:02](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2882) — We are not without the transcendent blessings today.
+- [00:48:06](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2886) — But we have hope upon hope, our eternal perspective of glory in the Lord.
+- [00:48:15](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2895) — God will work his purposes, and it will be okay in the end.
+- [00:48:23](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2903) — Verse 11.
+- [00:48:28](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2908) — To him be the dominion forever and ever.
+- [00:48:33](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2913) — Amen.
+- [00:48:34](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2914) — This is a fitting doxology.
+- [00:48:37](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2917) — Do you remember what a doxology?
+- [00:48:39](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2919) — A doxology is an expression of praise.
+- [00:48:42](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2922) — It's a fitting doxology to Peter's final exhortations.
+- [00:48:48](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2928) — Why humble ourselves?
+- [00:48:51](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2931) — Why trust God?
+- [00:48:53](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2933) — Because it's all for him.
+- [00:48:55](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2935) — It's all his.
+- [00:48:58](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2938) — And he is good.
+- [00:49:00](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2940) — He's holy.
+- [00:49:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2941) — He is righteous.
+- [00:49:03](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2943) — And he cares.
+- [00:49:06](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2946) — God is more powerful than the devil.
+- [00:49:10](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2950) — And God is plenty powerful enough to work out his purposes.
+- [00:49:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2956) — Amen.
+- [00:49:17](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2957) — This closes his exhortation before he concludes with a few more personal words.
+- [00:49:22](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2962) — Again, this is a message, as was Peter's message to believers.
+- [00:49:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2971) — All of the promises in God are ultimately made ours through Christ.
+- [00:49:39](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2979) — Our relationship with God is only through Christ.
+- [00:49:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2987) — Our eternal hope is only through Christ.
+- [00:49:53](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2993) — All this because of the good news of the gospel.
+- [00:49:59](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=2999) — So you know.
+- [00:50:09](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3009) — The foundation is believing God.
+- [00:50:13](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3013) — Do you really believe God?
+- [00:50:15](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3015) — Do you trust?
+- [00:50:18](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3018) — And as you continue to reflect on this, maybe for someone in here today, or as you're sharing with people not in here today.
+- [00:50:34](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3034) — Ask yourself, ask them.
+- [00:50:36](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3036) — Have you made the first step in trusting Christ as the Lord of your life?
+- [00:50:47](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3047) — Realizing that you stand condemned in sin and you're in need of a Savior, believing on what Christ did to pay the price for sin, to reconcile us to God.
+- [00:51:01](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3061) — We'd love to talk to you more about this after the service.
+- [00:51:04](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3064) — I'd love to pray with any of you after the service.
+- [00:51:07](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3067) — If you feel led to do that.
+- [00:51:10](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3070) — God, the Holy One, over all things is mighty, and He cares for you.
+- [00:51:14](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3074) — He is faithful.
+- [00:51:16](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3076) — May we trust in Him.
+- [00:51:18](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3078) — Amen.
+- [00:51:19](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3079) — Amen.
+- [00:51:20](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3080) — Let's pray.
+- [00:51:21](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3081) — Lord, we praise you for all that you are and all that you're doing.
+- [00:51:31](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3091) — All that you've done and all that you're going to do.
+- [00:51:39](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3099) — Have your way with us.
+- [00:51:41](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3101) — In Jesus' name we pray.
+- [00:51:43](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3103) — Amen.
+- [00:51:44](https://www.youtube.com/watch?v=E8cFwF9SmIo&t=3104) — Amen.

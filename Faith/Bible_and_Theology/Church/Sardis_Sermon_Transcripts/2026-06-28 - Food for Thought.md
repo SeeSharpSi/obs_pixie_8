@@ -1,0 +1,459 @@
+---
+title: "Food for Thought"
+passage: "Philippians 4:8-9"
+youtube: "https://www.youtube.com/watch?v=kSX-4ApNgzg"
+speaker: "Rob Tompkins"
+date: 2026-06-28
+church: "Sardis Baptist Church"
+---
+
+# Food for Thought
+
+[Watch on YouTube](https://www.youtube.com/watch?v=kSX-4ApNgzg)
+
+**Passage:** Philippians 4:8-9
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=0) — If you have your Bible with you, go ahead please and turn now to Philippians.
+- [00:00:07](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=7) — Philippians chapter four.
+- [00:00:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=11) — If by chance you don't have a Bible with you, we have some Bibles in the Purex in front of you.
+- [00:00:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=19) — I'd love it if you would grab one of those, and I'll even tell you, I'll give you a shortcut, page 923.
+- [00:00:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=27) — I uh looked that up there for Philippians chapter four.
+- [00:00:33](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=33) — We're really focusing on two verses this morning for our focal passage.
+- [00:00:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=39) — And so let's read this.
+- [00:00:40](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=40) — This is Philippians 4, verses 8 and 9.
+- [00:00:44](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=44) — Verses 8 and 9.
+- [00:00:48](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=48) — Finally, brothers, whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is commendable, if there is any excellence, if there is anything worthy of praise, think about these things.
+- [00:01:10](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=70) — What you have learned and received and heard and seen in me, practice these things, and the God of peace will be with you.
+- [00:01:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=82) — Let's pray.
+- [00:01:25](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=85) — Lord God, thank you so much for allowing us the privilege and blessing to gather this morning.
+- [00:01:34](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=94) — Lord, what a blessing it is to fill this place with song and worship, for us to pray together, for us to open your word together.
+- [00:01:45](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=105) — And Lord God, now we pray that you'll have your way with us as we do indeed look more deeply into your scriptures here this morning.
+- [00:01:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=114) — May we honor you in our hearts.
+- [00:01:57](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=117) — In Jesus' name we pray.
+- [00:01:59](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=119) — Amen.
+- [00:02:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=120) — Amen.
+- [00:02:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=123) — Alright, church.
+- [00:02:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=125) — We need to have a conversation about doom scrolling.
+- [00:02:14](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=134) — Do you know, do you know this term?
+- [00:02:17](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=137) — Raise your hand if you know this term, doom scrolling.
+- [00:02:20](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=140) — Okay, come on, don't be bashful, all right.
+- [00:02:23](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=143) — Confess.
+- [00:02:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=144) — Okay.
+- [00:02:26](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=146) — The definition, here's if you don't know, here's the definition of doom scrolling.
+- [00:02:32](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=152) — Doom scrolling is the act of spending an excessive amount of time online, especially on social media, watching or otherwise taking in short form content and or news and or other user-generated material.
+- [00:02:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=176) — The term, they say, can be traced back to 2018, but it really became more predominantly used in the period of COVID.
+- [00:03:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=189) — No surprise, okay.
+- [00:03:12](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=192) — And so it was doom scrolling was dictionary.com's top monthly trending word in August of 2020.
+- [00:03:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=204) — I don't think you need to write that down, all right.
+- [00:03:28](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=208) — But in 2023, the Merriam Webster Dictionary actually officially made it a word.
+- [00:03:37](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=217) — To the shouts of joy to all Gen Z English teachers across the land, I think.
+- [00:03:42](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=222) — Alright.
+- [00:03:44](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=224) — Surveys suggest that doom scrolling is mostly prominent among the youth.
+- [00:03:51](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=231) — Okay, but
+- [00:03:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=234) — From you know the friends that I have, I think there's plenty to go around for all of us.
+- [00:04:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=243) — Okay.
+- [00:04:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=244) — And by the way, get this.
+- [00:04:07](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=247) — Research shows that many of those who initially claimed that they did not engage in doom scrolling, later found that upon reflection, they in fact do, highlighting a gap between awareness and actual practice.
+- [00:04:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=267) — A little bit more.
+- [00:04:28](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=268) — Study by the National Academy of Sciences found that doom scrolling can be linked to a decline in mental and physical health.
+- [00:04:40](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=280) — Okay.
+- [00:04:41](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=281) — And the study cited numerous reasons, people doom scroll, such as coping with anxiety and uncertainty, but also fear of missing out, otherwise known as FOMO.
+- [00:05:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=300) — Can anybody relate?
+- [00:05:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=303) — I confess I'm guilty, guilty as charged.
+- [00:05:07](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=307) — Now, for me, and I thought about this a good bit.
+- [00:05:12](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=312) — For me, it seems to me the primary reason why I fall into this sort of along the lines of mindless entertainment, okay?
+- [00:05:25](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=325) — Bubblegum for the brain in those moments where I'm maybe too lazy to do something that's more genuinely restful, much less productive.
+- [00:05:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=339) — Okay, that's that's Rob guilty.
+- [00:05:41](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=341) — All right.
+- [00:05:42](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=342) — Now, can any of you relate to this?
+- [00:05:46](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=346) — Let me see another show of hands.
+- [00:05:48](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=348) — Come on, come on.
+- [00:05:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=349) — This is confession time.
+- [00:05:50](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=350) — There you go.
+- [00:05:51](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=351) — You're not alone.
+- [00:05:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=352) — You're not alone.
+- [00:05:53](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=353) — The first step is admitting you have a problem, right?
+- [00:05:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=356) — All right, now, from that though, here is a question that I want to pose for us this morning.
+- [00:06:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=364) — How do the sources of our information in this light, even our social media feeds?
+- [00:06:18](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=378) — How do they influence our minds?
+- [00:06:25](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=385) — Along with that, how much of the things that I consume that I take in true, honorable, just pure, lovely, and commendable.
+- [00:06:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=403) — So with that in mind, let's take up our scripture text.
+- [00:06:50](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=410) — So the book of Philippians.
+- [00:06:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=412) — The book of Philippians is a letter that the apostle Paul wrote, inspired by the Holy Spirit, and so now preserved as scripture for us, all right.
+- [00:07:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=425) — And Paul wrote this letter to the believers that made up the church in the city of Philippi.
+- [00:07:14](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=434) — It is considered, now when we say letter, sometimes you'll hear us use the word epistle.
+- [00:07:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=439) — Those mean the same thing.
+- [00:07:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=441) — It is one of Paul's prison epistles, along with Ephesians, Colossians, Philemon, and 2 Timothy, meaning he was in prison when he wrote these letters.
+- [00:07:35](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=455) — Now, this prison, so called, at this time when he wrote the book of Philippians, it wasn't really what we think of most of the time, such as a medium or maximum security prison with bars.
+- [00:07:50](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=470) — It was more akin to house arrest.
+- [00:07:53](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=473) — So he
+- [00:07:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=474) — Had the freedom to receive visitors, and he had the freedom to write to other believers across the land.
+- [00:08:02](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=482) — Okay?
+- [00:08:02](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=482) — And we see the reference to this imprisonment at the end of the book of Acts.
+- [00:08:07](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=487) — He's in Rome in this house arrest imprisonment.
+- [00:08:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=491) — He probably wrote the book of Philippi around the year 62 AD.
+- [00:08:17](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=497) — About a decade before that, while Paul was on his second missionary journey, he planted the church in Philippi.
+- [00:08:26](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=506) — Acts chapter 16 relates how Paul received a vision from the Lord of a man from Macedonia, that's the area around Greece, all right, who was calling out to him.
+- [00:08:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=519) — And this prompted Paul to go to Philippi, the city of, it was a great city of Philippi.
+- [00:08:47](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=527) — The church in Philippi that he would establish would actually be the first church in Europe.
+- [00:08:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=534) — Okay.
+- [00:08:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=535) — Now, not long into Paul's ministry in Philippi, he was forced to leave.
+- [00:09:02](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=542) — But he would come back to Philippi on at least two later occasions on his third missionary journey.
+- [00:09:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=549) — And he developed a strong relationship and a warm relationship with this church.
+- [00:09:15](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=555) — The church in Philippi continued to support Paul.
+- [00:09:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=559) — Alright.
+- [00:09:20](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=560) — And so at this time when he finds himself in prison in Rome, the church in Philippi sent a delegation to visit him in order to provide him more material aid.
+- [00:09:32](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=572) — And also they provided an assistant to him in the brother of Epaphroditus.
+- [00:09:38](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=578) — Alright.
+- [00:09:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=579) — However, when we find Paul writing the book of Philippians, he records that Epaphroditus had fallen seriously ill.
+- [00:09:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=589) — And so Paul wants to send Epaphroditus back to Philippi, and so Epaphroditus would take with him this letter.
+- [00:09:58](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=598) — And this letter would serve essentially, you could say, three purposes.
+- [00:10:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=603) — Number one, to clarify for the brothers in Philippi the circumstances about Epaphroditus, as well as his own situation.
+- [00:10:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=613) — Number two, to express his love and thanksgiving to the Philippian church.
+- [00:10:20](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=620) — And number three, to present for them with this afforded opportunity, further teaching and encouragement for them to stand firm in Christ.
+- [00:10:34](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=634) — And this would become our book of Philippians for all believers everywhere as Scripture and for us today.
+- [00:10:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=643) — Now, again, with Paul's relationship to the church in Philippi, the book of Philippians is the most personal and warm of all of Paul's letters that are recorded in Scripture.
+- [00:10:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=655) — It shows great love and care and gratitude from the church for the church there.
+- [00:11:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=660) — In fact, we see this, we see this all throughout the book.
+- [00:11:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=665) — But in the opening chapter, I just want to read a few verses, chapter one, starting in verse 3, Paul writes to them.
+- [00:11:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=679) — Always in every prayer of mine for you, for you all, making my prayer with joy.
+- [00:11:26](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=686) — Because of your partnership in the gospel from the first day until now.
+- [00:11:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=691) — And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ.
+- [00:11:38](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=698) — It is right for me to feel this way about you all, because I hold you in my heart, for you are all partakers with me of grace, both in my imprisonment and in the defense and confirmation of the gospel.
+- [00:11:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=714) — For God is my witness how I yearn for you all with the affection of Christ Jesus.
+- [00:12:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=720) — So even as Paul exhorts and presses into and appeals to the brethren at Philippi, he does so with warm encouragement and love for them.
+- [00:12:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=733) — Alright, now moving closer to our verses, when we come into chapter 4, even the verses right before ours, verses 8 and 9.
+- [00:12:23](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=743) — In verses 6 and 7, Paul's encouraging them to be prayerful.
+- [00:12:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=747) — He's encouraging prayerfulness in order that they might experience God's grace and peace, and that God's peace would guard their hearts and minds from anxiety.
+- [00:12:40](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=760) — And so now into verses 8 and 9, Paul is further pressing into them to not only pray, but to also be proactive in focusing their attention on those things that reflect the goodness of the gospel.
+- [00:13:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=780) — Our verses are also Paul's final instructions in the letter, wrapping up what we might call the body of the letter.
+- [00:13:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=791) — In this letter, as in all of the epistles, you could look at them in terms of an introduction, a body, and a conclusion.
+- [00:13:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=799) — And these are the final words of the body, the main teaching and encouragement of the letter.
+- [00:13:25](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=805) — Okay, before then we could read on that Paul moves into mostly personal remarks in signing off the letter.
+- [00:13:32](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=812) — And so let's go and dig in to our verses.
+- [00:13:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=819) — So let me read again verse 8.
+- [00:13:44](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=824) — Finally, brothers, whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is commendable, if there is any excellence, if there is anything worthy of praise, think about these things.
+- [00:14:01](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=841) — So he begins finally.
+- [00:14:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=844) — Finally, brothers.
+- [00:14:06](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=846) — Now, so finally, there is a word of demarcation that he's moving into sort of a different section here.
+- [00:14:15](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=855) — But more than that, finally here.
+- [00:14:18](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=858) — Now there are other places he uses the word finally as he's doing his teaching with them, as he's teaching them and structuring his thought, but here he's also indeed bringing final words of exhortation in the letter to them.
+- [00:14:33](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=873) — So truly, this is a finally.
+- [00:14:35](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=875) — Okay.
+- [00:14:36](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=876) — And he writes to the brothers.
+- [00:14:38](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=878) — Now the word here is brothers.
+- [00:14:40](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=880) — Some translations render it brothers and sisters, because if you're going to say brothers and sisters, you're going to use the actual word that translates brothers.
+- [00:14:50](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=890) — We don't understand that he's only at this particular moment addressing the men.
+- [00:14:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=894) — He's addressing, addressing all of the saints in Philippi in the church here.
+- [00:14:59](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=899) — And using a term of familial warmness and endearment.
+- [00:15:12](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=912) — Okay.
+- [00:15:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=913) — And so now he brings this group of six terms that are linked together by that phrase, whatever is, whatever is.
+- [00:15:26](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=926) — And so let's briefly take each of those.
+- [00:15:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=931) — Whatever is true.
+- [00:15:35](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=935) — Now, I want you to already have in the back of your mind where this is going.
+- [00:15:41](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=941) — He's talking about the things that they're going to, he's going to call on them to focus on, to dwell on, to think about these things.
+- [00:15:48](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=948) — Think about these things.
+- [00:15:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=952) — Whatever is true.
+- [00:15:57](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=957) — True versus false, right?
+- [00:16:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=960) — True versus things that are made up.
+- [00:16:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=965) — The truth is always core for Paul, the apostles, and all of Scripture.
+- [00:16:16](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=976) — Our faith is based on truth.
+- [00:16:20](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=980) — It is rooted in truth.
+- [00:16:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=982) — It is founded on truth, not whim.
+- [00:16:28](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=988) — So truth versus heresy, that would be false teaching.
+- [00:16:33](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=993) — Two of the prominent heresies of those days would be the heresy of the Judaizers, which was a heresy of legalism, or the heresy of the Gnostics, which was a heresy of mysticism and hidden religion.
+- [00:16:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1009) — All right, those have corollaries for us even to today.
+- [00:16:53](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1013) — Heresies of false Christianity and cults, but also truth versus worldly philosophies, truth versus manufactured spirituality, like New Age mysticism, truth, even versus unfruitful trivialities.
+- [00:17:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1041) — Paul writes in 1 Corinthians 13 that the believer rejoices in the truth.
+- [00:17:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1051) — The truth that's it's not just two plus two equals four kind of truth.
+- [00:17:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1059) — It's truth that is about God, it's truth that is from God, and truth that points to God, truth about Christ, truth about the world, man, the gospel, faith, and a life that is led by the Spirit, truth.
+- [00:18:01](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1081) — Truth about God's character, truth about God's purposes, true doctrine.
+- [00:18:10](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1090) — Think about these things.
+- [00:18:12](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1092) — It also means rejecting falsehoods and deceptions.
+- [00:18:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1099) — Dwell on these things.
+- [00:18:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1101) — Whatever is true, whatever is honorable.
+- [00:18:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1111) — Now, the word here means moral weightiness.
+- [00:18:40](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1120) — And here's what we mean by that.
+- [00:18:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1123) — Conduct and character that invite respect because they reflect the holiness and gravity that accompanies a God honoring life, moral weightiness.
+- [00:19:02](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1142) — This same word is translated dignified when Paul uses it in his pastoral epistles, 1 Timothy and Titus, and dignified here is a character trait for deacons, their wives, and the older men.
+- [00:19:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1164) — So rooted in Christ, this honor then is deflected back to Christ.
+- [00:19:34](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1174) — Whatever is honorable, whatever is just.
+- [00:19:41](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1181) — Some translations render this right.
+- [00:19:47](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1187) — That which is right and just and good.
+- [00:19:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1194) — Psalm thirty-six, the psalmist declares, O Lord, your righteousness is like the mountains of God.
+- [00:20:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1200) — Your judgments are like the great deep.
+- [00:20:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1204) — His righteousness, his judgments, they are magnificent, they are unsearchable.
+- [00:20:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1211) — So we're not talking about just general fairness.
+- [00:20:15](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1215) — This has at its heart the character of God who is just and right.
+- [00:20:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1222) — Jesus, the righteous one, the work of the Holy Spirit, and the gospel through which one is declared righteous, which is our justification.
+- [00:20:40](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1240) — So this, as we dwell on this, this points to just and right or righteous living.
+- [00:20:50](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1250) — In my thoughts, developing my character, striving for justness or justice and righteousness in my world for the glory of God.
+- [00:21:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1265) — Whatever is just whatever is pure.
+- [00:21:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1273) — Now, this means set apart and devoted.
+- [00:21:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1279) — What does that sound like?
+- [00:21:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1282) — Set apart.
+- [00:21:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1282) — What's that?
+- [00:21:26](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1286) — Holy, holy, sacred, consecrated, that which is undefiled.
+- [00:21:37](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1297) — In Second Corinthians 7, Paul relates this to innocence.
+- [00:21:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1303) — In 1 Timothy 5, he relates it to purity from sin.
+- [00:21:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1309) — And so for the follower, then, we are to dwell on the pure, particularly then set apart, so as distinct from the ungodly world, and a hatred of sin and moral corruption.
+- [00:22:06](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1326) — Now, this also is not for the sake of sheer rules or legalism or ritual, but it is flowing as all things, flowing out of our devotion to Christ.
+- [00:22:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1342) — So whatever is pure, whatever is lovely.
+- [00:22:30](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1350) — Now, lovely on its face may not seem like a spiritual term, except as it follows from that which is true, honorable, just and pure.
+- [00:22:51](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1371) — So in that sense, in that sense, think of, excuse me, think of a groom as he sees his bride gowned in white, the loveliness of it in that sense.
+- [00:23:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1389) — Or simply those innocent things that stir our delight and affections from the precious grace of God toward a godly satisfaction in our spirits.
+- [00:23:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1407) — Dwell on whatever is lovely.
+- [00:23:34](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1414) — Whatever is commendable.
+- [00:23:38](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1418) — Some translations render this of good repute.
+- [00:23:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1423) — All right, that does get a little closer to the Greek verbiage that's there.
+- [00:23:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1429) — The Greek word there is kind of a mashup of.
+- [00:23:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1434) — Good and report.
+- [00:23:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1436) — All right.
+- [00:23:57](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1437) — So whatever is of good report, commendable.
+- [00:24:02](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1442) — And this is the last item of this group of six.
+- [00:24:07](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1447) — And so here, Paul wants the Philippines to attend to those things that are genuinely worthy of report.
+- [00:24:15](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1455) — An example being the sacrifice of their brother Epaphroditus as he helps to minister to Paul.
+- [00:24:23](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1463) — Things that are worthy of announcing, not gossip, backbiting.
+- [00:24:34](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1474) — The best of all would be the good news, the gospel, our hope in Christ.
+- [00:24:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1483) — So that's that's the initial group, those six.
+- [00:24:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1489) — Then Paul moves to this second group, it's really a pair, that it's joined together by a different phrase.
+- [00:24:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1496) — The phrase is if any, if any, if there is any.
+- [00:25:01](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1501) — So if there is any excellence, some translations supply the word moral there, moral excellence.
+- [00:25:07](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1507) — If there is anything worthy of praise.
+- [00:25:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1511) — So the shift here to if any indicates that Paul, after giving those initial six, these two are essentially summarizing the previous group to capture a bigger idea.
+- [00:25:35](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1535) — All right, so the previous six were more specific, and now he's zooming out and further categorizing in broader spiritual terms of moral excellence and worthiness for praising God.
+- [00:25:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1552) — Think on these things.
+- [00:25:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1555) — So he says, think on, think about, or dwell on these things.
+- [00:26:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1564) — That's that's not an appeal to do something that's passive, that's active, that's deliberate.
+- [00:26:12](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1572) — Okay.
+- [00:26:14](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1574) — The appeal that Paul is making to them and the Holy Spirit is making for us is to carefully ponder excellent and praiseworthy things.
+- [00:26:30](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1590) — To fill our minds with things that are true, honorable, just pure, lovely, and commendable.
+- [00:26:48](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1608) — We're to meditate on these so that all of life is breathed through the filter of Christ in our relationship with him.
+- [00:26:59](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1619) — And to not be drawn aside by foolish or deceptive thinking unto ungodly attitudes and living.
+- [00:27:10](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1630) — This is for God's glory and our best.
+- [00:27:16](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1636) — So we are, as Paul states it in Romans 12, verse 2, we are to not be conformed to this world, but be transformed by the renewal of your mind that by testing you may discern what is the will of God.
+- [00:27:33](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1653) — Our lives are to be gospel centered, spirit led, filling our minds with the things of God.
+- [00:27:40](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1660) — And so, practically speaking, this begs the question for us.
+- [00:27:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1669) — For me, what am I?
+- [00:27:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1674) — My mind with to dwell on.
+- [00:28:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1680) — Turn, if you will, to Matthew chapter 15, Matthew chapter 15.
+- [00:28:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1693) — Here, this account relates the beginning of this chapter, how the religious leaders took offense because Jesus and his disciples, they were not following all of the rituals that those religious leaders were prescribing.
+- [00:28:32](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1712) — And here specifically, they were eating, they were eating without doing the ceremonial washing that they had prescribed.
+- [00:28:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1723) — And to be clear, to be clear, this isn't a matter of the biblical law that Jesus is not doing.
+- [00:28:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1732) — This is just their tradition, all right, their ritual that they are saying you need to do.
+- [00:28:58](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1738) — So they take offense that Jesus is not doing this.
+- [00:29:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1740) — So chapter 15, verse 1.
+- [00:29:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1744) — Then Pharisees and scribes came to Jesus from Jerusalem and said, Why do your disciples break the tradition of the elders?
+- [00:29:14](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1754) — For they do not wash their hands when they eat.
+- [00:29:18](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1758) — Now jump down, please to verse 10.
+- [00:29:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1761) — Verse 10.
+- [00:29:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1762) — And he called the people to him, this is Jesus, and said to them, hear and understand.
+- [00:29:29](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1769) — It is not what goes into the mouth that defiles a person, but what comes out of the mouth.
+- [00:29:36](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1776) — This defiles a person.
+- [00:29:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1779) — Now skip again to verse 17.
+- [00:29:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1783) — He's gonna, he's gonna continue to explain this to his disciples.
+- [00:29:48](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1788) — Verse 17, do you not see that whatever goes into the mouth passes into the stomach and is expelled?
+- [00:29:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1794) — But what comes out of the mouth proceeds from the heart, and this defiles a person.
+- [00:30:01](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1801) — For out of the heart come evil thoughts, murder, adultery, sexual immorality, theft, false witness, slander.
+- [00:30:10](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1810) — These are what defile a person, but to eat with unwashed hands does not defile anyone.
+- [00:30:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1821) — So it's a matter of what's in us, it's a matter of what's in our minds, our heart.
+- [00:30:28](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1828) — And so again, the question, what are we filling our minds with to even dwell on?
+- [00:30:37](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1837) — For the glory of God, for the growth of my character and my faith, the maturing of my walk with the Spirit, to truly walk in peace, joy, to grow in love.
+- [00:30:58](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1858) — You see, we don't grow up in a vacuum.
+- [00:31:06](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1866) — What influences us?
+- [00:31:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1871) — Our environment, the world around us, the people were around by choice or not by choice, the things we see, hear, read, watch, experience, and oh, by the way, our innate sinfulness, and the decisions that we make that cycle in and out all of these things.
+- [00:31:48](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1908) — These are all of the different kinds of things that fill our mind.
+- [00:31:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1914) — The things that we dwell on, the things we think about.
+- [00:31:58](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1918) — From these in the cycle, then we pursue and we meditate.
+- [00:32:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1924) — For the believer, we take in the word of God, we pray.
+- [00:32:15](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1935) — And so for me, as a believer, as a follower of Christ, the things I dwell on, for me, all right, as a follower of Christ, the things I dwell on, they reflect my priorities.
+- [00:32:38](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1958) — Number two, in and of themselves, they are an opportunity to honor or dishonor my Lord.
+- [00:32:50](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1970) — And number three, it's hard to see the way I'm I should probably use this hand, shouldn't I?
+- [00:32:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1975) — And number three, they they affect, they continually affect my thinking and the growth of my inner person, my faith, my character.
+- [00:33:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=1993) — Now, to illustrate, let's go back to our intro and consider as a concrete illustration, social media.
+- [00:33:29](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2009) — Okay, so what are some of the social media platforms that we engage with?
+- [00:33:36](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2016) — I want to hear from you.
+- [00:33:40](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2020) — Give me a social media platform.
+- [00:33:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2023) — No one's on social media in here.
+- [00:33:45](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2025) — That's amazing.
+- [00:33:46](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2026) — You too.
+- [00:33:47](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2027) — YouTube, YouTube.
+- [00:33:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2029) — Instagram.
+- [00:33:51](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2031) — Instagram.
+- [00:33:53](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2033) — Any others?
+- [00:33:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2035) — Facebook.
+- [00:33:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2036) — I think those are the big three.
+- [00:33:57](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2037) — Now I'm not as young as I used to be.
+- [00:34:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2040) — I think those are the big three, but there are there are others.
+- [00:34:02](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2042) — Are there others?
+- [00:34:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2043) — Help me out.
+- [00:34:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2044) — TikTok.
+- [00:34:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2045) — What else?
+- [00:34:07](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2047) — What?
+- [00:34:08](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2048) — X.
+- [00:34:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2049) — Oh, yeah, thank you.
+- [00:34:10](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2050) — Twitter X.
+- [00:34:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2051) — Yes, X.
+- [00:34:12](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2052) — Boom, boom.
+- [00:34:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2053) — Okay, there you go.
+- [00:34:14](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2054) — I yes, I'm not on X, but I'm out of the loop.
+- [00:34:20](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2060) — That's right.
+- [00:34:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2061) — We engage with these platforms.
+- [00:34:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2064) — And on, I'm not sure about TikTok and X, but on the big ones, you have what's called a feed.
+- [00:34:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2071) — Okay?
+- [00:34:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2071) — You're gonna have a feed.
+- [00:34:33](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2073) — All right.
+- [00:34:34](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2074) — That's the content that shows up.
+- [00:34:38](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2078) — Okay, that you're not searching for, because unless you're specifically searching for something, your feed is what automatically shows up.
+- [00:34:47](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2087) — Especially when you're doom scrolling.
+- [00:34:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2092) — Now, just think, in all of this content, all right, there knows how much of it is real, true, legitimate, fake, or even AI, right?
+- [00:35:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2109) — And we don't even have to think about the the factual information, but even the tone of it, the angle of it all, the way it's presented, and that's not even to dip our toes into the comment sections, a cesspool of public rudeness.
+- [00:35:38](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2138) — You will find out instantly that you are both a genius and an idiot.
+- [00:35:45](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2145) — And that's to put it nicely.
+- [00:35:48](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2148) — Now, I want to go a step deeper.
+- [00:35:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2152) — Let's think about how you're
+- [00:35:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2154) — Feed actually works.
+- [00:35:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2156) — Okay?
+- [00:35:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2156) — Whether you're on YouTube, Instagram, Facebook, your feed continuously loads or feeds you content.
+- [00:36:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2164) — You didn't select it.
+- [00:36:06](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2166) — It selects it for you based on what fancy word.
+- [00:36:14](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2174) — Algorithm.
+- [00:36:16](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2176) — The algorithm.
+- [00:36:18](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2178) — All right.
+- [00:36:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2179) — Now the out what is an algorithm?
+- [00:36:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2182) — The algorithm.
+- [00:36:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2184) — Here's a definition of algorithm in this set.
+- [00:36:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2187) — All right.
+- [00:36:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2187) — The algorithm is an automated system used by a platform like YouTube that filters and prioritizes content to keep users engaged.
+- [00:36:44](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2204) — So it continuously takes in data, namely your clicks and other interactions, and then it pulls content to populate your feed.
+- [00:36:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2216) — What's the purpose of the algorithm?
+- [00:37:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2220) — It's to keep you engaged.
+- [00:37:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2223) — It's to keep you clicking and watching and interacting.
+- [00:37:10](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2230) — Folks, your social media algorithm is not your friend.
+- [00:37:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2239) — It's not trying to find content that's good for you.
+- [00:37:23](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2243) — It's not its purpose.
+- [00:37:25](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2245) — It's not its purpose, even though they sort of set highly ineffective guardrails up.
+- [00:37:33](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2253) — It's not its purpose to find content that's true, much less kind or helpful.
+- [00:37:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2263) — It's only interested to use a personal term, it's not a person.
+- [00:37:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2269) — It's only interested in keeping you there.
+- [00:37:53](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2273) — And how does it keep you engaged?
+- [00:37:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2275) — This is why that's important also.
+- [00:37:58](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2278) — How does it keep you engaged?
+- [00:37:59](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2279) — Because it's very successful.
+- [00:38:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2283) — Well, it feeds you.
+- [00:38:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2291) — Generally, it feeds you what it thinks you want to see.
+- [00:38:18](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2298) — That should convict us at some point.
+- [00:38:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2301) — But it's true.
+- [00:38:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2302) — That's what its goal is.
+- [00:38:25](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2305) — It feeds you what it thinks you like.
+- [00:38:30](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2310) — And so when this comes to issues, you know, social issues, politics, viewpoints, our feeds over time become echo chambers and tend toward polarization.
+- [00:38:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2334) — And we might not even know it, and we might not realize how much we like that.
+- [00:39:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2345) — I could keep going.
+- [00:39:06](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2346) — I could we could talk about examples, but we'll just run out of time.
+- [00:39:12](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2352) — This is a big deal.
+- [00:39:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2353) — We're on social media a lot.
+- [00:39:19](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2359) — And this is a big deal.
+- [00:39:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2361) — How do you think that this impacts our thinking, our attitudes, even the modes of dialogue with the people around us?
+- [00:39:32](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2372) — How does this affect what I dwell on, what I meditate on?
+- [00:39:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2379) — And that's nothing to say of other major influences are entertainment, and even the music we listen to, the places we go, the things we surround ourselves with.
+- [00:39:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2394) — What am I filling my mind with?
+- [00:39:57](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2397) — What am I putting in there to meditate on?
+- [00:40:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2405) — And so when things, when I see things, hear things that are untrue, dishonorable, unjust, dirty, ugly, or gossipy.
+- [00:40:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2424) — Does it bother me?
+- [00:40:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2431) — Am I or how much am I intentional about what I take in, about what I meditate on, and truly my prayer life.
+- [00:40:49](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2449) — Think, Paul says, think about these things.
+- [00:40:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2454) — So I want to repeat, what I take in and dwell on, reflects my priorities, is an opportunity to honor or dishonor my precious Lord, and affects my thinking and the growth of my faith and character.
+- [00:41:20](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2480) — The sheer data dump of all of this information around me, into my brains, into my memory, unto my outlook and my attitudes, my speech, my actions, and then how I am truly walking with the Spirit, dealing with sin, growing in love and joy and peace and faith.
+- [00:41:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2515) — Think about these things.
+- [00:42:01](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2521) — Verse nine.
+- [00:42:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2523) — What you have learned and received and heard and seen in me.
+- [00:42:08](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2528) — Here, Paul has already told them in chapter three to imitate his life.
+- [00:42:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2533) — Here he says this again, not because Paul's perfect, but insofar as Paul is a living example for them of imitating Christ.
+- [00:42:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2547) — He puts it simply like this in 1 Corinthians 11 1.
+- [00:42:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2551) — Be imitation be imitators of me as I am of Christ.
+- [00:42:36](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2556) — He says, and in what you have learned and received, so this is Paul's teaching and their reception of his teaching, and heard and seen, that is his example in speech and conduct.
+- [00:42:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2572) — And he says, practice these things.
+- [00:42:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2576) — In other words, you got to do them.
+- [00:43:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2580) — Do them.
+- [00:43:02](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2582) — So the focus moves from thinking to behavior, as it does for all of us.
+- [00:43:10](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2590) — So while verse 8 urges right thinking, verse 9 appeals for such thinking to be put into practice.
+- [00:43:20](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2600) — So discipleship, discipleship is holistic, and it's rightly ordered.
+- [00:43:29](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2609) — Our doing flows from our thinking.
+- [00:43:37](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2617) — Thinking, not just information, but our affections and our devotion.
+- [00:43:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2623) — So Paul's not simply asking the Philippi to just behave a certain way, but he is pulling it out of the basis for their behavior.
+- [00:43:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2634) — Christian, it's ultimately coming from and pointing to Jesus Christ.
+- [00:44:00](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2640) — And he finishes, finishes this with an assurance in verse nine, and the God of peace will be with you.
+- [00:44:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2651) — That's a promise to them.
+- [00:44:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2653) — Now, in our English vernacular, when we say do this, and we might take it as a cause and effect or a conditional thing.
+- [00:44:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2662) — You know, do this and then this will happen.
+- [00:44:25](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2665) — But that's not the construction of this here.
+- [00:44:28](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2668) — All right.
+- [00:44:28](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2668) — This is simply, I want you to do these things, and it's as if to say, and know that God is with you, that the God of peace is and will be with you as you are walking in faith.
+- [00:44:45](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2685) — This is a promise.
+- [00:44:47](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2687) — It is an assurance of God's presence with them as they continue in the faith.
+- [00:44:53](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2693) — For peace, the God of peace.
+- [00:44:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2696) — He had in verse 7 talking about their anxieties and prayer, he used the phrase, the peace of God.
+- [00:45:03](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2703) — Now he says the God of peace will be with you.
+- [00:45:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2709) — For Paul, peace is important.
+- [00:45:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2711) — Peace is very important.
+- [00:45:13](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2713) — Paul was, he had come out of a position of being a leader among the Jews.
+- [00:45:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2721) — All right.
+- [00:45:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2722) — Peace is an important concept in the Jewish faith.
+- [00:45:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2727) — You know the word.
+- [00:45:28](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2728) — It's shalom.
+- [00:45:30](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2730) — All right.
+- [00:45:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2731) — So Paul, in all of the openings of his letters, he opens with grace and peace.
+- [00:45:39](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2739) — And he closes many of his letters with peace.
+- [00:45:41](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2741) — Peace pervades Paul's thought.
+- [00:45:45](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2745) — Romans 5 1, therefore, since we are justified through faith, we have peace with God through Jesus Christ.
+- [00:45:56](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2756) — Shalom was to the Jew and is for us.
+- [00:46:01](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2761) — It is our great hope and need, resulting in wholeness of relationship with God and one another.
+- [00:46:10](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2770) — We can have peace now, and we look forward to full and complete peace.
+- [00:46:18](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2778) — The God of peace will be with you.
+- [00:46:22](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2782) — This is the glorious assurance.
+- [00:46:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2784) — Okay.
+- [00:46:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2784) — Let's land our plane this morning.
+- [00:46:27](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2787) — Okay.
+- [00:46:31](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2791) — This is more than ethics.
+- [00:46:43](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2803) — Think about these things, things that are excellent and praiseworthy, true, honorable, just, pure, lovely, commendable.
+- [00:46:52](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2812) — This isn't just ethics.
+- [00:46:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2814) — These are absolutely and necessarily regarding the glory of God.
+- [00:47:05](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2825) — The gospel, the centrality of Jesus.
+- [00:47:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2829) — Everything about Paul's encouragement is always pointing to Christ and the glory of God.
+- [00:47:16](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2836) — It's never just about ethics.
+- [00:47:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2841) — If you strip this ethic from a relationship with Christ, you miss the point of it all.
+- [00:47:30](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2850) — And you miss out on life.
+- [00:47:35](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2855) — And so I just want to say if you if you don't know Jesus Christ, that's the starting block.
+- [00:47:53](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2873) — We need
+- [00:47:54](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2874) — Jesus.
+- [00:47:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2875) — We all need Jesus.
+- [00:47:57](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2877) — Without Jesus, we stand separated from God and condemned in our sin.
+- [00:48:14](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2894) — This is the universal condition of all people.
+- [00:48:18](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2898) — Our sinfulness, our depravity, we might say, our need for a salvation, our need for reconciliation with God and hope for eternity.
+- [00:48:32](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2912) — This is what Christ came for to seek and save the lost.
+- [00:48:41](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2921) — This is the starting block of life.
+- [00:48:46](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2926) — That if you confess your sins and repent, turning to Jesus as the Lord of your life, you will be forgiven.
+- [00:48:59](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2939) — You will be saved from your sin.
+- [00:49:02](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2942) — You will be reconciled to God, born again as his child.
+- [00:49:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2949) — And so I just want to say that today is the day of salvation.
+- [00:49:15](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2955) — If you've never driven this stake in the ground, today is the day of salvation.
+- [00:49:21](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2961) — I want to encourage you.
+- [00:49:23](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2963) — I don't want to manipulate you.
+- [00:49:25](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2965) — I want to speak truth to you.
+- [00:49:30](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2970) — We'd love to talk with you some more after the service or any other time about your relationship with Christ.
+- [00:49:38](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=2978) — Now for the believer that's in here, in light of this message, I hope if you haven't already been to consider how the Holy Spirit is working in you about the things that we're filling up in our minds.
+- [00:50:04](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3004) — Rob, what do I need to consider about what I'm taking in?
+- [00:50:11](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3011) — What I'm putting in front of me, what I'm listening to, my social media practices.
+- [00:50:17](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3017) — What needs surrender to the Lordship of Jesus for the glory of God.
+- [00:50:30](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3030) — Let's pray.
+- [00:50:34](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3034) — Lord God, we we do, we praise you today.
+- [00:50:37](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3037) — We thank you so much for your word.
+- [00:50:41](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3041) — We thank you for life, we thank you for the Spirit, and we pray that you will continue to have your way with us, Lord.
+- [00:50:48](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3048) — We thank you for the life and the joy and the peace that you make possible through the gospel.
+- [00:50:55](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3055) — And as we continue to walk in this faith, Lord, the transcendent blessings that you provide for your children.
+- [00:51:09](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3069) — Not because we're worthy, but because of your grace and that you're worthy.
+- [00:51:20](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3080) — We pray this in Jesus' name.
+- [00:51:23](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3083) — Amen.
+- [00:51:24](https://www.youtube.com/watch?v=kSX-4ApNgzg&t=3084) — Amen.

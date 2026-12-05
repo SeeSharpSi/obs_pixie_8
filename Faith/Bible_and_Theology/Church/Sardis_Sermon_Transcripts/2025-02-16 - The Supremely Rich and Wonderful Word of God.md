@@ -1,0 +1,445 @@
+---
+title: "The Supremely Rich and Wonderful Word of God"
+passage: "Psalm 119"
+youtube: "https://www.youtube.com/watch?v=A3y4rDfA1Zs"
+speaker: "Rob Tompkins"
+date: 2025-02-16
+church: "Sardis Baptist Church"
+---
+
+# The Supremely Rich and Wonderful Word of God
+
+[Watch on YouTube](https://www.youtube.com/watch?v=A3y4rDfA1Zs)
+
+**Passage:** Psalm 119
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=0) — In fact, our universal failure to live up to God's righteousness is what points us to our need for a Savior.
+- [00:00:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=9) — Because it's our sin that condemns us.
+- [00:00:13](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=13) — We can never do enough to earn salvation from our sin.
+- [00:00:17](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=17) — Salvation from wrath.
+- [00:00:21](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=21) — But Jesus, Jesus died for our sins to pay the penalty of our sins as a grace gift for all who would receive him as Lord.
+- [00:00:36](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=36) — Well, given the situation with the electricity, it may not have been the best day for me to wear a dark shirt up here.
+- [00:00:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=43) — But maybe that's all the better.
+- [00:00:45](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=45) — Who knows?
+- [00:00:46](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=46) — So good morning, church family.
+- [00:00:48](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=48) — You see your head.
+- [00:00:49](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=49) — You see my head.
+- [00:00:52](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=52) — There's maybe not as much glare this morning, Mike.
+- [00:00:57](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=57) — Thank you, thank you.
+- [00:01:02](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=62) — You know, as Pastor Mike has been taking us through the book of John, as you'll recall, I've had the opportunities and privileges when I've been up here to preach as a rock skipping across the surface of the book of Psalms.
+- [00:01:21](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=81) — And we're going to continue that this morning.
+- [00:01:24](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=84) — And we're going to be in Psalm 119.
+- [00:01:29](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=89) — Yes, 119.
+- [00:01:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=91) — The longest of the Psalms.
+- [00:01:34](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=94) — And so they got me up here a little bit early, which is good.
+- [00:01:37](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=97) — We'll be out of here in about two and a half hours, okay?
+- [00:01:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=100) — No, not at all, not at all.
+- [00:01:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=102) — Now, the theme of Psalm 11 is simply the word of God.
+- [00:01:52](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=112) — The word of God.
+- [00:01:53](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=113) — And while we're not going to read all 176 verses, we're going to consider the Psalm in its totality.
+- [00:02:05](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=125) — And we are going to, as it were, mine some of the riches out of this psalm that we're going to find in numerous of the verses.
+- [00:02:17](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=137) — Okay.
+- [00:02:18](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=138) — Again, the theme throughout this Psalm is the Word of God or God's Word.
+- [00:02:26](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=146) — And you will see that it's expressed in many synonymous terms.
+- [00:02:32](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=152) — We're going to read this in just a minute, okay?
+- [00:02:35](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=155) — Such as God's law, testimonies, precepts, statutes, commandments, rules, decrees, promises, even ordinances, ways, and judgments.
+- [00:02:53](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=173) — So let's get a feel for this psalm.
+- [00:02:57](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=177) — Turn there if you would.
+- [00:02:58](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=178) — We're going to read.
+- [00:03:00](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=180) — First of all, the book end strophs or stanzas to this psalm.
+- [00:03:07](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=187) — So we have many stanzas.
+- [00:03:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=190) — We're going to talk about the structure in just a moment, but each stanza is eight verses in length.
+- [00:03:16](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=196) — And so we're going to begin by reading together, verses one through eight.
+- [00:03:21](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=201) — So follow along as I read, please.
+- [00:03:27](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=207) — Alright, the word of the Lord.
+- [00:03:29](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=209) — Blessed are those whose way is blameless, who walk in the law of the Lord.
+- [00:03:35](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=215) — Blessed are those who keep his testimonies, who seek him with their whole heart, who also do no wrong but walk in his ways.
+- [00:03:45](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=225) — You have commanded your precepts to be kept diligently.
+- [00:03:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=230) — Oh that my ways may be steadfast in keeping your statutes.
+- [00:03:54](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=234) — Then I shall not be put to shame, having my eyes fixed on all your commandments.
+- [00:04:00](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=240) — I will praise you with an upright heart when I learn your righteous rules.
+- [00:04:05](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=245) — I will keep your statutes.
+- [00:04:07](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=247) — Do not utterly forsake me.
+- [00:04:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=250) — Now turn over it, maybe a couple of pages in your copy of the word to the final strophe of the psalm, and that begins in verse 169.
+- [00:04:24](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=264) — So I'll read 169 to the end.
+- [00:04:34](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=274) — Give me understanding according to your word.
+- [00:04:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=278) — Let my plea come before you, deliver me according to your word.
+- [00:04:44](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=284) — My lips will pour forth praise, for you teach me your statutes.
+- [00:04:49](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=289) — My tongue will sing your word, for all your commandments are right.
+- [00:04:53](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=293) — Let your hand be ready to help me, for I have chosen your precepts.
+- [00:04:57](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=297) — I long for your salvation, O Lord, and your law is my delight.
+- [00:05:02](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=302) — Let my soul live and praise you, let your rules help me.
+- [00:05:06](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=306) — I have gone astray like a lost sheep, seek your servant, for I do not forget your commandments.
+- [00:05:25](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=325) — For this morning that even though there's the unusual element to it, Lord God, with the power here, as far as the building is concerned, Lord, we are grateful that you are present with us as we gather.
+- [00:05:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=340) — It's so good to be together as your people, brothers and sisters, united and bonded by your spirit.
+- [00:05:47](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=347) — And so we pray that as we continue in our message this morning, that you will grant us your blessing.
+- [00:05:56](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=356) — Give us clarity of thought, clarity of hearts as we consider this psalm this morning.
+- [00:06:05](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=365) — Have your way among us.
+- [00:06:06](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=366) — We love you.
+- [00:06:06](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=366) — You're so good to us.
+- [00:06:08](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=368) — We praise you in Jesus' name.
+- [00:06:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=370) — Amen.
+- [00:06:37](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=397) — And this would have been around 1993 or 1994.
+- [00:06:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=403) — And so I identified the truck that I wanted.
+- [00:06:48](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=408) — Set my eyes on this rugged four-wheel drive, quarter ton red Ford.
+- [00:06:57](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=417) — Now it was an older model, it was an 81 Ford.
+- [00:07:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=421) — Had a lot of miles on it and a lot of wear.
+- [00:07:05](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=425) — But it had a brush guard.
+- [00:07:08](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=428) — I mean, it was a tough truck.
+- [00:07:11](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=431) — And what was even more a stroke of genius on my behalf is that I actually already owned a car that was a lot newer model.
+- [00:07:20](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=440) — It was a Dodge Shadow.
+- [00:07:22](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=442) — Uh and um it ran great.
+- [00:07:26](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=446) — So naturally, I traded down.
+- [00:07:29](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=449) — Okay.
+- [00:07:30](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=450) — I got rid of my Dodge Shadow so I could get this truck that I knew I had to have.
+- [00:07:37](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=457) — It sat taller, it had big tires on it, and you know, when it wasn't in the shop, I really enjoyed that truck.
+- [00:07:46](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=466) — Well, in order to help myself out with minor work on the truck, projects, if you will, uh, since of course it was not gonna be in my ability to.
+- [00:08:00](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=480) — To actually drop a new engine in it when the engine actually blew up, or to replace the transfer case when the gears sheared off because I didn't unlock the hubs before I took it on the highway.
+- [00:08:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=494) — But for those smaller projects, I got a hold of one of those old Chilton's auto-repair manuals.
+- [00:08:24](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=504) — Any of you remember those old Chilton's books?
+- [00:08:28](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=508) — I I don't think they're still around, maybe.
+- [00:08:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=511) — What's that, Mike?
+- [00:08:32](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=512) — They are, okay, very good.
+- [00:08:34](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=514) — And there's a competitor of the Haynes, and you get the Chiltern Chilten's or the Haynes.
+- [00:08:39](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=519) — And so I purchased one of those Chilton's auto repair manuals.
+- [00:08:45](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=525) — And you know, these are full guides for your vehicle.
+- [00:08:51](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=531) — There's repair instructions, there's exploded diagrams, there's parts listings, there's even tips for getting the longest life and best performance for your vehicle.
+- [00:09:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=544) — It's a very cool book, it's a very helpful book, so I could get to know my truck better than I wanted to, and uh work on it.
+- [00:09:18](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=558) — Well, you know, folks, I'm presenting this as an analogy because if we're not careful, we can see the Bible in a similar fashion to how I might see one of those old Chilton Auto Repair books.
+- [00:09:33](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=573) — In all seriousness, now we'd never blatantly make such a silly comparison.
+- [00:09:39](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=579) — I don't think that we would, but we we might actually be guilty in some greater or lesser degree of seeing our scriptures as a mere instruction manual, and not only that, but an instruction manual that I can use more or less how I see fit.
+- [00:10:06](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=606) — I mean, the Bible, we we may view it as sort of an encyclopedia that tells me more of what God's like and just what to do, and we might even take certain scriptures in this fashion in kind of a sterile manner.
+- [00:10:27](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=627) — I mean, study the word to show thyself approved.
+- [00:10:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=631) — Scripture is useful for teaching and reproof and correction and training in righteousness, or we see laws and decrees as something that's just restrictive for our lives.
+- [00:10:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=642) — Thou shalt not do this, thou shalt not do that.
+- [00:10:47](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=647) — Although we'll mention in reference to the Psalms that all of those synonyms for God's word are actually referring to the full revelation of God's written word, and then also finally, we might even be tempted to think that it's by following God's decrees that we obtain salvation or earn his love.
+- [00:11:20](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=680) — Now, in this regard, while blessings do flow from obedience, we cannot earn salvation, and we cannot earn the love of God.
+- [00:11:33](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=693) — And to think that we might would be a dreadful misunderstanding of the gospel.
+- [00:11:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=698) — Well, I really do think that all of us at some point have weighed it into one or more of these types of thinking about the Bible, even unconsciously.
+- [00:11:51](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=711) — Maybe some of us even today hold kind of a little bit of a perspective or paradigm about the Bible that is like one of these.
+- [00:12:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=723) — Well, Psalm 11, not only the longest psalm, but the longest chapter of the Bible.
+- [00:12:13](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=733) — This psalm is an epic song dedicated to, in fact, the richness and the beauty and the blessing and life itself that is found according to God's word.
+- [00:12:32](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=752) — And so I want to tell you right off, church, that our purpose this morning is going to be blatantly doxological.
+- [00:12:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=763) — Doxological.
+- [00:12:44](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=764) — And you've heard that term before, if you've been around, and it's a term that we really should know.
+- [00:12:52](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=772) — It's not a term that you hear too much kind of out in the streets, but it's a term that I think that God's people should be familiar with.
+- [00:13:02](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=782) — It's doxological if you're taking notes, D O X O L O G I C A L.
+- [00:13:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=790) — Doxological.
+- [00:13:15](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=795) — It means essentially offering praise or worship to God.
+- [00:13:23](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=803) — A doxology is a short prayer or hymn or utterance of praise.
+- [00:13:30](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=810) — We've heard Pastor Mike use this term when he was teaching us about the purposes of the church.
+- [00:13:37](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=817) — That one of those is rooted in the church being doxological.
+- [00:13:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=823) — And so again, my aim this morning is overtly doxological.
+- [00:13:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=830) — It is unto God's glory to magnify the utter richness and beauty and profundity and even the art and the life of God's word, as is captured in Psalm 11.
+- [00:14:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=849) — Now, as I'm sure you know, Psalm 119 is hardly the only of the Psalms that regards God's word.
+- [00:14:17](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=857) — The very opening of the Psalter itself.
+- [00:14:20](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=860) — By the way, Psalter, there's another one, if you're not familiar, Psalter, starting with a P, P S A L T E R.
+- [00:14:28](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=868) — That's a term that just means the body of all of the Psalms.
+- [00:14:32](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=872) — The book of Psalms, we might refer to as the Psalter.
+- [00:14:35](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=875) — Alright.
+- [00:14:36](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=876) — So in the opening of the Psalter, if you'll turn to Psalm 1.
+- [00:14:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=890) — We read in the very opening of the Psalms Blessed is the man who walks not in the counsel of the wicked, nor stands in the way of sinners, nor sits in the seat of scoffers, but his delight is in the law of the Lord, and on his law he meditates day and night.
+- [00:15:12](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=912) — And thus begins the book of Psalms.
+- [00:15:25](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=925) — Psalm 19, if you'll turn there.
+- [00:15:52](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=952) — And then it changes course a little bit, or it narrows its focus down to God's more specific or special revelation found in his word.
+- [00:16:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=963) — If you look in Psalm 19, it begins with the heavens declare the glory of God, and the sky above proclaims his handiwork.
+- [00:16:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=974) — And then for the next five verses, it uses extremely poetic language to illustrate God's glory as revealed in creation.
+- [00:16:28](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=988) — But then if you look over to verse 7.
+- [00:16:33](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=993) — It now turns to God's special revelation.
+- [00:16:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=998) — If you look at verse 7, the law of the Lord is perfect, reviving the soul.
+- [00:16:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1003) — The testimony of the Lord is sure, making wise the simple.
+- [00:16:47](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1007) — The precepts of the Lord are right, rejoicing the heart.
+- [00:16:51](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1011) — The commandment of the Lord is pure, enlightening the eyes.
+- [00:16:56](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1016) — Okay, and he continues on.
+- [00:16:58](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1018) — Delighting in God's word.
+- [00:17:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1024) — Even here we see many terms that are used for God's word.
+- [00:17:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1034) — Back to Psalm 119 now.
+- [00:17:17](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1037) — If you'll turn back to 119, even as you glance through the first eight verses, the first strophe that we read just a minute ago, you see many of these terms that are used for God's word.
+- [00:17:35](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1055) — The law, testimony, ways, precepts, statutes.
+- [00:17:44](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1064) — Of all of the 176 verses in Psalm 119, there's only four verses that don't literally express one of these synonyms for God's word.
+- [00:17:59](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1079) — Amazing.
+- [00:18:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1081) — Amazing.
+- [00:18:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1083) — You would think one might tire of it.
+- [00:18:05](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1085) — Oh, but not at all.
+- [00:18:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1089) — Not at all.
+- [00:18:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1090) — Now the most common, the most common of these terms or synonyms, is in fact when it uses the word of God or the words of God.
+- [00:18:28](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1108) — And a frequent phrase throughout Psalm 119 is according to, and this is so important, according to your word, or according to your precepts.
+- [00:18:44](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1124) — According to Psalm 119 is an extended poem.
+- [00:18:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1130) — We're going to discuss that in a moment.
+- [00:18:52](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1132) — It is, depending on how your edition of Scripture has been published, I'm sure that you will see that it's been divided up into these short stanzas or strophes, these segments of eight verses apiece.
+- [00:19:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1150) — There are twenty two strophes.
+- [00:19:15](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1155) — The reason being is that it is an acrostically based poem based on the Hebrew alphabet.
+- [00:19:23](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1163) — There are twenty-two letters in the Hebrew alphabet.
+- [00:19:28](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1168) — And so there are twenty-two strophes.
+- [00:19:32](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1172) — Each strophe, eight verses, each verse, each verse begins with that letter of the Hebrew alphabet.
+- [00:19:45](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1185) — Twenty-two times eight, do the math.
+- [00:19:48](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1188) — Praise the Lord, it works out.
+- [00:19:49](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1189) — 176.
+- [00:19:53](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1193) — Once again, so as we move forward, we're going to mine some major truths, even though we're going to look at a small sampling.
+- [00:20:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1204) — Okay, church, so let's let's start now back at the beginning again.
+- [00:20:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1209) — Verses 1 and 2.
+- [00:20:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1210) — Verses 1 and 2.
+- [00:20:13](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1213) — Blessed are those whose way is blameless, who walk in the law of the Lord.
+- [00:20:21](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1221) — Blessed are those who keep his testimonies, who seek him with their whole heart.
+- [00:20:26](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1226) — Alright, here we go.
+- [00:20:30](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1230) — Blessed.
+- [00:20:32](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1232) — Blessed are who?
+- [00:20:33](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1233) — Blessed are those whose way is blameless.
+- [00:20:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1238) — Now, when it talks about those whose way is blameless, this is not talking really about a person who never sins their entire life.
+- [00:20:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1250) — This is a description of someone for whom this currently describes their general character.
+- [00:20:58](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1258) — This is a the one who is blameless is one who this is a description, a current description of their general character.
+- [00:21:08](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1268) — What kind of character?
+- [00:21:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1269) — What kind of character?
+- [00:21:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1270) — Well, it's the character of one who is walking in the law of the Lord.
+- [00:21:19](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1279) — The blameless one is the one who is walking in the law of the Lord, which is the same as we see in the next verse as those who keep his testimonies.
+- [00:21:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1291) — So notice then that walking in God's law, keeping his testimonies, these are what it means to seek him with one's whole heart.
+- [00:21:56](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1316) — I mean, if you if you go out in the world, you say, what do you think it means to seek God with your whole heart?
+- [00:22:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1323) — You're going to get a lot of different answers.
+- [00:22:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1329) — This tells us seeking God.
+- [00:22:15](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1335) — Seeking God with your whole heart means to prioritize walking according to his word.
+- [00:22:29](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1349) — Seeking God, seeking God doesn't simply mean just looking for God.
+- [00:22:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1358) — It means seeking after, following, striving to know more, even worshiping.
+- [00:22:53](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1373) — You cannot be truly seeking after God apart from his word.
+- [00:23:06](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1386) — Reminds me of verse 37.
+- [00:23:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1389) — If you want to peek over at verse 37.
+- [00:23:13](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1393) — Turn my eyes from looking at worthless things and give me life in your ways.
+- [00:23:22](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1402) — Worthless things.
+- [00:23:23](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1403) — What are worthless things?
+- [00:23:24](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1404) — When the scripture talks about worthless things, it's talking about ungodly pursuits.
+- [00:23:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1411) — It's talking about sinful temptations.
+- [00:23:35](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1415) — It's talking about worldly philosophies.
+- [00:23:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1420) — These are all wrapped up together in these vain and worthless things.
+- [00:23:48](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1428) — On the flip side of worthless things, you have life.
+- [00:23:56](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1436) — Turn my eyes from looking at worthless things and give me life in your ways.
+- [00:24:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1444) — Life is found in His ways.
+- [00:24:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1449) — Now, particularly, this is not really about what we consider in Christ our salvation.
+- [00:24:22](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1462) — And again, we don't earn salvation, our salvation.
+- [00:24:30](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1470) — We don't earn our salvation through obedience.
+- [00:24:34](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1474) — And we will talk about that in a minute, all right?
+- [00:24:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1478) — But this is this is possessing an abundance of life.
+- [00:24:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1482) — This is possessing an abundance of life by walking with the Lord.
+- [00:24:47](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1487) — So it's important to know that the Bible itself is not what imparts life.
+- [00:24:55](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1495) — Okay.
+- [00:24:56](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1496) — Stay with me here.
+- [00:24:57](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1497) — This is really important.
+- [00:24:59](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1499) — It's not the Bible.
+- [00:25:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1503) — That imparts life.
+- [00:25:05](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1505) — The Bible is a medium.
+- [00:25:08](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1508) — The Bible is the word of God.
+- [00:25:12](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1512) — The testimonies of God, the precepts of God, the law of the Lord.
+- [00:25:18](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1518) — The Bible doesn't do, the Bible itself doesn't do these things for us, on us, in us.
+- [00:25:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1531) — Though there are some verses that figuratively express it in this way.
+- [00:25:37](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1537) — Okay?
+- [00:25:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1538) — But God is who does these things.
+- [00:25:41](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1541) — God is the one that gives us power and strength.
+- [00:25:44](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1544) — God is the one who protects us.
+- [00:25:47](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1547) — God is the one who purposes us.
+- [00:25:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1550) — The Bible, as we cherish the Bible, the Bible is not a member of the Trinity.
+- [00:25:58](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1558) — The Bible is not sentient.
+- [00:26:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1561) — The Bible is not a person.
+- [00:26:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1564) — Insofar as the Bible is alive, such as we read in Hebrews 4 12, it is insofar as it is animated by the Holy Spirit.
+- [00:26:22](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1582) — And as much as the Lord has revealed to us and allowed us to see, all of his doing is done according to his word.
+- [00:26:34](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1594) — According to His word.
+- [00:26:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1598) — It means simply this.
+- [00:26:59](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1619) — According to the Word, God cleanses.
+- [00:27:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1624) — According to the Word, God guards from sin.
+- [00:27:09](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1629) — God satisfies.
+- [00:27:13](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1633) — According to the word, God strengthens.
+- [00:27:16](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1636) — God gives an answer for my enemies.
+- [00:27:19](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1639) — God dolls out mercy.
+- [00:27:22](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1642) — God restrains me from evil according to the word.
+- [00:27:26](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1646) — And so on and so on.
+- [00:27:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1651) — Verse 93.
+- [00:27:33](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1653) — Peek over at verse 93.
+- [00:27:37](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1657) — I will never forget your precepts, for by them you have given me life.
+- [00:27:45](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1665) — By them you have given me life.
+- [00:27:58](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1678) — Peek back to verse 55.
+- [00:28:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1681) — Verse 55.
+- [00:28:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1683) — I remember your name in the night, O Lord, and keep your law.
+- [00:28:07](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1687) — We'll read that again.
+- [00:28:08](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1688) — Verse 55.
+- [00:28:08](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1688) — I remember your name in the night, O Lord, and keep your law.
+- [00:28:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1694) — Remember, this is poetry.
+- [00:28:22](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1702) — In the night, in the night, when in trouble, when things seem dark, I remember the Lord.
+- [00:28:35](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1715) — And look what follows.
+- [00:28:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1718) — And keep your law.
+- [00:28:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1720) — I remember the Lord and keep your law.
+- [00:28:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1723) — Let's talk about poetry for a second.
+- [00:28:46](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1726) — Why do we even have poetry in Scripture?
+- [00:28:49](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1729) — My Chilton's manual certainly didn't have any poetry in it.
+- [00:28:57](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1737) — Why would God
+- [00:29:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1741) — Express himself to us through poetry.
+- [00:29:07](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1747) — Well, art has many purposes.
+- [00:29:15](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1755) — For example, art helps us to remember things.
+- [00:29:22](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1762) — So random trivia about Rob, you know, three two truths in a lie, this would work for that.
+- [00:29:32](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1772) — I actually know all fifty states of the United States.
+- [00:29:37](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1777) — I can recite them to you in alphabetical order.
+- [00:29:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1780) — Don't be impressed, don't be impressed.
+- [00:29:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1782) — But you want to know why?
+- [00:29:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1783) — Because I learned it in song when I was in elementary school, and I still remember it.
+- [00:29:52](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1792) — Artistic expressions help us, they're a vehicle oftentimes to help us remember things.
+- [00:29:59](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1799) — Some of you learn the books of the Bible through a song.
+- [00:30:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1803) — Okay.
+- [00:30:05](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1805) — Another thing that art, one of the purposes for art that it's useful for, is to help us to visualize things, especially abstract ideas.
+- [00:30:18](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1818) — Some psalms in other places really talk about the arm of the Lord.
+- [00:30:24](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1824) — When the scripture talks about the arm of the Lord, it's not talking about a physical appendage.
+- [00:30:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1831) — Okay, but it's it's helping us to visualize the abstract idea of God's power or his reach.
+- [00:30:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1842) — There are many, many purposes for art, really, but I think perhaps the strongest purpose, the biggest of all, is that art helps to connect a message with our hearts.
+- [00:31:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1861) — Even our emotions.
+- [00:31:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1863) — We might say it helps to connect expressions to our humanity.
+- [00:31:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1870) — I would say that it's it's arguable that the supreme function of art is just this, including poetry.
+- [00:31:20](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1880) — Now we have to be careful, friends, brothers and sisters, we have to be careful because emotions can easily and often lead us astray.
+- [00:31:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1891) — Truth must be our guide.
+- [00:31:34](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1894) — For the child of God, truth must be our guide.
+- [00:31:39](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1899) — And when it is, then emotion is a powerful force for righteous motivation and worship.
+- [00:31:49](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1909) — So much scripture is written in the genre of poetry, including the wisdom literature of the Psalms and Job and Proverbs and Ecclesiastes and the Song of Solomon, much of the prophets are written in poetic form, and poetry is actually littered throughout many of the books of the Bible.
+- [00:32:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1934) — And while teaching passages, non-poetic teaching passages and narrative passages in the scriptures explain things, poetry stirs our hearts.
+- [00:32:30](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1950) — Generally, generally, teaching passages are more precise.
+- [00:32:39](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1959) — Poetry is more symbolic and metaphorical.
+- [00:32:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1963) — Poetic language in Scripture points to deeper truths and connects them to our deeper passions and motives.
+- [00:32:54](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1974) — Honestly, there is really even a great deal of mystery on just why artistic expressions
+- [00:33:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1981) — So powerfully in us, but that it does you cannot deny.
+- [00:33:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1990) — Now, let me ask a question.
+- [00:33:16](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=1996) — All of this Psalm 119, isn't this, isn't this just really about the Old Testament?
+- [00:33:24](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2004) — I mean, talks about all of this talk about the scriptures.
+- [00:33:27](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2007) — It's in the Old Testament, isn't it referring to the Old Testament?
+- [00:33:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2011) — Is it all about the Old Testament?
+- [00:33:33](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2013) — How relevant is it to me as a follower of Jesus Christ, one who would say that I'm under the new covenant?
+- [00:33:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2020) — Okay.
+- [00:33:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2022) — Well, the question, how relevant is it?
+- [00:33:45](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2025) — The answer is completely relevant.
+- [00:33:48](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2028) — It is completely relevant.
+- [00:33:52](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2032) — Turn over to 2 Timothy, a familiar passage to all of us I know.
+- [00:33:58](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2038) — 2 Timothy chapter 3, verses 15 and 16.
+- [00:34:02](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2042) — 2 Timothy chapter 3, verses 15 and 16.
+- [00:34:20](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2060) — I'll get there eventually.
+- [00:34:26](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2066) — We have.
+- [00:36:27](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2187) — All of it is God's word from as far as the New Testament's concerned, from the literal words of God spoken by Jesus to the preserved canon of apostolic revelation.
+- [00:36:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2203) — And so we have thirty-nine books of the Old Testament, twenty-seven books of the New Testament.
+- [00:36:51](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2211) — Likewise, the entirety of Psalm 119 speaks of the full revelation of Scripture in principle as God's Word.
+- [00:37:06](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2226) — God's word.
+- [00:37:07](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2227) — So how pertinent is this to the New Testament as we look at Psalm 119?
+- [00:37:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2234) — Well, the answer to that is is the New Testament the Word of God?
+- [00:37:18](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2238) — Of course, it is.
+- [00:37:41](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2261) — Look over back in Psalm 119, back in Psalm 119.
+- [00:37:44](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2264) — Look over at number verse 160, verse 16.
+- [00:37:59](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2279) — The sum of your word is truth, and every one of your righteous rules endures forever.
+- [00:38:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2290) — Look back at number verse number one hundred thirty, verse one hundred thirty.
+- [00:38:18](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2298) — The unfolding of your words gives light, it imparts understanding to the simple.
+- [00:38:26](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2306) — Isn't that wonderful?
+- [00:38:27](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2307) — The unfolding of your words gives light, it imparts understanding to the simple, even me.
+- [00:38:36](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2316) — The simple, even the humble.
+- [00:38:41](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2321) — Look at verse 114, 114.
+- [00:38:48](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2328) — You are my hiding place and my shield.
+- [00:38:51](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2331) — I hope in your word.
+- [00:38:56](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2336) — We go to God for consolation and protection.
+- [00:39:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2341) — But what does this look like?
+- [00:39:06](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2346) — Folks, it's not just it's not just fluffy ideas about God.
+- [00:39:12](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2352) — Things that just you know sound nice.
+- [00:39:20](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2360) — I could just conjure any idea I want, and it feels good.
+- [00:39:25](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2365) — But in the end, what good is that going to do for me?
+- [00:39:29](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2369) — What real good is that gonna do?
+- [00:39:36](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2376) — I hope in your word.
+- [00:39:39](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2379) — I hope in your word.
+- [00:39:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2382) — God's word, so even as I think about going to God for consolation and protection, God's word directs me.
+- [00:39:51](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2391) — God's word moves my perspectives, God's word redirects my priorities.
+- [00:39:59](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2399) — God's word draws me to Himself.
+- [00:40:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2404) — Specifically also, God's word shows me the importance and power of prayer when I'm seeking him for consolation and protection.
+- [00:40:12](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2412) — And more and more.
+- [00:40:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2414) — I hope in your word.
+- [00:40:16](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2416) — Not hopes that are just fluff, not hopes that are false, not hopes that are empty or vain or selfish.
+- [00:40:25](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2425) — Where ought we go for shelter and for hope from the storms of life.
+- [00:40:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2431) — We go to God by His Word.
+- [00:40:37](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2437) — I hope in your word.
+- [00:40:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2440) — Look back at verse 71.
+- [00:40:43](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2443) — Back at verse 7.
+- [00:40:48](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2448) — It is good for me that I was afflicted that I might learn your statutes.
+- [00:40:53](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2453) — Isn't that marvelous?
+- [00:40:55](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2455) — It was good for me that I was afflicted that I might learn your statutes.
+- [00:41:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2463) — Affliction here is God's discipline in order to bring me back to him.
+- [00:41:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2474) — Related to that just a couple of verses later, verse 75.
+- [00:41:19](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2479) — Verse 75.
+- [00:41:20](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2480) — I know, O Lord, that your rules are righteous, and that in faithfulness you have afflicted me.
+- [00:41:28](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2488) — God is faithful to discipline us for our good.
+- [00:41:35](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2495) — And we cannot separate coming back to God from His Word.
+- [00:41:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2502) — When we return to the Lord from our sin, we repent.
+- [00:41:47](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2507) — We turn from ourselves, we turn to God.
+- [00:41:52](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2512) — We turn from the ways of ourselves.
+- [00:41:55](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2515) — We turn from our ways to God's ways.
+- [00:42:00](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2520) — To the ways of God.
+- [00:42:07](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2527) — A quick look at a few other verses.
+- [00:42:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2530) — Marvelous verses.
+- [00:42:12](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2532) — Look at verse 133, 133.
+- [00:42:26](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2546) — Kee steady my steps according to your promise, and let no iniquity get dominion over me.
+- [00:42:33](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2553) — The first part of that, um, I like how the New American Standard Bible translates that just to resonate with me to me a little bit more clearly.
+- [00:42:45](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2565) — In the NASB, it says, Establish my footsteps in your word.
+- [00:42:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2570) — You see that?
+- [00:42:51](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2571) — Establish my footsteps in your word, and let no iniquity have dominion over me.
+- [00:42:59](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2579) — What a prayer that is.
+- [00:43:29](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2609) — Oh, may that be said of us, brothers and sisters.
+- [00:43:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2620) — Turn back to verse 17.
+- [00:43:51](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2631) — Deal bountifully with your servant, that I may live and keep your word.
+- [00:43:57](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2637) — What a prayer.
+- [00:43:58](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2638) — O Lord, deal bountifully with me.
+- [00:44:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2644) — So that I may keep your word.
+- [00:44:15](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2655) — Look over at verse 38.
+- [00:44:22](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2662) — Confirm to your servant your promise that you may be feared.
+- [00:44:28](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2668) — Again, the NASB puts it, establish your word to your servant as that which produces reverence for you.
+- [00:44:36](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2676) — So God's word will also produce the fear of the Lord or produce reverence unto the Lord.
+- [00:44:56](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2696) — And now move back to verse five.
+- [00:44:58](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2698) — Verses five and six.
+- [00:45:00](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2700) — We read these already, but I want to look at these one more time.
+- [00:45:05](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2705) — Verses five and six, oh, that my ways may be steadfast in keeping your statutes, then I shall not be put to shame, having my eyes fixed on all your commandments.
+- [00:45:17](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2717) — And the second part of that, verse six, then I shall not be put to shame having my eyes fixed on all your commandments.
+- [00:45:27](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2727) — Now this is curious because we can be shamed, right?
+- [00:45:34](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2734) — Well, in one sense, I suppose, yes.
+- [00:45:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2740) — Sometimes things are not in your control.
+- [00:45:44](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2744) — You can be shamed from a certain perspective.
+- [00:45:48](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2748) — But from a godly perspective, not really.
+- [00:46:02](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2762) — One's enemies who may be shaming him, and yet he stands tall in righteousness.
+- [00:46:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2774) — So his enemies may believe that they are shaming him, but as he stands tall in the Lord, oh no, he is not to be shamed.
+- [00:46:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2791) — So these are just a sampling of the richness of this beautiful psalm.
+- [00:46:41](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2801) — They point to so many aspects of my spiritual life.
+- [00:46:47](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2807) — And so we cherish God's word, we learn God's word, we heed and obey God's word, and in so doing, we cherish God, we grow to know him more deeply, and we honor him by our devotion and obedience.
+- [00:47:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2830) — But here's a final point of clarity to be made, and I've referenced it a couple of times already.
+- [00:47:15](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2835) — Once again, obedience to God's word does not save you from an eternal salvific standpoint, reconciling us, giving us new life through the gospel.
+- [00:47:36](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2856) — This is not achieved through obedience to the word, through works, even to the extent that an unbeliever might obey, that an unbeliever might honor the word of God, which frankly won't be a tremendous amount, but it but
+- [00:48:04](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2884) — But it may occur in some bit of common grace manner.
+- [00:48:11](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2891) — Okay?
+- [00:48:13](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2893) — And we we pray that God's word will lead us, even as we are salt and light in the world for the gospel, but salt and light for common grace for our society that we live in.
+- [00:48:25](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2905) — But in all of those things, in an unbeliever's life, the best he will do will never honor Jesus as Lord.
+- [00:48:38](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2918) — You hear that?
+- [00:48:40](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2920) — It will always fail to honor Jesus as Lord.
+- [00:48:46](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2926) — It will always fall short.
+- [00:48:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2930) — It will always fall short.
+- [00:48:54](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2934) — In fact, our universal failure to live up to God's righteousness is what points us to our need for a Savior.
+- [00:49:03](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2943) — Because it's our sin that condemns us.
+- [00:49:07](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2947) — We can never do enough to earn salvation from our sin.
+- [00:49:11](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2951) — Salvation from wrath.
+- [00:49:15](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2955) — But Jesus, Jesus died for our sins to pay the penalty of our sins as a grace gift for all who would receive him as Lord.
+- [00:49:27](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2967) — This is the gospel that brings salvation a new life and a relationship with the living God.
+- [00:49:36](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2976) — Salvation is by grace through faith, so that no one can boast.
+- [00:49:42](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=2982) — And I just want to say if anyone in here would like to have a further conversation about that, we would so love to have a conversation about it with you.
+- [00:50:01](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3001) — And for the believer, and for the believer, we do walk in blessing by our heed to God's word.
+- [00:50:10](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3010) — Not that God is some sort of genie, not that we promote some sort of prosperity gospel.
+- [00:50:18](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3018) — In fact, much of the blessing that we'll encounter in the Lord is going to include suffering.
+- [00:50:23](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3023) — Scripture promises this.
+- [00:50:28](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3028) — In conclusion, brothers and sisters, we take the word of God not as a mere textbook, but as light and life for all of its profundity, beauty, and grace.
+- [00:50:41](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3041) — To know him more deeply, to honor him more fully, and to walk in his blessing.
+- [00:50:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3050) — Last thing I want to leave you with is my personal favorite verse in this psalm.
+- [00:51:00](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3060) — It's verse 54.
+- [00:51:02](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3062) — It's verse 54.
+- [00:51:15](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3075) — Your statutes have been my songs in the house of my sojourning.
+- [00:51:21](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3081) — The NASB translates sojourning is the house of my pilgrimage.
+- [00:51:25](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3085) — Your statutes have been my songs in the house of my pilgrimage.
+- [00:51:31](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3091) — I'm not even going to unpack that for us today.
+- [00:51:34](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3094) — I encourage you, if you have time this afternoon, meditate on this beautiful, beautiful verse.
+- [00:51:44](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3104) — And let's pray.
+- [00:51:46](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3106) — Lord God, we thank you indeed for your blessing.
+- [00:51:50](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3110) — The blessing of your word that you speak to us.
+- [00:52:11](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3131) — And we pray that you'll have your way.
+- [00:52:14](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3134) — You will indeed have your way with us, even as we go our ways today and into this week.
+- [00:52:23](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3143) — In Jesus' name we pray.
+- [00:52:24](https://www.youtube.com/watch?v=A3y4rDfA1Zs&t=3144) — Amen.

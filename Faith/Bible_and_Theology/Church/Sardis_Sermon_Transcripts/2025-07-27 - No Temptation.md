@@ -1,0 +1,510 @@
+---
+title: "No Temptation"
+passage: "1 Corinthians 10:13"
+youtube: "https://www.youtube.com/watch?v=dEAYiCU3wNM"
+speaker: "Rob Tompkins"
+date: 2025-07-27
+church: "Sardis Baptist Church"
+---
+
+# No Temptation
+
+[Watch on YouTube](https://www.youtube.com/watch?v=dEAYiCU3wNM)
+
+**Passage:** 1 Corinthians 10:13
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=0) — Good morning, church family.
+- [00:00:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2) — Good morning.
+- [00:00:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3) — It's good to see all of you this morning.
+- [00:00:08](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=8) — And to gather together as the body of Christ on this Lord's day and to worship together.
+- [00:00:15](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=15) — Now to open his word.
+- [00:00:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=23) — This morning, we're going to take up a well known, fairly well known, fairly well beloved verse of Scripture.
+- [00:00:34](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=34) — And it is found in 1 Corinthians chapter 10, verse 13.
+- [00:00:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=38) — 1 Corinthians 10, 13, which reads, no temptation has overtaken you that is not common to man.
+- [00:00:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=56) — God is faithful, and he will not let you be tempted beyond your ability, but with the temptation, he will also provide the way of escape that you may be able to endure it.
+- [00:01:08](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=68) — Let's pray.
+- [00:01:11](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=71) — Lord God, we give you great thanks again to be here to gather.
+- [00:01:15](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=75) — And as we look at this fairly familiar verse from your word, Lord, we pray together that you will just especially illuminate to us this morning by your Holy Spirit.
+- [00:01:30](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=90) — We pray that you'll be glorified in our hearts today.
+- [00:01:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=95) — You've blessed us so greatly, and we give you great thanks for this and praise to you.
+- [00:01:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=102) — In Jesus' name we pray.
+- [00:01:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=103) — Amen.
+- [00:01:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=104) — Amen.
+- [00:01:46](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=106) — Okay, so I tease you a bit in the weekly email, if you saw that, what's the common slogan that we might or oftentimes I think do associate with this verse of scripture.
+- [00:02:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=126) — And I don't know if you thought about that, or you've probably used this at some time, but it is that God will not God will never give us more than we can handle, or God won't give us more than we can handle, right?
+- [00:02:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=142) — And so to sort of introduce this, uh, I'm gonna ask you to bear with me because I'm gonna start off on what may seem a little bit of an unpleasant note as we dissect this a little bit, all right.
+- [00:02:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=157) — And so, professing Christians, and really lots of non-Christians as well, uh, may recite this motto to friends and family and neighbors and co-workers and even strangers to encourage them in their hardships and struggles.
+- [00:03:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=183) — We'll say it to fellow Christians, we'll say it to non-Christians.
+- [00:03:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=187) — God won't give you more than you can handle.
+- [00:03:12](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=192) — And typically, this will be positively received, happily received among most any group, along with all manner of other catchphrases that fit in.
+- [00:03:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=203) — So I've I've uh rounded up a few catchphrases that go right along with this very well, all right.
+- [00:03:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=211) — Uh some of these I'm not I'm not gonna share who these quotes are necessarily by with some of them are by well known people that are very smart, by the way.
+- [00:03:39](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=219) — Here's another one.
+- [00:03:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=222) — Energy and persistence conquers all things.
+- [00:03:48](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=228) — When feeling overwhelmed by a faraway goal, repeat the following.
+- [00:03:53](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=233) — I have it within me right now to get me to where I want to be later.
+- [00:04:01](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=241) — Now, already some of you are like, I mean, come on, Rob, well, stay with me.
+- [00:04:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=247) — These are just common sentiments.
+- [00:04:11](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=251) — Stay with me.
+- [00:04:12](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=252) — Here's another one.
+- [00:04:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=253) — Life is short.
+- [00:04:14](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=254) — Stop worrying about what might happen.
+- [00:04:17](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=257) — Live in the moment, follow your heart.
+- [00:04:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=263) — Strength does not come from physical capacity.
+- [00:04:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=266) — It comes from an indomitable will.
+- [00:04:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=272) — Difficult roads always lead to beautiful destinations.
+- [00:04:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=282) — In order to move on, you must understand why you felt how you did, and why you no longer need to feel it.
+- [00:04:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=291) — That one's kind of interesting because that one actually starts to reflect a little bit more truth than some of the other ones.
+- [00:05:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=302) — You never know how strong you are until being strong is your only choice.
+- [00:05:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=310) — That's nice.
+- [00:05:15](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=315) — And here's one, seriously, by Dr.
+- [00:05:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=320) — Zeus.
+- [00:05:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=322) — I learned that there are troubles of more than one kind.
+- [00:05:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=326) — Some come from ahead, others come from behind.
+- [00:05:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=329) — But I've bought a big bat.
+- [00:05:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=331) — I'm already, you see, now my troubles are going to have trouble with me.
+- [00:05:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=338) — Now, unless his big bats is named Jesus, we'll see.
+- [00:05:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=343) — We'll see.
+- [00:05:48](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=348) — Now, in all seriousness, at this point, we've got a big mess.
+- [00:06:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=360) — We've got a big mess.
+- [00:06:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=362) — Okay.
+- [00:06:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=364) — These quotes are a pretty good sampling of endless cliches of positivism, not to mention represents the common ideas that are presented and reinforced in our kids in the public square.
+- [00:06:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=383) — Okay.
+- [00:06:27](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=387) — And these are mostly made up of sentimental derrible.
+- [00:06:36](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=396) — They go right along with you can do whatever you set your mind to.
+- [00:06:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=402) — You're only limited by the size of your dreams.
+- [00:06:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=409) — And we see these on social media all the time, don't we?
+- [00:06:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=417) — I have been in plenty of groups and group chats, text messages and co-workers and things like that, where these things are also just thrown out there to encourage, to encourage.
+- [00:07:14](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=434) — But again, they're largely pretty worthless.
+- [00:07:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=446) — That sounds harsh.
+- [00:07:30](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=450) — And really they're worse than worthless.
+- [00:07:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=457) — I mean, if words have meaning, and they do, then these sentiments can be very misleading and even harmful.
+- [00:07:55](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=475) — And they're really devoid of any legitimate spiritual.
+- [00:08:01](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=481) — Value, not only for the life of a believer, a follower of Jesus Christ, but as we shine his light clearly in truth in love in the world.
+- [00:08:19](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=499) — These kinds of sentiments have no glory to Christ, and they're foreign to his purposes, his purposes, which are in fact for our very, very best.
+- [00:08:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=512) — Now, brothers and sisters, unless you're very careful, God won't give you more than you can handle, can fit right in with these sentiments.
+- [00:08:46](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=526) — You can handle it, you're strong.
+- [00:08:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=529) — Now, there is a way, there is a way of taking that expression and tying it indeed to biblical truth.
+- [00:09:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=540) — And as a believer, then, if you're going to use this expression, I think we it's incumbent upon us to do that very thing.
+- [00:09:08](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=548) — But let's bring it back to 1 Corinthians 10 13, because in fact, 1 Corinthians 10 13 isn't actually about facing the hard knocks of life.
+- [00:09:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=569) — What's 1 Corinthians 10 13 about?
+- [00:09:34](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=574) — It's about temptation.
+- [00:09:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=577) — It's about temptation.
+- [00:09:41](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=581) — And as we're going to see, it roots temptation in none other than idolatry.
+- [00:09:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=591) — And that doesn't really necessarily make a very appealing meme for social media.
+- [00:09:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=599) — But folks, it's the truth, and it's the very encouragement we need.
+- [00:10:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=606) — You hear that?
+- [00:10:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=607) — It's the encouragement we need.
+- [00:10:09](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=609) — Now, what we're going to do is we're going to take a somewhat broad look at the context of this verse so we can frame it and understand it fairly fully.
+- [00:10:39](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=639) — We understand he is the human agency of God bringing us his word.
+- [00:10:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=643) — God is ultimately the author as he has inspired all scripture.
+- [00:10:47](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=647) — A little bit of background for 1 Corinthians.
+- [00:10:55](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=655) — It was known for its very cosmopolitan culture.
+- [00:10:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=659) — It was known for its great commerce and wealth.
+- [00:11:11](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=671) — But it also had one other very important reputation that we see come through very clearly in the book of 1 Corinthians, and that is its reputation for gross immorality.
+- [00:11:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=682) — In fact, there was a figure of speech that was used in those days of to Corinthianize, and to Corinthianize was to practice loose morals, hence the reputation of the city of Corinth.
+- [00:11:39](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=699) — The Apostle Paul, he founded the church in Corinth around the year 8050, during his second missionary journey, and he spent a year and a half there.
+- [00:11:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=711) — This is all recorded in the book of Acts.
+- [00:11:55](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=715) — He would then move from Corinth to Ephesus.
+- [00:11:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=719) — He spent three years in Ephesus.
+- [00:12:01](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=721) — We see this.
+- [00:12:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=722) — In Acts chapter 20.
+- [00:12:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=724) — While Paul was in Ephesus, he heard reports from Corinth that were troubling to him.
+- [00:12:12](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=732) — And so he wrote an initial letter that's now lost.
+- [00:12:18](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=738) — It's referred to in 1 Corinthians in chapter 5.
+- [00:12:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=743) — But then he would soon after that feel compelled to write another letter that's preserved as our 1 Corinthians.
+- [00:12:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=752) — It was Timothy that couriered that letter to Corinth, to the church in Corinth.
+- [00:12:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=758) — Now the structure of 1 Corinthians is that of a typical Greco-Roman formal letter.
+- [00:12:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=769) — It has an introduction and it has a body and it has a conclusion.
+- [00:12:53](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=773) — In this letter, the body is easily divided into two main sections.
+- [00:12:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=779) — Okay.
+- [00:13:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=780) — The letter was intended to be heard by the whole congregation.
+- [00:13:05](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=785) — And so in his introduction, right at the beginning, he begins with greetings and thanksgiving, his heart of thanksgiving for the Corinthians.
+- [00:13:14](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=794) — Then, starting right in verse 10 of the first chapter, Paul launches into the body of the letter.
+- [00:13:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=800) — So the first part of the body, Paul's responding to reports that he has heard about the church, including divisions and factions and carnal thinking, also challenges to Paul's leadership and authority.
+- [00:13:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=818) — He's heard about unholy lawsuits among the believers, and he's heard about gross sexual immorality and the tolerance of it in the church.
+- [00:13:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=829) — In chapter 7, Paul moves to the second big section of his letter, where he actually is responding to a letter that he has received from the church in Corinth.
+- [00:14:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=842) — And he raises these issues and deals with them.
+- [00:14:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=844) — He talks about marriage, he talks about food sacrificed to idols, and he uses this to move into some deeper spiritual applications.
+- [00:14:14](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=854) — He also talks about his apostleship.
+- [00:14:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=862) — He talks about their unity and interdependence of the body of Christ.
+- [00:14:27](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=867) — He talks about the practice of spiritual gifts, and he talks about the resurrection of the dead.
+- [00:14:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=873) — In fact, actually, 1 Corinthians has the greatest variety of topics of spiritual topics of any of the epistles.
+- [00:14:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=885) — Then Paul moves to conclude his letter, and he includes future ministry plans and collection, a collection for the Jerusalem saints that are in need.
+- [00:14:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=898) — Okay, there's some large context of the letter.
+- [00:15:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=902) — Now, let's lower our altitude a little bit, zoom in closer to our text, closer.
+- [00:15:08](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=908) — To do that, we're actually going to go back to chapter 8.
+- [00:15:12](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=912) — So at that point, if you'd like to turn there and follow along with me.
+- [00:15:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=956) — Now concerning food offered to idols, and then in verse 4, therefore, as to the eating of food offered to
+- [00:16:05](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=965) — Paul's gonna not only really specifically answer this question, but out of this question, he's gonna give some very important words about Christian liberty, about idolatry, and about the concern that a more mature Christian should have about causing a weaker believer to stumble.
+- [00:16:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=991) — And so if you move over to verse 8, verse 8, this is chapter 8, verse 8.
+- [00:16:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=998) — Just a couple of verses here to point out.
+- [00:16:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1002) — He writes, Food will not commend us to God.
+- [00:16:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1005) — We are no worse off if we do not eat, and no better off if we do.
+- [00:16:50](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1010) — But take care that this right of yours does not somehow become a stumbling block to the weak.
+- [00:16:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1019) — So he's speaking to the more mature believer in his concern for the weaker believer.
+- [00:17:05](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1025) — Now we move down to chapter 9, chapter 9, verse 1, Paul does a little bit of a pivot here.
+- [00:17:14](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1034) — Am I not free?
+- [00:17:17](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1037) — Am I not an apostle?
+- [00:17:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1040) — So out of this, he what he's just been relating to them.
+- [00:17:25](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1045) — He's now going to relate relate to them how he forsook of his own rights for the benefit of his weaker brethren, the Corinthians.
+- [00:17:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1057) — And at the same time, Paul's reminding them of his calling and authority as an apostle, which some in Corinthians, in some of the Corinthians had challenged in his absence.
+- [00:17:52](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1072) — So we're going to read some of this.
+- [00:17:54](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1074) — Starting in verse 1.
+- [00:17:55](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1075) — Am I not free?
+- [00:17:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1076) — Am I not an apostle?
+- [00:17:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1078) — Have I not seen Jesus our Lord?
+- [00:18:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1080) — Are you not my workmanship in the Lord?
+- [00:18:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1083) — If to others I am not an apostle, at least I am to you, for you are the seal of my apostleship in the Lord.
+- [00:18:11](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1091) — This is my defense to those who would examine me.
+- [00:18:15](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1095) — Do we not have the right to eat and drink?
+- [00:18:17](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1097) — Do we not have the right to take along a believing wife, as do the other apostles and the brothers of the Lord and Cephas?
+- [00:18:24](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1104) — Or is it only Barnabas and I who have no right to refrain from working for a living?
+- [00:18:30](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1110) — Who serves as a soldier at his own expense?
+- [00:18:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1113) — Who plants a vineyard without eating any of its fruit?
+- [00:18:36](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1116) — Or who tends a flock without getting some of the milk?
+- [00:18:41](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1121) — Do I say these things on human authority?
+- [00:18:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1124) — Does not the law say the same?
+- [00:18:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1125) — For it is written in the law of Moses, you shall not muzzle an ox when it treads out the grain.
+- [00:18:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1131) — Is it for oxen that God is concerned?
+- [00:18:54](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1134) — Does he not certainly speak for our sake?
+- [00:18:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1136) — It was written for our sake, because the plowman should plough in hope, and the thresher thresh in hope of sharing in the crop.
+- [00:19:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1144) — If we have sown spiritual things among you, is it too much if we reap material things from you?
+- [00:19:12](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1152) — If others share this rightful claim on you, do not we even more.
+- [00:19:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1160) — Nevertheless, we have not made use of this right, but we endure anything rather than put an obstacle in the way of the gospel of Christ.
+- [00:19:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1178) — For though I am free from all, I have made myself a servant to all that I might win more of them.
+- [00:19:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1185) — To the Jews I became as a Jew in order to win Jews.
+- [00:19:48](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1188) — To those under the law, I became as one under the law, though not being myself under the law, that I might win those under the law.
+- [00:19:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1198) — To those outside the law, I became as one outside the law.
+- [00:20:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1202) — Not being outside the law of God, but under the law of Christ, that I might win those outside the law.
+- [00:20:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1210) — To the weak I became weak that I might win the weak.
+- [00:20:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1213) — I have become all things to all people, that by all means I might save some.
+- [00:20:19](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1219) — I do it all for the sake of the gospel that I may share with them its blessing.
+- [00:20:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1226) — Now in this passage, Paul is not, of course, saying that he is willing to compromise truth or holiness for the sake of relevance or connecting with the lost, or looking more appealing, but he is saying that he's willing to give up certain rights and liberties in order to proclaim the gospel with the greatest love and clarity toward the lost.
+- [00:21:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1266) — Verse 24, then Paul begins to shift into a new gear.
+- [00:21:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1273) — One that will propel into the argumentation he's going to make in chapter 10.
+- [00:21:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1280) — Let's read these verses.
+- [00:21:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1281) — Verse 24.
+- [00:21:30](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1290) — So run that you may obtain it.
+- [00:21:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1293) — Every athlete exercises self-control in all things.
+- [00:21:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1297) — They do it to receive a perishable wreath, but we an imperishable.
+- [00:21:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1302) — So I do not run aimlessly, I do not box as one beating the air, but I discipline my body and keep it under control, lest after preaching to others I myself should be disqualified.
+- [00:21:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1318) — So he he's reinforcing a principle, and he's showing autobiographically from his gospel efforts, but he's also exhorting them.
+- [00:22:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1330) — He says, so run, so you should run in the same manner.
+- [00:22:16](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1336) — This is for you.
+- [00:22:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1341) — So for them more broadly, this would be as they run their race, their lives dedicated to the Lord in the pursuit of holiness.
+- [00:22:34](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1354) — And so now we have chapter 10.
+- [00:22:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1363) — Paul begins this chapter by bringing up the generation of Israelites who came out of Egypt and then wandered in the wilderness.
+- [00:23:11](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1391) — Now, at first it may seem an unclear connection, but the underlying motive that's going to bring all this together is that of idols and idolatry in our worship of God, a relationship with the Lord.
+- [00:23:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1417) — Chapter 10.
+- [00:23:40](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1420) — For I do not want you to be unaware, brothers, that our fathers were all under the cloud, and all passed through the sea, and all were baptized into Moses in the cloud and in the sea, and all ate the same spiritual food, and all drank the same spiritual drink.
+- [00:23:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1437) — Let's pause for a moment.
+- [00:23:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1439) — It's a lot here.
+- [00:24:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1443) — Under the cloud, the cloud is the presence of God with the Israelites as he led them.
+- [00:24:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1450) — Exodus 13, 21 tells us the Lord went before them by day in a pillar of cloud to lead them along the way, and by night in the pillar of fire.
+- [00:24:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1462) — They passed through the sea.
+- [00:24:24](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1464) — You may guess this.
+- [00:24:25](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1465) — This is their passage through the Red Sea in the Exodus event.
+- [00:24:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1471) — Exodus chapter 14.
+- [00:24:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1475) — And we're all baptized into Moses.
+- [00:24:39](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1479) — They were given the Mosaic law at Sinai, the Mosaic covenant by way that they were to relate to the Lord.
+- [00:24:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1491) — This followed their passage through the sea.
+- [00:24:53](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1493) — We can find that in Exodus 19.
+- [00:24:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1497) — They ate the same spiritual food.
+- [00:25:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1502) — This would refer to the manna that the Lord provided.
+- [00:25:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1506) — See Exodus chapter 16.
+- [00:25:09](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1509) — And drank this spiritual drink.
+- [00:25:14](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1514) — This would be the water that was miraculously provided at Meribah, water from the rock.
+- [00:25:24](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1524) — Okay.
+- [00:25:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1526) — The last part of that verse, four, for they drank from the spiritual rock that followed them, and the rock was Christ.
+- [00:25:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1537) — What a fascinating word there.
+- [00:25:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1543) — Alright.
+- [00:25:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1545) — So it's you might see this as somewhat of a parenthetical note, more of a little pause button here, with huge implications.
+- [00:25:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1557) — As if Paul is saying, but he's saying not quietly, but loudly, oh, by the way, what they drank from was Christ.
+- [00:26:09](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1569) — That all of this, all of that covenant, all of the old testament was pointing to, came from, was about, and is for Christ.
+- [00:26:28](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1588) — So with all of these blessings, with all of these blessings, verse 5.
+- [00:26:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1597) — Nevertheless, nevertheless, with most of them God was not pleased, for they were overthrown in the wilderness.
+- [00:26:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1609) — Yeah.
+- [00:26:50](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1610) — They died in the wilderness, did not see the promised land.
+- [00:26:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1616) — And why?
+- [00:26:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1617) — Well, we're about to see why.
+- [00:27:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1620) — Due to their idolatry, their idolatry.
+- [00:27:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1627) — All right, stay with me.
+- [00:27:08](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1628) — Let's keep reading.
+- [00:27:11](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1631) — Verse 6.
+- [00:27:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1633) — Now these things took place as examples for us.
+- [00:27:18](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1638) — What things?
+- [00:27:18](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1638) — The things he's about to relate now.
+- [00:27:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1641) — Okay, there's some bookends.
+- [00:27:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1643) — Verse 11, now these things happened to them as an example.
+- [00:27:27](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1647) — These things took place as examples for us that we might not desire evil as they did.
+- [00:27:36](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1656) — Do not be idolaters as some of them were, as it is written, the people sat down to eat and drink and rose up to play.
+- [00:27:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1664) — This refers to the golden calf incident in Exodus 32.
+- [00:27:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1671) — We must not indulge in sexual immorality as some of them did, and twenty-three thousand fell in a single day, as recorded in Numbers 25.
+- [00:28:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1682) — When they
+- [00:28:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1683) — They went and they took the Moabite women and they bowed down to the Moabite God, the Moabite God of Baal.
+- [00:28:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1693) — We must not put Christ to the test as some of them did, and were destroyed by serpents.
+- [00:28:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1700) — The account in Numbers 21.
+- [00:28:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1702) — The people grumbled and complained.
+- [00:28:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1706) — It doesn't even say against Moses, it says against God.
+- [00:28:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1709) — They complained and spoke against God.
+- [00:28:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1712) — God sent serpents to punish them.
+- [00:28:36](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1716) — He had the account of Moses raising the bronze snake.
+- [00:28:41](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1721) — This is what is being referred to, the account that's being referred to here.
+- [00:28:46](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1726) — Verse 10.
+- [00:28:46](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1726) — Nor grumble as some of them did and were destroyed by the destroyer.
+- [00:28:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1731) — This is likely referring to the rebellion that was led by Korah in Numbers 16.
+- [00:28:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1737) — Now let me let me distill this.
+- [00:29:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1740) — Alright, from verse 6 to verse 10.
+- [00:29:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1743) — Follow with your eyes, if you will.
+- [00:29:05](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1745) — Now these things took place as examples for us that we might not desire evil as they did.
+- [00:29:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1750) — Verse 7, do not be idolaters as some of them were.
+- [00:29:15](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1755) — Verse 8, we must not indulge in sexual immorality as some of them did.
+- [00:29:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1761) — Verse 9, we must not put Christ to the test as some of them did.
+- [00:29:27](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1767) — Verse 10, nor grumble as some of them did.
+- [00:29:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1773) — Verse 11.
+- [00:29:36](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1776) — Now these things happened to them as an example.
+- [00:29:41](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1781) — But they were written down for our instruction.
+- [00:29:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1784) — So God made examples of them, and they were recorded for us.
+- [00:29:48](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1788) — Not just recorded for the Israelites, but recorded for us for the New Testament church.
+- [00:29:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1796) — Us on whom the end of the ages has come.
+- [00:29:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1799) — That's the new covenant.
+- [00:30:01](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1801) — Verse 12.
+- [00:30:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1804) — Here we are.
+- [00:30:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1804) — Now we've come all this far.
+- [00:30:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1806) — Now we're at verse 12.
+- [00:30:08](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1808) — Therefore, therefore, let anyone who thinks that he stands take heed lest he fall.
+- [00:30:17](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1817) — These happened as an example written for us.
+- [00:30:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1821) — Therefore, let anyone who thinks that he stands take heed lest he fall.
+- [00:30:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1831) — Verse 13.
+- [00:30:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1833) — No temptation has overtaken you that is not common to man.
+- [00:30:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1838) — God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape that you may be able to endure it.
+- [00:30:48](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1848) — This is another verse that somewhat seems to break the flow of Paul's thought.
+- [00:30:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1858) — But we'll come back to this.
+- [00:31:01](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1861) — Verse 14, therefore, my beloved, flee from idolatry.
+- [00:31:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1870) — Remember, their overall question, starting in chapter 8, that he's addressing, taking food, is it okay to eat food sacrificed to idols?
+- [00:31:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1881) — And he's he's answering that, and he's drilling deeper and deeper and deeper.
+- [00:31:28](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1888) — He's giving them spiritual truth.
+- [00:31:30](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1890) — He's talking about idolatry, evil desires, and temptation.
+- [00:31:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1897) — Verse 15, I speak as to sensible people.
+- [00:31:40](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1900) — Judge for yourselves what I say.
+- [00:31:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1903) — The cup of blessing that we bless, is it not a participation in the blood of Christ?
+- [00:31:48](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1908) — The bread that we break, is it not a participation in the body of Christ?
+- [00:31:53](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1913) — Paul's writing, his literary style is on a very high level here.
+- [00:31:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1917) — It's connected to the present discussion of food, of Christ.
+- [00:32:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1922) — And it's foreshadowing his discussion that's going to be in chapter 11 about communion and the Lord's table.
+- [00:32:15](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1935) — Verse 17, because there is one bread, we who are many are one body, for we all partake of the one bread.
+- [00:32:24](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1944) — Consider the people of Israel.
+- [00:32:28](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1948) — Are not those who eat the sacrifices participants in the altar?
+- [00:32:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1953) — What do I imply then?
+- [00:32:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1955) — The food offered to idols is anything, or that an idol is anything.
+- [00:32:41](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1961) — Here, when he says idol, I think he's actually referring to the physical idol.
+- [00:32:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1965) — No, I imply that what pagan sacrifice they offer to demons and not to God.
+- [00:32:52](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1972) — Here's the point here.
+- [00:32:53](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1973) — Paul is concerned with what they're offer what one may be offering the food to, not about the food itself.
+- [00:33:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1984) — I do not want you to be participants with demons.
+- [00:33:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1987) — So he's talking about idolatry.
+- [00:33:12](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=1992) — Not in a legalistic way.
+- [00:33:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2002) — Verse 21.
+- [00:33:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2003) — You cannot drink the cup of the Lord and the cup of demons.
+- [00:33:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2006) — You cannot partake of the table of the Lord and the table of demons.
+- [00:33:30](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2010) — Shall we provoke the Lord to jealousy?
+- [00:33:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2013) — Are we stronger than he?
+- [00:33:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2015) — That last part, in other words, do you really want to do this?
+- [00:33:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2023) — Verse 23.
+- [00:33:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2025) — All things are lawful, but not all things are helpful.
+- [00:33:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2029) — All things are lawful, but not all things build up.
+- [00:33:54](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2034) — Let no one seek his own good, but the good of his neighbor, eat whatever is sold in the meat market without raising any question on the ground of obedience.
+- [00:34:05](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2045) — Skip ahead, just to verse 31.
+- [00:34:09](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2049) — So whether you eat or drink or whatever you do, do all to the glory of God.
+- [00:34:16](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2056) — So again, Paul's taking a question about food.
+- [00:34:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2060) — He's taught them spiritual truth much deeper regarding motives and temptations and idolatry.
+- [00:34:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2075) — Now let's zoom in some more.
+- [00:34:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2082) — Our verse.
+- [00:34:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2082) — Verse 13.
+- [00:34:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2084) — He's going to take 12 and 13 and 14.
+- [00:34:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2089) — Verse 12.
+- [00:34:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2091) — Therefore, therefore, noting the example of our forefathers and their pattern of idolatry.
+- [00:35:01](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2101) — Let anyone who thinks that he stands take heed lest he fall.
+- [00:35:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2107) — Do not be overconfident.
+- [00:35:09](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2109) — Take heed, be on guard, checking your beliefs and your assumptions and your motives and your attitudes, which all lead to your actions.
+- [00:35:24](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2124) — Verse 13, no temptation has overtaken you that is not common to men.
+- [00:35:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2129) — Overtaken here, this is he doesn't mean no temptation is conquered you.
+- [00:35:34](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2134) — It's not overtaken in that sense.
+- [00:35:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2135) — The context makes that clear.
+- [00:35:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2137) — He's talking about has come upon you.
+- [00:35:39](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2139) — There is no temptation that you encounter that's not common to man.
+- [00:35:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2144) — God is faithful, and he will not let you be tempted beyond your ability, but with the temptation he will also provide the way of escape that you may be able to endure it.
+- [00:35:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2156) — Therefore, my beloved, flee from idolatry.
+- [00:36:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2166) — Again, a glance at verse 13 can appear to somewhat break the flow of the passage.
+- [00:36:18](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2178) — You could sort of take that verse out.
+- [00:36:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2189) — It's awful, and Lord don't strike me by lightning to say that.
+- [00:36:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2193) — And you could maintain the clear flow of what Paul is saying in this.
+- [00:36:39](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2199) — But here again, this is Paul hitting the pause button for a moment and giving a pastoral word of encouragement within this warning section.
+- [00:36:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2216) — But in this word of encouragement, you can't, we cannot afford to miss that Paul is tying temptation to idolatry.
+- [00:37:11](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2231) — He's tying temptation to idolatry, idolatry.
+- [00:37:16](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2236) — It's the wickedness of abandoning our Lord and setting our sights on something else.
+- [00:37:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2249) — It's not about food, it's about the heart.
+- [00:37:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2252) — He says, be warned, see the example of our forefathers.
+- [00:37:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2255) — Therefore, verse 12, therefore, see how easily we can give in to idolatry and temptation.
+- [00:37:39](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2259) — Take heed, verse 13, but note this, dear children, read deeply this precious truth and encouragement, but then back to verse 14, therefore flee from idolatry.
+- [00:37:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2278) — And especially habitual sin with the idols of our heart.
+- [00:38:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2290) — It puts a target on what we actually really need to do battle with, the actual root.
+- [00:38:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2302) — So like, you know, not all anger is sin, not all sadness, of course, is sin.
+- [00:38:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2311) — Concern is not sin.
+- [00:38:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2312) — But unhealthy extreme anger, unhealthy, extreme sadness, anxiety, and the things that then compound these and result from them can virtually always be traced back to some idol of the heart.
+- [00:38:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2337) — If we're willing to allow the Holy Spirit to assist us in peeling back the layers.
+- [00:39:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2353) — If you'll turn over to James, turn over to James.
+- [00:39:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2360) — James chapter one.
+- [00:39:24](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2364) — James chapter one.
+- [00:39:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2371) — Starting in verse 13.
+- [00:39:34](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2374) — Let no one say when he's tempted, I am being tempted by God.
+- [00:39:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2378) — For God cannot be tempted with evil, and he himself tempts no one.
+- [00:39:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2383) — But each person is tempted when he's lured and enticed by his own desire.
+- [00:39:48](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2388) — Then desire, when it is conceived, gives birth to sin, and sin when it is fully grown brings forth death.
+- [00:39:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2396) — Okay.
+- [00:39:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2398) — James is our human author.
+- [00:40:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2400) — He's writing to dispersed believers.
+- [00:40:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2403) — Context here is he's writing to dispersed believers and he's writing in sensitivity to the persecution and intense hardships that they're experiencing.
+- [00:40:18](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2418) — That's the context of his letter.
+- [00:40:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2421) — They are enduring persecution and harsh conditions as a result of it.
+- [00:40:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2429) — Then we can sort of deduce from the context right here that James is addressing a particular complaint.
+- [00:40:40](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2440) — And he says, let no one say when he's tempted, I'm being tempted by God.
+- [00:40:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2444) — So the complaint would be, it would go like this.
+- [00:40:47](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2447) — Isn't God the blame for my temptations that result from these hardships and persecutions that I have no control over?
+- [00:40:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2456) — Isn't it so then isn't it God's fault?
+- [00:40:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2459) — Is God the author of these temptations?
+- [00:41:02](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2462) — So let's actually back up what I just read, one verse to verse 12.
+- [00:41:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2467) — James writes, Blessed is the man who remains steadfast under trial, for when he has stood the test, he will receive the crown of life, which God has promised to those who love him.
+- [00:41:19](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2479) — You know, actually, we could go up to verse 2.
+- [00:41:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2482) — Count it all joy, my brothers, when you meet trials of various kinds, for you know that the testing of your faith produces steadfastness, unless steadfastness have its full effect that you may be perfect and complete, lacking in nothing.
+- [00:41:36](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2496) — Now, when he says that when he has stood the test or received the crown of life, he's not talking about a works-based salvation, but a promise, a certain hope for the future for those who are faithful.
+- [00:41:54](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2514) — A promise for the faithful for the faithful to remember as they endure persecution and hardship.
+- [00:42:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2520) — So then when he says verse 13, let no one say when he's tempted, I'm being tempted by God, for God cannot be tempted with evil, and he himself tempts no one.
+- [00:42:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2530) — Now, James's definition of temptation specifically is really important.
+- [00:42:16](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2536) — James is talking about temptation as enticement to sin.
+- [00:42:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2541) — Enticement to sin.
+- [00:42:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2543) — God does not entice you with the purpose of you falling into sin.
+- [00:42:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2549) — Okay, God's purpose in trials is for us to draw to him and for our growth, as he showed us in verses two and three.
+- [00:42:40](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2560) — Temptation is the enticement away from God.
+- [00:42:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2564) — And where does that come from?
+- [00:42:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2565) — What's the source of that?
+- [00:42:47](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2567) — Well, verse 14.
+- [00:42:48](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2568) — Each person is tempted when he's lured and enticed by his own desire.
+- [00:42:56](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2576) — The seat of temptation, the seat of temptation is here.
+- [00:43:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2584) — Then desire when it's conceived gives birth to sin, and sin when it's fully grown, brings forth death.
+- [00:43:14](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2594) — Paul and James express the same thing differently.
+- [00:43:19](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2599) — They agree completely.
+- [00:43:29](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2609) — That tempt us to sin.
+- [00:43:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2613) — Yes, the outward circumstances and events and even the influences of the world and the devil can tap into these, but first and foremost, it lies within us.
+- [00:43:47](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2627) — We we oftentimes we will lump together the uh the world, the flesh, and the devil, the world, the flesh, and the devil.
+- [00:43:57](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2637) — But but these are not equal.
+- [00:44:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2643) — The world, the flesh, and the devil, they're not just three different forms of kind of the same thing.
+- [00:44:09](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2649) — The influence of the world and the darts of the devil would have no effect if not for the desires of my flesh, which they bait and hook to enticing.
+- [00:44:25](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2665) — My flesh is the seat on which my personal idols sit enthroned.
+- [00:44:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2672) — Again, sometimes we have to peel away the layers of our behaviors and habits and triggers to get to the root idols.
+- [00:44:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2684) — Sometimes those idols are obvious or even ugly and violent, but sometimes those idols seem kind of nice or even smart.
+- [00:44:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2699) — Or maybe related to genuinely good desires that have become corrupted and twisted into idols.
+- [00:45:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2710) — For example, the desire for good relationships can turn into an ugly idol of craving acceptance or man pleasing.
+- [00:45:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2722) — Proper and healthy sadness or disappointment can snowball into depression.
+- [00:45:28](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2728) — Healthy and proper concerns can become debilitating anxiety.
+- [00:45:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2737) — As an example, even our love for our children can become an idol easily.
+- [00:45:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2749) — Or what starts as a strong work ethic or appreciation for excellence can turn into the sinful idol of perfectionism.
+- [00:46:01](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2761) — Go on.
+- [00:46:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2766) — Okay, so let's now look back at our main verse, verse 13.
+- [00:46:18](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2778) — This moment of pastoral encouragement.
+- [00:46:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2782) — Now, given that context, I'd like for us to draw out three truths.
+- [00:46:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2792) — No temptation has overtaken you that is not common to man.
+- [00:46:36](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2796) — So, brothers and sisters, the temptations we face, the temptations we face, they are common to all mankind.
+- [00:46:46](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2806) — Now, not necessarily the exact circumstances, that's obvious, but every kind of temptation, every kind of temptation you encounter, it's it's it's it's common to mankind.
+- [00:47:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2824) — Now, this is given as an encouragement.
+- [00:47:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2826) — This is not, this is not given like, hey, hey, quit pouting.
+- [00:47:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2833) — Everybody else deals with it too, so buck up, camper.
+- [00:47:17](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2837) — It's not, that's not how Paul's encouraging us here.
+- [00:47:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2842) — It's a greater encouragement in this moment.
+- [00:47:24](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2844) — It is what you are experiencing, others have experienced this.
+- [00:47:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2851) — You are not alone and all by yourself.
+- [00:47:34](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2854) — You're not weird.
+- [00:47:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2855) — Okay.
+- [00:47:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2858) — Even Jesus sympathizes with our temptations.
+- [00:47:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2862) — We can read in Hebrews chapter four, in verse 15.
+- [00:47:46](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2866) — We do not have a high priest, that's Jesus here.
+- [00:47:50](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2870) — We do not have a high priest who's unable to sympathize with our weaknesses, but one who in every respect has been tempted as we are, yet without sin.
+- [00:48:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2880) — Jesus faced all kinds of temptations.
+- [00:48:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2886) — And then, and then you could note the next verse from Hebrews 4.
+- [00:48:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2890) — It says, Let us then with confidence draw near to the throne of grace that we may receive mercy and find grace to help in time of need.
+- [00:48:19](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2899) — Again, why does God allow trials?
+- [00:48:22](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2902) — So that we might draw near to him to grow and for him to be glorified.
+- [00:48:30](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2910) — So what you're experiencing is ultimately not unique to you.
+- [00:48:40](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2920) — I say this as an encouragement.
+- [00:48:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2922) — Paul gives us as an encouragement.
+- [00:48:46](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2926) — And then the rest of the verse, God is faithful, he will not let you be tempted beyond your ability, but with the temptation, he will also provide the way of escape that you may be able to endure it.
+- [00:48:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2939) — So the second thing to draw out here is because of God's faithfulness, because of God's faithfulness, sin is not inevitable.
+- [00:49:11](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2951) — Sin is not inevitable.
+- [00:49:14](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2954) — God, because of his faithfulness, sin is not inevitable.
+- [00:49:19](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2959) — God's will is not that you sin.
+- [00:49:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2966) — God enables and empowers those who trust him to overcome temptation through many divine resources.
+- [00:49:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2978) — We'll mention some of those in a moment.
+- [00:49:41](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2981) — So again, sin is not inevitable.
+- [00:49:43](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2983) — You need not be resigned and defeated to sin for a believer.
+- [00:49:52](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2992) — You need not live in defeat.
+- [00:49:55](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=2995) — Now, we do understand there is a tension here because we will never be completely rid of sin this side of heaven.
+- [00:50:05](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3005) — He's talking about as you face temptations, you need not live in defeat that it's inevitable because it is not because God is faithful.
+- [00:50:17](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3017) — Now, to be clear, this is a promise for the believer.
+- [00:50:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3023) — These are promises for the believer.
+- [00:50:27](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3027) — These are not, these are not promises, these are not true for those who are not in Christ.
+- [00:50:44](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3044) — The third thing I want to draw out, I would like us to draw out from this is so, fellow Christian, we cannot give an excuse for our sin.
+- [00:51:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3060) — We cannot give an excuse for our sin.
+- [00:51:05](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3065) — You can't just say, well, I'm only human, nobody's perfect.
+- [00:51:12](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3072) — Sinolator are serious to the Lord.
+- [00:51:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3080) — And God has provided all of the spiritual resources for us to endure and overcome temptation.
+- [00:51:28](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3088) — Chief among these, this is in rocket science, brothers and sisters, chief among these resources, his word, his spirit, his strength, his wisdom, and the body of Christ.
+- [00:51:53](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3113) — They're not switches to be flipped on and off.
+- [00:51:59](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3119) — They're all part of our journeys together.
+- [00:52:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3126) — In our fight against sin.
+- [00:52:08](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3128) — The body of Christ, for example.
+- [00:52:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3130) — In the body of Christ, what do we find as a resource to grow together to overcome temptation?
+- [00:52:20](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3140) — We find love and care, we find help, we find encouragement, we find counsel, we find accountability.
+- [00:52:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3152) — But again, it's not automatic.
+- [00:52:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3155) — God provides the way, but requires us to walk in it.
+- [00:52:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3162) — And then the Holy Spirit will do the heavy lifting.
+- [00:52:45](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3165) — Now, let me just mention once again, because it may sound harsh, it's in love, in truth.
+- [00:53:00](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3180) — These promises from the Lord are the glorious benefit of the believer.
+- [00:53:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3193) — If you don't know Christ, and this may be, this may be for someone who's here today, but but as we engage with the people around us, this is important also for us to remember.
+- [00:53:32](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3212) — If you don't know Christ, these promises don't have relevance.
+- [00:53:41](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3221) — If you don't know Christ, you don't have fellowship with God.
+- [00:53:49](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3229) — If you don't know Christ, your life.
+- [00:54:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3246) — Separated from God.
+- [00:54:10](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3250) — You have all kinds of idols, but no genuine hope in God.
+- [00:54:21](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3261) — Now the funny thing is.
+- [00:54:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3266) — Sometimes we're guilty of saying, well, you can never change without the Holy Spirit.
+- [00:54:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3271) — Well, unbelievers can change.
+- [00:54:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3275) — I mean, they do.
+- [00:54:38](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3278) — But the thing is they're ultimately they're going to be exchanging one false idol for another false idol.
+- [00:54:51](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3291) — But in Christ, we're reconciled to God.
+- [00:54:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3298) — We're provided the resources to fight the battles against temptation and sin.
+- [00:55:03](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3303) — We grow in these things together.
+- [00:55:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3307) — In Christ, there's new life.
+- [00:55:12](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3312) — So I do want to invite you, if anyone has any questions about that supremely important subject, I'd love to speak with you after the service this morning.
+- [00:55:26](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3326) — So in conclusion, let's bring this full circle.
+- [00:55:30](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3330) — Are you facing hardships?
+- [00:55:33](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3333) — Well, God won't give you more than you can handle.
+- [00:55:36](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3336) — Well, spiritually speaking, that's not false.
+- [00:55:42](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3342) — Your attitudes and your fears and your desires within these hardships are going to reveal your idols, and they're going to manifest in temptations.
+- [00:55:50](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3350) — Make no mistake, they're common to man.
+- [00:55:53](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3353) — But for the believer, there is very real hope.
+- [00:55:58](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3358) — And God is faithful according to his word.
+- [00:56:04](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3364) — Amen.
+- [00:56:06](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3366) — Amen.
+- [00:56:07](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3367) — Let's pray.
+- [00:56:08](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3368) — Lord, we give you great thanks for your faithfulness.
+- [00:56:13](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3373) — We thank you for your presence with us.
+- [00:56:15](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3375) — We thank you for your calling on our lives.
+- [00:56:19](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3379) — We thank you for your word.
+- [00:56:23](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3383) — And as we conclude today, please, Lord, have your way among us.
+- [00:56:31](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3391) — You've blessed us so much.
+- [00:56:34](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3394) — We love you and we praise you.
+- [00:56:35](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3395) — In Jesus' name we pray.
+- [00:56:37](https://www.youtube.com/watch?v=dEAYiCU3wNM&t=3397) — Amen.

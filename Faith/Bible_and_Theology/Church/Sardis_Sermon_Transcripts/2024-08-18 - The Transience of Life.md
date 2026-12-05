@@ -1,0 +1,438 @@
+---
+title: "The Transience of Life"
+passage: "Psalm 39"
+youtube: "https://www.youtube.com/watch?v=jiady9im438"
+speaker: "Rob Tompkins"
+date: 2024-08-18
+church: "Sardis Baptist Church"
+---
+
+# The Transience of Life
+
+[Watch on YouTube](https://www.youtube.com/watch?v=jiady9im438)
+
+**Passage:** Psalm 39
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=jiady9im438&t=0) — You simply must deal with the inescapable fact that we are all mortal.
+- [00:00:06](https://www.youtube.com/watch?v=jiady9im438&t=6) — It's amazing that everybody knows this.
+- [00:00:10](https://www.youtube.com/watch?v=jiady9im438&t=10) — But so many are content to go about their lives only for the fulfillment of their earthly days.
+- [00:00:17](https://www.youtube.com/watch?v=jiady9im438&t=17) — You know, Jesus said in Matthew 16, 26, what will it profit a man if he gains the whole world and forfeits his soul.
+- [00:00:32](https://www.youtube.com/watch?v=jiady9im438&t=32) — Well, as Pastor Mike has been preaching through the book of John, and uh I have had some opportunity to come and bring our message, and we've been um handling some selected psalms.
+- [00:00:52](https://www.youtube.com/watch?v=jiady9im438&t=52) — Uh we've done various uh ones so far, and we're going to continue with that this morning.
+- [00:00:58](https://www.youtube.com/watch?v=jiady9im438&t=58) — We're gonna be in Psalm 39, Psalm 39.
+- [00:01:04](https://www.youtube.com/watch?v=jiady9im438&t=64) — If you want to go ahead and grab your Bible and go ahead and turn there to Psalm number 39, and we'll begin by simply reading through this psalm.
+- [00:01:14](https://www.youtube.com/watch?v=jiady9im438&t=74) — And it begins with the heading to the choir master to Jedithan, a psalm of David.
+- [00:01:21](https://www.youtube.com/watch?v=jiady9im438&t=81) — I said, I will guard my ways that I may not sin with my tongue.
+- [00:01:27](https://www.youtube.com/watch?v=jiady9im438&t=87) — I will guard my mouth with a muzzle, so long as the wicked are in my presence.
+- [00:01:32](https://www.youtube.com/watch?v=jiady9im438&t=92) — I was mute and silent, I held my peace to no avail, and my distress grew worse.
+- [00:01:41](https://www.youtube.com/watch?v=jiady9im438&t=101) — My heart became hot within me as I mused, the fire burned.
+- [00:01:46](https://www.youtube.com/watch?v=jiady9im438&t=106) — Then I spoke with my tongue.
+- [00:01:48](https://www.youtube.com/watch?v=jiady9im438&t=108) — Oh Lord, make me know my end, and what is the measure of my days?
+- [00:01:54](https://www.youtube.com/watch?v=jiady9im438&t=114) — Let me know how fleeting I am.
+- [00:01:56](https://www.youtube.com/watch?v=jiady9im438&t=116) — Behold, you have made my days a few hand breaths, and my lifetime is as nothing before you.
+- [00:02:04](https://www.youtube.com/watch?v=jiady9im438&t=124) — Surely all mankind stands as a mere breath.
+- [00:02:10](https://www.youtube.com/watch?v=jiady9im438&t=130) — Surely a man goes about as a shadow.
+- [00:02:13](https://www.youtube.com/watch?v=jiady9im438&t=133) — Surely for nothing they are in turmoil.
+- [00:02:16](https://www.youtube.com/watch?v=jiady9im438&t=136) — Man heaps up wealth and does not know who will gather.
+- [00:02:22](https://www.youtube.com/watch?v=jiady9im438&t=142) — And now, O Lord, for what do I wait?
+- [00:02:26](https://www.youtube.com/watch?v=jiady9im438&t=146) — My hope is in you.
+- [00:02:28](https://www.youtube.com/watch?v=jiady9im438&t=148) — Deliver me from all my transgressions.
+- [00:02:30](https://www.youtube.com/watch?v=jiady9im438&t=150) — Do not make me the scorn of the fool.
+- [00:02:33](https://www.youtube.com/watch?v=jiady9im438&t=153) — I am mute, I do not open my mouth, for it is you who have done it.
+- [00:02:38](https://www.youtube.com/watch?v=jiady9im438&t=158) — Remove your stroke from me.
+- [00:02:40](https://www.youtube.com/watch?v=jiady9im438&t=160) — I am spent by the hostility of your hand.
+- [00:02:43](https://www.youtube.com/watch?v=jiady9im438&t=163) — When you discipline a man with rebukes for sin, you consume like a moth what is dear to him.
+- [00:02:50](https://www.youtube.com/watch?v=jiady9im438&t=170) — Surely all mankind is a mere breath.
+- [00:02:54](https://www.youtube.com/watch?v=jiady9im438&t=174) — Hear my prayer, O Lord, and give ear to my cry.
+- [00:02:58](https://www.youtube.com/watch?v=jiady9im438&t=178) — Hold not your peace at my tears.
+- [00:03:02](https://www.youtube.com/watch?v=jiady9im438&t=182) — For I am a sojourner with you, a guest like all my fathers.
+- [00:03:06](https://www.youtube.com/watch?v=jiady9im438&t=186) — Look away from me that I may smile again before I depart and am no more.
+- [00:03:14](https://www.youtube.com/watch?v=jiady9im438&t=194) — Let's pray again.
+- [00:03:15](https://www.youtube.com/watch?v=jiady9im438&t=195) — Lord, thank you for your word here this morning.
+- [00:03:18](https://www.youtube.com/watch?v=jiady9im438&t=198) — And we pray for the work of your Holy Spirit in each of us and us together as we consider the words of the psalmist here, Lord, this morning.
+- [00:03:29](https://www.youtube.com/watch?v=jiady9im438&t=209) — May you be honored, pleased, glorified, blessed today.
+- [00:03:34](https://www.youtube.com/watch?v=jiady9im438&t=214) — We love you.
+- [00:03:35](https://www.youtube.com/watch?v=jiady9im438&t=215) — And we praise you in Jesus' name.
+- [00:03:37](https://www.youtube.com/watch?v=jiady9im438&t=217) — Amen.
+- [00:03:39](https://www.youtube.com/watch?v=jiady9im438&t=219) — So let's begin here with we're gonna take a look first at the division or the structure of this psalm, because the structure of this psalm is in fact significant for bringing out the um the
+- [00:04:00](https://www.youtube.com/watch?v=jiady9im438&t=240) — Weight of what's being expressed.
+- [00:04:03](https://www.youtube.com/watch?v=jiady9im438&t=243) — So I'm going to divide this psalm into what we can ascertain to be four divisions, or I'm going to call them stanzas.
+- [00:04:14](https://www.youtube.com/watch?v=jiady9im438&t=254) — Alright.
+- [00:04:16](https://www.youtube.com/watch?v=jiady9im438&t=256) — The first stanza is going to be verses one through three.
+- [00:04:22](https://www.youtube.com/watch?v=jiady9im438&t=262) — In verses one through three, it begins with, I said.
+- [00:04:27](https://www.youtube.com/watch?v=jiady9im438&t=267) — Now we see quickly that he is keeping silence, so this is his ponderings to himself.
+- [00:04:35](https://www.youtube.com/watch?v=jiady9im438&t=275) — And at the end of verse 3, we're going to see that he says, then I spoke with my tongue.
+- [00:04:42](https://www.youtube.com/watch?v=jiady9im438&t=282) — So the second stanza is going to begin in verse 4, and that's going to be verses 4 through 6.
+- [00:04:49](https://www.youtube.com/watch?v=jiady9im438&t=289) — And here the psalmist, at the time that he is recording this psalm or the present aspect of this prayer, here in verses 4 through 6, he is recalling what he spoke at that particular moment, that prayer that he uttered, which is demarcated then at verse 7 when he says, and now, O Lord.
+- [00:05:17](https://www.youtube.com/watch?v=jiady9im438&t=317) — And so at verse 7, we begin our third stanza, verses 7 through 11.
+- [00:05:23](https://www.youtube.com/watch?v=jiady9im438&t=323) — And the psalmist's circumstances may not have necessarily changed, but there is some further reflection, as we'll see in this third stanza, verses 7 through 11.
+- [00:05:38](https://www.youtube.com/watch?v=jiady9im438&t=338) — And the final stanza at verse 12, verses 12 and 13, hear my prayer, O Lord.
+- [00:05:45](https://www.youtube.com/watch?v=jiady9im438&t=345) — He is closing his prayer, further reflecting on his heart, and even his circumstances and perspective.
+- [00:05:58](https://www.youtube.com/watch?v=jiady9im438&t=358) — So I want to go ahead and put out there, we're gonna ask the question what is what is this psalm essentially about?
+- [00:06:09](https://www.youtube.com/watch?v=jiady9im438&t=369) — What is this psalm essentially about?
+- [00:06:12](https://www.youtube.com/watch?v=jiady9im438&t=372) — Well, what we have in this psalm is the psalmist's distress under the weight of God's discipline, bringing about his reflection on the transience of life.
+- [00:06:28](https://www.youtube.com/watch?v=jiady9im438&t=388) — I'm gonna say that again.
+- [00:06:39](https://www.youtube.com/watch?v=jiady9im438&t=399) — Bringing about further reflection on the transience of life.
+- [00:06:45](https://www.youtube.com/watch?v=jiady9im438&t=405) — That is his fleeting mortality.
+- [00:06:50](https://www.youtube.com/watch?v=jiady9im438&t=410) — So now we're gonna walk through and work through this psalm.
+- [00:06:54](https://www.youtube.com/watch?v=jiady9im438&t=414) — I'll just make a couple of brief remarks about the heading.
+- [00:06:59](https://www.youtube.com/watch?v=jiady9im438&t=419) — So the heading here to the choir master to Jedhan, a psalm of David.
+- [00:07:05](https://www.youtube.com/watch?v=jiady9im438&t=425) — So with this psalm, so in the various psalms, the headings or sometimes a lack of a heading, they vary in how they give additional meaning and context to the psalm.
+- [00:07:23](https://www.youtube.com/watch?v=jiady9im438&t=443) — This doesn't really provide context itself to the psalm.
+- [00:07:37](https://www.youtube.com/watch?v=jiady9im438&t=457) — It's a psalm of David, and sort of a notation here about its use in worship.
+- [00:07:45](https://www.youtube.com/watch?v=jiady9im438&t=465) — It's to the choir master.
+- [00:07:47](https://www.youtube.com/watch?v=jiady9im438&t=467) — It is to Jeduthon.
+- [00:07:49](https://www.youtube.com/watch?v=jiady9im438&t=469) — Who is Jedhan?
+- [00:07:51](https://www.youtube.com/watch?v=jiady9im438&t=471) — Well, we can read in 1 Chronicles chapter 16 when King David brought the Ark of the Covenant to Jerusalem, he appointed some of the Levites as ministers to lead in the nation of Israel's worship.
+- [00:08:08](https://www.youtube.com/watch?v=jiady9im438&t=488) — Many of them were tasked specifically with the music.
+- [00:08:13](https://www.youtube.com/watch?v=jiady9im438&t=493) — Chief among them, you might remember, was Asaph.
+- [00:08:17](https://www.youtube.com/watch?v=jiady9im438&t=497) — So many of the psalms have an annotation about a psalm related to or of or led by Asaph.
+- [00:08:27](https://www.youtube.com/watch?v=jiady9im438&t=507) — Also mentioned in 1 Chronicles 16 is Jedi as one of the leaders.
+- [00:08:35](https://www.youtube.com/watch?v=jiady9im438&t=515) — So that just gives us the a little bit of a comment about the heading here.
+- [00:08:39](https://www.youtube.com/watch?v=jiady9im438&t=519) — But but we don't want with the heading to overshadow the fact that this psalm of David is a genuine personal expression.
+- [00:08:52](https://www.youtube.com/watch?v=jiady9im438&t=532) — It's a real life testimony of David, which becomes an expression for worship that God's people could together express or even express individually as they take in the Holy Scriptures.
+- [00:09:11](https://www.youtube.com/watch?v=jiady9im438&t=551) — Okay, so stanza one.
+- [00:09:15](https://www.youtube.com/watch?v=jiady9im438&t=555) — Stanza one.
+- [00:09:18](https://www.youtube.com/watch?v=jiady9im438&t=558) — Right here in the first two lines, we see, I said, I will guard my ways that I may not sin with my tongue.
+- [00:09:32](https://www.youtube.com/watch?v=jiady9im438&t=572) — Okay, so we see that the psalmist is expressing a desire to not sin with his tongue, of course.
+- [00:09:39](https://www.youtube.com/watch?v=jiady9im438&t=579) — This is good, right?
+- [00:09:42](https://www.youtube.com/watch?v=jiady9im438&t=582) — But in what way?
+- [00:09:44](https://www.youtube.com/watch?v=jiady9im438&t=584) — What's happening here?
+- [00:09:46](https://www.youtube.com/watch?v=jiady9im438&t=586) — What is going on?
+- [00:09:48](https://www.youtube.com/watch?v=jiady9im438&t=588) — Is he desiring to not sin by uttering curses, uh sinning with his lips uh out of anger?
+- [00:09:58](https://www.youtube.com/watch?v=jiady9im438&t=598) — Is he is he desiring not to sin by speaking falsely?
+- [00:10:04](https://www.youtube.com/watch?v=jiady9im438&t=604) — Well, the next two lines tell us, I will guard my mouth with a muzzle so long as the wicked are in my presence.
+- [00:10:16](https://www.youtube.com/watch?v=jiady9im438&t=616) — So this is still somewhat curious, and in the presence of the wicked.
+- [00:10:23](https://www.youtube.com/watch?v=jiady9im438&t=623) — So apparently, the psalmist is not expressing the case of wanting to hold his tongue in what he says to the wicked, or even about the wicked, but that in their presence he would not sin in what he speaks, as it literally says, in the presence of the wicked.
+- [00:10:49](https://www.youtube.com/watch?v=jiady9im438&t=649) — So the wicked here is speaking simply of those who are opposed to God, the ungodly.
+- [00:10:58](https://www.youtube.com/watch?v=jiady9im438&t=658) — No further in this psalm brings any commentary about the circumstances of the wicked.
+- [00:11:09](https://www.youtube.com/watch?v=jiady9im438&t=669) — He's using the term as a designation of these people who do not worship Yahweh.
+- [00:11:14](https://www.youtube.com/watch?v=jiady9im438&t=674) — Okay, and so the psalmist concerning or is not that he it is that he would not say anything to dishonor God in their presence, or perhaps even to say anything that might be misconstrued.
+- [00:11:29](https://www.youtube.com/watch?v=jiady9im438&t=689) — So still, what is what is the real concern here for David?
+- [00:11:37](https://www.youtube.com/watch?v=jiady9im438&t=697) — Because as we're going to see here in just a moment, his anguish is not stemming from conflict with the wicked, but from his own spiritual struggle and wrestling in prayer with the Lord.
+- [00:11:54](https://www.youtube.com/watch?v=jiady9im438&t=714) — So his prayer here is that he would not utter aloud his distress before those who do not know God or have any appreciation or recognition or understanding of the Lord God to honor him in.
+- [00:12:10](https://www.youtube.com/watch?v=jiady9im438&t=730) — Any such struggle that whatever David is going through.
+- [00:12:13](https://www.youtube.com/watch?v=jiady9im438&t=733) — James Montgomery Boyce says of this verse, he says, David knew how his words would be misunderstood and misused by such persons.
+- [00:12:23](https://www.youtube.com/watch?v=jiady9im438&t=743) — To them, his words would seem to be a criticism of God and his ways.
+- [00:12:28](https://www.youtube.com/watch?v=jiady9im438&t=748) — Therefore, he refused to express himself in their presence.
+- [00:12:33](https://www.youtube.com/watch?v=jiady9im438&t=753) — Another commentator writes that David had such thoughts in his affliction that he did not dare to express them for fear that they would do injury to the cause of his religion.
+- [00:12:48](https://www.youtube.com/watch?v=jiady9im438&t=768) — And yet another commentator writes, God's servants, and he's bringing this home for all of us, God's servants have to watch their speech about him when godless ears are listening, lest hasty words should give occasion for malicious glee or blasphemy.
+- [00:13:07](https://www.youtube.com/watch?v=jiady9im438&t=787) — So for God's honor, the psalmist put restraint on himself.
+- [00:13:13](https://www.youtube.com/watch?v=jiady9im438&t=793) — The psalmist did not want to say anything that would bring dishonor or shame to the Lord.
+- [00:13:20](https://www.youtube.com/watch?v=jiady9im438&t=800) — He didn't want to say anything that could come back to be something he would regret.
+- [00:13:38](https://www.youtube.com/watch?v=jiady9im438&t=818) — And my distress grew worse.
+- [00:13:40](https://www.youtube.com/watch?v=jiady9im438&t=820) — My heart became hot within me, as I mused the fire burned, but then I spoke with my tongue.
+- [00:13:49](https://www.youtube.com/watch?v=jiady9im438&t=829) — Where it says, I hold my peace to no avail.
+- [00:13:57](https://www.youtube.com/watch?v=jiady9im438&t=837) — And in fact, it's not getting better, it's only getting worse.
+- [00:14:02](https://www.youtube.com/watch?v=jiady9im438&t=842) — Now the phrase that's translated to no avail in the ESV, some translations render this, uh I held my peace even from good.
+- [00:14:14](https://www.youtube.com/watch?v=jiady9im438&t=854) — Some common translations render it this way.
+- [00:14:16](https://www.youtube.com/watch?v=jiady9im438&t=856) — That's because the phrase that's there is somewhat of an obscure phrase.
+- [00:14:21](https://www.youtube.com/watch?v=jiady9im438&t=861) — Now it's interesting because if it's translated even from good, I hope my peace even from good.
+- [00:14:27](https://www.youtube.com/watch?v=jiady9im438&t=867) — It does change the shade of the meaning of this clause.
+- [00:14:31](https://www.youtube.com/watch?v=jiady9im438&t=871) — So it would mean that he uh refused to speak nothing of spiritual things in their presence, bad or good.
+- [00:14:39](https://www.youtube.com/watch?v=jiady9im438&t=879) — Either way, his desire is to not defame God in the presence of the wicked.
+- [00:14:47](https://www.youtube.com/watch?v=jiady9im438&t=887) — He says, as I mused, the fire burned, as he turns these thoughts over and over in his mind, it's burning within him until he finally really cannot take it any longer.
+- [00:15:02](https://www.youtube.com/watch?v=jiady9im438&t=902) — Then I spoke with my tongue.
+- [00:15:05](https://www.youtube.com/watch?v=jiady9im438&t=905) — Reaching a boiling point, the psalmist cries out to the Lord in prayer.
+- [00:15:14](https://www.youtube.com/watch?v=jiady9im438&t=914) — Our second stanza, beginning in verse 4.
+- [00:15:18](https://www.youtube.com/watch?v=jiady9im438&t=918) — O Lord, make me know my end, and what is the measure or extent of my days.
+- [00:15:27](https://www.youtube.com/watch?v=jiady9im438&t=927) — Let me know how fleeting I am.
+- [00:15:30](https://www.youtube.com/watch?v=jiady9im438&t=930) — So some translations, let me know how fleeting or transient or frail I am.
+- [00:15:37](https://www.youtube.com/watch?v=jiady9im438&t=937) — So in this stanza, the psalmist is now reflecting on the transient nature of the earthly life.
+- [00:15:47](https://www.youtube.com/watch?v=jiady9im438&t=947) — Okay, and not only the earthly life, but even its final destiny.
+- [00:15:55](https://www.youtube.com/watch?v=jiady9im438&t=955) — Verses five and six.
+- [00:15:57](https://www.youtube.com/watch?v=jiady9im438&t=957) — Behold, you have made my days a few hand breaths, and my lifetime is as nothing before you.
+- [00:16:03](https://www.youtube.com/watch?v=jiady9im438&t=963) — Surely all mankind stands as a mere breath.
+- [00:16:08](https://www.youtube.com/watch?v=jiady9im438&t=968) — And that phrase, a mere breath.
+- [00:16:10](https://www.youtube.com/watch?v=jiady9im438&t=970) — That could be translated a vapor.
+- [00:16:13](https://www.youtube.com/watch?v=jiady9im438&t=973) — It can be translated vanity or futility.
+- [00:16:18](https://www.youtube.com/watch?v=jiady9im438&t=978) — In verse 6, surely a man goes about as a shadow or phantom.
+- [00:16:24](https://www.youtube.com/watch?v=jiady9im438&t=984) — Surely for nothing they are in turmoil.
+- [00:16:28](https://www.youtube.com/watch?v=jiady9im438&t=988) — That word nothing is the same Hebrew word as what was a mere breath.
+- [00:16:34](https://www.youtube.com/watch?v=jiady9im438&t=994) — Surely for a vapor, vanity, futility, they are in turmoil.
+- [00:16:40](https://www.youtube.com/watch?v=jiady9im438&t=1000) — Man heaps up wealth and does not know who will gather.
+- [00:16:45](https://www.youtube.com/watch?v=jiady9im438&t=1005) — That Hebrew word that is the mere breath in verse 5 or for nothing in verse 6, that word is the word Havel.
+- [00:16:58](https://www.youtube.com/watch?v=jiady9im438&t=1018) — Havel.
+- [00:17:01](https://www.youtube.com/watch?v=jiady9im438&t=1021) — It's a figurative term for that which is unsubstantial or worthless.
+- [00:17:11](https://www.youtube.com/watch?v=jiady9im438&t=1031) — Sometimes that Hebrew term is even used to describe false gods and false idols.
+- [00:17:19](https://www.youtube.com/watch?v=jiady9im438&t=1039) — It can be translated as the breath, a vapor, emptiness, something that is fleeting or futile, vanity, worthless, meaningless.
+- [00:17:32](https://www.youtube.com/watch?v=jiady9im438&t=1052) — Probably the most well-known biblical occurrence of this term is found in the book of Ecclesiastes.
+- [00:17:40](https://www.youtube.com/watch?v=jiady9im438&t=1060) — Would you mind turning over for just a moment to the book of Ecclesiastes?
+- [00:17:44](https://www.youtube.com/watch?v=jiady9im438&t=1064) — The opening of the book, chapter one.
+- [00:17:50](https://www.youtube.com/watch?v=jiady9im438&t=1070) — Ecclesiastes chapter 1 begins like this.
+- [00:17:54](https://www.youtube.com/watch?v=jiady9im438&t=1074) — The words of the preacher, the son of David, king in Jerusalem, vanity of vanities, that's that word, Havel, says the preacher, vanity of vanities, all is vanity.
+- [00:18:07](https://www.youtube.com/watch?v=jiady9im438&t=1087) — What does man gain by all the toil at which he toils under the sun?
+- [00:18:11](https://www.youtube.com/watch?v=jiady9im438&t=1091) — A generation goes and a generation comes, but the earth remains forever.
+- [00:18:16](https://www.youtube.com/watch?v=jiady9im438&t=1096) — The sun rises and the sun goes down and hastens to the place where it rises.
+- [00:18:21](https://www.youtube.com/watch?v=jiady9im438&t=1101) — The wind blows to the south and goes around to the north, around and around goes the wind, and on its circuits the wind returns.
+- [00:18:37](https://www.youtube.com/watch?v=jiady9im438&t=1117) — All things are full of wariness.
+- [00:18:39](https://www.youtube.com/watch?v=jiady9im438&t=1119) — A man cannot utter it.
+- [00:18:41](https://www.youtube.com/watch?v=jiady9im438&t=1121) — The eye is not satisfied with seeing, nor the ear filled with hearing.
+- [00:18:45](https://www.youtube.com/watch?v=jiady9im438&t=1125) — What has been is what will be, and what has been done is what will be done.
+- [00:18:51](https://www.youtube.com/watch?v=jiady9im438&t=1131) — And there is nothing new under the sun.
+- [00:18:54](https://www.youtube.com/watch?v=jiady9im438&t=1134) — Is there a thing of which it is said, see, this is new?
+- [00:18:58](https://www.youtube.com/watch?v=jiady9im438&t=1138) — It has been already in the ages before us.
+- [00:19:01](https://www.youtube.com/watch?v=jiady9im438&t=1141) — There is no remembrance of the former things, nor will there be any remembrance of later things yet to be among those who come after.
+- [00:19:10](https://www.youtube.com/watch?v=jiady9im438&t=1150) — What a bleak outlook this is.
+- [00:19:13](https://www.youtube.com/watch?v=jiady9im438&t=1153) — I want to read just a couple of more verses, though.
+- [00:19:31](https://www.youtube.com/watch?v=jiady9im438&t=1171) — I have seen everything that is done under the sun, and behold, all is vanity, have a striving after the wind.
+- [00:19:55](https://www.youtube.com/watch?v=jiady9im438&t=1195) — But we've got to move forward into the third stanza, because we still have this question what is prompting this musing?
+- [00:20:04](https://www.youtube.com/watch?v=jiady9im438&t=1204) — What is behind the musing of the psalmist about the transitory nature of our earthly lives?
+- [00:20:14](https://www.youtube.com/watch?v=jiady9im438&t=1214) — Stanza 3.
+- [00:20:17](https://www.youtube.com/watch?v=jiady9im438&t=1217) — So verse 7 begins, and now.
+- [00:20:21](https://www.youtube.com/watch?v=jiady9im438&t=1221) — So previously the psalmist past tense spoke his musings that burned within him in distress.
+- [00:20:30](https://www.youtube.com/watch?v=jiady9im438&t=1230) — And now he present tense praise to the Lord and divulges more of the spiritual battle that's waging in his soul.
+- [00:20:44](https://www.youtube.com/watch?v=jiady9im438&t=1244) — Verse 7.
+- [00:20:45](https://www.youtube.com/watch?v=jiady9im438&t=1245) — And now, O Lord, for what do I wait?
+- [00:20:49](https://www.youtube.com/watch?v=jiady9im438&t=1249) — My hope is in you.
+- [00:20:50](https://www.youtube.com/watch?v=jiady9im438&t=1250) — Deliver me from all my transgressions.
+- [00:20:52](https://www.youtube.com/watch?v=jiady9im438&t=1252) — Do not make me the scorn of the fool.
+- [00:20:55](https://www.youtube.com/watch?v=jiady9im438&t=1255) — I am mute, I do not open my mouth, for it is you who have done it.
+- [00:20:58](https://www.youtube.com/watch?v=jiady9im438&t=1258) — Remove your stroke from me.
+- [00:21:00](https://www.youtube.com/watch?v=jiady9im438&t=1260) — I am spent by the hostility of your hand.
+- [00:21:03](https://www.youtube.com/watch?v=jiady9im438&t=1263) — When you discipline a man with rebukes for sin, you consume like a moth what is dear to him.
+- [00:21:10](https://www.youtube.com/watch?v=jiady9im438&t=1270) — Surely all mankind is a mere breath.
+- [00:21:14](https://www.youtube.com/watch?v=jiady9im438&t=1274) — Of the thirteen verses to this Psalm, verse 7 is exactly in the middle.
+- [00:21:33](https://www.youtube.com/watch?v=jiady9im438&t=1293) — It's also a point of pivot in the Psalm.
+- [00:21:39](https://www.youtube.com/watch?v=jiady9im438&t=1299) — Now, we don't know how much time has passed between the utterances that he's recalled from the past tense and now into the present tense of this third stanza.
+- [00:21:53](https://www.youtube.com/watch?v=jiady9im438&t=1313) — Maybe it is only a few moments of time that have passed after the psalmist has taken a deep breath and collected himself after crying out to the Lord.
+- [00:22:05](https://www.youtube.com/watch?v=jiady9im438&t=1325) — Or maybe it's been a day or two.
+- [00:22:08](https://www.youtube.com/watch?v=jiady9im438&t=1328) — We simply don't know.
+- [00:22:10](https://www.youtube.com/watch?v=jiady9im438&t=1330) — But there is a different sort of meditation that's reflected in this stanza of the psalm, in this present prayer.
+- [00:22:21](https://www.youtube.com/watch?v=jiady9im438&t=1341) — So verse 7 shows us not only the break in time here, but also a pivot in his disposition.
+- [00:22:33](https://www.youtube.com/watch?v=jiady9im438&t=1353) — He says, And now, O Lord, for what do I wait?
+- [00:22:38](https://www.youtube.com/watch?v=jiady9im438&t=1358) — My hope is in you.
+- [00:22:40](https://www.youtube.com/watch?v=jiady9im438&t=1360) — So here we have in this psalm, we have actually our first ray of light.
+- [00:22:47](https://www.youtube.com/watch?v=jiady9im438&t=1367) — Whatever it is that awaits the end of his days, he remembers the source of his ultimate hope.
+- [00:22:54](https://www.youtube.com/watch?v=jiady9im438&t=1374) — It is quite simply the Lord.
+- [00:22:58](https://www.youtube.com/watch?v=jiady9im438&t=1378) — The Lord.
+- [00:23:18](https://www.youtube.com/watch?v=jiady9im438&t=1398) — Interestingly, in just the psalm before this, Psalm 38, there is a bit of parallel expression.
+- [00:23:30](https://www.youtube.com/watch?v=jiady9im438&t=1410) — Okay.
+- [00:23:39](https://www.youtube.com/watch?v=jiady9im438&t=1419) — And a return to fuller fellowship with the Lord.
+- [00:23:42](https://www.youtube.com/watch?v=jiady9im438&t=1422) — If you look at Psalm 38, and we can make all sorts of parallels here, but just even in these first four verses, O Lord, rebuke me not in your anger, nor discipline me in your wrath, for your arrows have sunk into me, and your hand has come down on me.
+- [00:24:00](https://www.youtube.com/watch?v=jiady9im438&t=1440) — There is no soundness in my flesh because of your indignation.
+- [00:24:04](https://www.youtube.com/watch?v=jiady9im438&t=1444) — There is no health in my bones because of my sin.
+- [00:24:08](https://www.youtube.com/watch?v=jiady9im438&t=1448) — For my iniquities have gone over my head like a heavy burden.
+- [00:24:13](https://www.youtube.com/watch?v=jiady9im438&t=1453) — Are too heavy for me.
+- [00:24:17](https://www.youtube.com/watch?v=jiady9im438&t=1457) — Also compare, for example, in our Psalm 39.
+- [00:24:27](https://www.youtube.com/watch?v=jiady9im438&t=1467) — In verse 8, deliver me from all my transgressions.
+- [00:24:31](https://www.youtube.com/watch?v=jiady9im438&t=1471) — Do not make me the scorn of the fool.
+- [00:24:36](https://www.youtube.com/watch?v=jiady9im438&t=1476) — And in verse 16 of Psalm 38, Psalm 38, verse 16, for I said, only let them not rejoice over me who boast against me when my foot slips.
+- [00:24:49](https://www.youtube.com/watch?v=jiady9im438&t=1489) — He does not want to be the object of scorn or a wicked sense of rejoicing from his enemies on account of the Lord's disciplining him for his sin.
+- [00:25:06](https://www.youtube.com/watch?v=jiady9im438&t=1506) — The psalmist wants the sin purged from his life.
+- [00:25:17](https://www.youtube.com/watch?v=jiady9im438&t=1517) — The discipline is deserved and good and right in judgment and correction.
+- [00:25:27](https://www.youtube.com/watch?v=jiady9im438&t=1527) — What he does wish for is the completion of the Lord's discipline.
+- [00:25:33](https://www.youtube.com/watch?v=jiady9im438&t=1533) — And notice we find him again refraining in speech when in verse 9 he states, I am mute, I do not open my mouth.
+- [00:25:42](https://www.youtube.com/watch?v=jiady9im438&t=1542) — But this time, this is a different, a uh a different sense from his being mute in the first stanza in verse 2.
+- [00:25:54](https://www.youtube.com/watch?v=jiady9im438&t=1554) — Notice again in verse 9 here, he says, For it is you who have done it.
+- [00:25:59](https://www.youtube.com/watch?v=jiady9im438&t=1559) — He's recognizing the sovereignty of the Lord in the discipline.
+- [00:26:05](https://www.youtube.com/watch?v=jiady9im438&t=1565) — So when he says, I am mute, I do not open my mouth, it is that he will not talk back to God.
+- [00:26:14](https://www.youtube.com/watch?v=jiady9im438&t=1574) — He has no desire to rebel against the Lord's discipline.
+- [00:26:22](https://www.youtube.com/watch?v=jiady9im438&t=1582) — In verse 10, I am spent by the hostility of your hand, into verse 11, which concludes, you consume me like a moth, or you consume like a moth, what is dear to him, surely all mankind is a mere breath.
+- [00:26:37](https://www.youtube.com/watch?v=jiady9im438&t=1597) — This begins to show us now the connection between this root struggle with the Lord's discipline and the outburst that boiled over in the earlier prayer, bringing him to dwell on his frailty and mortality.
+- [00:26:57](https://www.youtube.com/watch?v=jiady9im438&t=1617) — At the end there where it says, Surely all mankind is a mere breath, that's that word Havel, once again, a vapor, a vanity.
+- [00:27:14](https://www.youtube.com/watch?v=jiady9im438&t=1634) — So we see now more of the root of what he's struggling with internally and with the Lord that causes him to express his anguish in relation to the frailty of life.
+- [00:27:31](https://www.youtube.com/watch?v=jiady9im438&t=1651) — So let's let's circle back to that second stanza.
+- [00:27:37](https://www.youtube.com/watch?v=jiady9im438&t=1657) — Remember, this was his initial outcry, and leading up to it was actually the end of the first stanza, verse three.
+- [00:27:43](https://www.youtube.com/watch?v=jiady9im438&t=1663) — My heart became hot within me as I mused the fire burn, then I spoke with my tongue.
+- [00:27:49](https://www.youtube.com/watch?v=jiady9im438&t=1669) — And what does he speak?
+- [00:27:50](https://www.youtube.com/watch?v=jiady9im438&t=1670) — It's verse four here.
+- [00:27:52](https://www.youtube.com/watch?v=jiady9im438&t=1672) — O Lord, make me know my end.
+- [00:27:57](https://www.youtube.com/watch?v=jiady9im438&t=1677) — Make me know my end.
+- [00:28:04](https://www.youtube.com/watch?v=jiady9im438&t=1684) — What is this expressing?
+- [00:28:11](https://www.youtube.com/watch?v=jiady9im438&t=1691) — Well, it seems.
+- [00:28:13](https://www.youtube.com/watch?v=jiady9im438&t=1693) — It seems that the key word here is the word end.
+- [00:28:20](https://www.youtube.com/watch?v=jiady9im438&t=1700) — And he follows this by speaking of the fleeting nature of life.
+- [00:28:27](https://www.youtube.com/watch?v=jiady9im438&t=1707) — So is he just wondering when he's going to die?
+- [00:28:32](https://www.youtube.com/watch?v=jiady9im438&t=1712) — Or how he's going to die?
+- [00:28:36](https://www.youtube.com/watch?v=jiady9im438&t=1716) — I don't think that's likely.
+- [00:28:39](https://www.youtube.com/watch?v=jiady9im438&t=1719) — That wouldn't be especially relevant or meaningful to what he continues to work through in his soul.
+- [00:28:50](https://www.youtube.com/watch?v=jiady9im438&t=1730) — So the meaning of the question, or really the petition here, we could paraphrase it.
+- [00:28:59](https://www.youtube.com/watch?v=jiady9im438&t=1739) — What is the end of all this?
+- [00:29:03](https://www.youtube.com/watch?v=jiady9im438&t=1743) — Or at the end of life, what will all this mean?
+- [00:29:09](https://www.youtube.com/watch?v=jiady9im438&t=1749) — Or what is all this leading to?
+- [00:29:13](https://www.youtube.com/watch?v=jiady9im438&t=1753) — Or what's the point of all this?
+- [00:29:16](https://www.youtube.com/watch?v=jiady9im438&t=1756) — Or even what is all this about.
+- [00:29:24](https://www.youtube.com/watch?v=jiady9im438&t=1764) — That word there that's rendered end, that key word.
+- [00:29:29](https://www.youtube.com/watch?v=jiady9im438&t=1769) — Well, it can mean simply the end of a span of time.
+- [00:29:33](https://www.youtube.com/watch?v=jiady9im438&t=1773) — But again, it doesn't seem that that's what's being expressed.
+- [00:29:37](https://www.youtube.com/watch?v=jiady9im438&t=1777) — It's not the context.
+- [00:29:40](https://www.youtube.com/watch?v=jiady9im438&t=1780) — That word can also mean what comes after or the outcome.
+- [00:29:47](https://www.youtube.com/watch?v=jiady9im438&t=1787) — In this sense, it can be related to a result or a purpose.
+- [00:29:55](https://www.youtube.com/watch?v=jiady9im438&t=1795) — Now, folks, stay with me here.
+- [00:29:59](https://www.youtube.com/watch?v=jiady9im438&t=1799) — Stay with me.
+- [00:30:02](https://www.youtube.com/watch?v=jiady9im438&t=1802) — There's a term sometimes used, the term is taleology.
+- [00:30:09](https://www.youtube.com/watch?v=jiady9im438&t=1809) — Taleology.
+- [00:30:12](https://www.youtube.com/watch?v=jiady9im438&t=1812) — Teleology is the study of or the pursuit of explaining something's existence or its creation by reference to its purpose or its end or its goal or its function.
+- [00:30:30](https://www.youtube.com/watch?v=jiady9im438&t=1830) — It's related to its design.
+- [00:30:32](https://www.youtube.com/watch?v=jiady9im438&t=1832) — Now not in terms of how it's put together, but in terms of it being designed to do something.
+- [00:30:40](https://www.youtube.com/watch?v=jiady9im438&t=1840) — Teleology.
+- [00:30:42](https://www.youtube.com/watch?v=jiady9im438&t=1842) — One way that believers apprehend this concept is in respect to how general revelation demonstrates the reality of God, the existence of God.
+- [00:30:57](https://www.youtube.com/watch?v=jiady9im438&t=1857) — Because the design of the universe and life and the soul provide these big neon signs that point to our Creator, that point to our God.
+- [00:31:10](https://www.youtube.com/watch?v=jiady9im438&t=1870) — We read about this in Romans chapter one.
+- [00:31:14](https://www.youtube.com/watch?v=jiady9im438&t=1874) — That term teleology is derived from theology, the study of telos.
+- [00:31:23](https://www.youtube.com/watch?v=jiady9im438&t=1883) — Telos is Greek for end.
+- [00:31:29](https://www.youtube.com/watch?v=jiady9im438&t=1889) — Make me know my end, make me know my talos, my purpose, my design.
+- [00:31:36](https://www.youtube.com/watch?v=jiady9im438&t=1896) — And so the old Westminster shorter catechism that I know you've got memorized up here and in your fresh copy in your back pocket, it famously asks the question: what is the chief end of man?
+- [00:31:53](https://www.youtube.com/watch?v=jiady9im438&t=1913) — The answer, man's chief end, his talos, is to glorify God and enjoy him forever.
+- [00:32:01](https://www.youtube.com/watch?v=jiady9im438&t=1921) — That is his end.
+- [00:32:06](https://www.youtube.com/watch?v=jiady9im438&t=1926) — It's from here for the next few verses that the psalmist, as we've seen, expounds on the fleeting nature of man's mortal.
+- [00:32:15](https://www.youtube.com/watch?v=jiady9im438&t=1935) — Or earthly life.
+- [00:32:18](https://www.youtube.com/watch?v=jiady9im438&t=1938) — What is the measure or extent of my days?
+- [00:32:21](https://www.youtube.com/watch?v=jiady9im438&t=1941) — Let me know how fleeting or transient or frail I am.
+- [00:32:26](https://www.youtube.com/watch?v=jiady9im438&t=1946) — Now, right there, those are basically rhetorical petitions to let him know these things, because he provides an answer to them in verses five and six, recounting how the mortal life is but a breath, amist, a vapor.
+- [00:32:41](https://www.youtube.com/watch?v=jiady9im438&t=1961) — That's the extent.
+- [00:32:45](https://www.youtube.com/watch?v=jiady9im438&t=1965) — The point to bring out of this is if all of his struggle for righteousness and discipline for sin, if all of that is to discover something that only will last for these few days on earth, then it really doesn't seem to hold a lasting purpose or worth.
+- [00:33:16](https://www.youtube.com/watch?v=jiady9im438&t=1996) — A lasting purpose or worth would be something that's accompanied, or that accompanies what is spiritually transcendent, or a destiny that goes beyond this earthly life.
+- [00:33:32](https://www.youtube.com/watch?v=jiady9im438&t=2012) — For us, brothers and sisters, this is what it means to have an eternal perspective.
+- [00:33:43](https://www.youtube.com/watch?v=jiady9im438&t=2023) — Our lives are not simply for these few days.
+- [00:33:52](https://www.youtube.com/watch?v=jiady9im438&t=2032) — A word before we continue in the psalm.
+- [00:33:56](https://www.youtube.com/watch?v=jiady9im438&t=2036) — Let's pause for a second.
+- [00:33:58](https://www.youtube.com/watch?v=jiady9im438&t=2038) — A word for the unbeliever and a word for the believer.
+- [00:34:01](https://www.youtube.com/watch?v=jiady9im438&t=2041) — For the unbeliever.
+- [00:34:08](https://www.youtube.com/watch?v=jiady9im438&t=2048) — You simply must deal with the inescapable fact that we are all mortal.
+- [00:34:18](https://www.youtube.com/watch?v=jiady9im438&t=2058) — It's amazing that everybody knows this, but so many are content to go about their lives only for the fulfillment of their earthly days and give little thought to ordering their priorities according to an absolute eternal viewpoint.
+- [00:34:39](https://www.youtube.com/watch?v=jiady9im438&t=2079) — So many people would even tell you, well, I just don't really think about it.
+- [00:34:51](https://www.youtube.com/watch?v=jiady9im438&t=2091) — And so they have nothing else but to live for earthly fulfillment, or perhaps to provide a greater earthly fulfillment for the loved ones around them.
+- [00:35:03](https://www.youtube.com/watch?v=jiady9im438&t=2103) — But this is tragic.
+- [00:35:05](https://www.youtube.com/watch?v=jiady9im438&t=2105) — You know, Jesus said in Matthew 16, 26, what will it profit a man if he gains the whole world and forfeits his soul?
+- [00:35:19](https://www.youtube.com/watch?v=jiady9im438&t=2119) — Or what shall a man give in return for his soul?
+- [00:35:29](https://www.youtube.com/watch?v=jiady9im438&t=2129) — Jesus said in Luke 8, 18, he said, Take care then how you hear.
+- [00:35:39](https://www.youtube.com/watch?v=jiady9im438&t=2139) — For to the one who has, more will be given, and from the one who has not, even what he has or what he thinks he has will be taken away.
+- [00:35:50](https://www.youtube.com/watch?v=jiady9im438&t=2150) — This is in reference to what we possess spiritually.
+- [00:35:59](https://www.youtube.com/watch?v=jiady9im438&t=2159) — A word for the believer.
+- [00:36:02](https://www.youtube.com/watch?v=jiady9im438&t=2162) — In James chapter 4, verses 13 to 15, James wrote Come now, you who say today or tomorrow, we will go into such and such a town and spend a year there and trade and make a profit.
+- [00:36:16](https://www.youtube.com/watch?v=jiady9im438&t=2176) — Yet you do not know what tomorrow will bring.
+- [00:36:18](https://www.youtube.com/watch?v=jiady9im438&t=2178) — What is your life?
+- [00:36:19](https://www.youtube.com/watch?v=jiady9im438&t=2179) — For you are a mist that appears for a little time and then vanishes.
+- [00:36:24](https://www.youtube.com/watch?v=jiady9im438&t=2184) — Instead, you ought to say, if the Lord wills, we will live and do this or that.
+- [00:36:35](https://www.youtube.com/watch?v=jiady9im438&t=2195) — If we're not genuine in our faith or careful, we could be guilty of professing the name of Christ, but living very much the same, even in many, if not most of our priorities as those who don't profess Christ.
+- [00:37:01](https://www.youtube.com/watch?v=jiady9im438&t=2221) — We must take to heart that our lives for Christ are lived in the light of the promise of Romans 8 19.
+- [00:37:09](https://www.youtube.com/watch?v=jiady9im438&t=2229) — For I consider that the sufferings of the present time are not worth comparing with the glory that is to be revealed in us.
+- [00:37:20](https://www.youtube.com/watch?v=jiady9im438&t=2240) — And so it's on the heels of these musings and outpries that we come now and now to verse 7.
+- [00:37:34](https://www.youtube.com/watch?v=jiady9im438&t=2254) — And now, O Lord, for what do I wait?
+- [00:37:40](https://www.youtube.com/watch?v=jiady9im438&t=2260) — My hope is in you.
+- [00:37:44](https://www.youtube.com/watch?v=jiady9im438&t=2264) — For what do I wait?
+- [00:37:46](https://www.youtube.com/watch?v=jiady9im438&t=2266) — This has a double meaning because he's waiting for the release of God's discipline, but he's also waiting more profoundly for the ultimate end of his days, the purpose of this frail short life.
+- [00:38:05](https://www.youtube.com/watch?v=jiady9im438&t=2285) — And through this, this small but golden expression of his faith, my hope is in you.
+- [00:38:15](https://www.youtube.com/watch?v=jiady9im438&t=2295) — This is his light, this is his anchor.
+- [00:38:18](https://www.youtube.com/watch?v=jiady9im438&t=2298) — Whatever all this life holds, he knows his purpose is found in and wrought by the Lord God.
+- [00:38:30](https://www.youtube.com/watch?v=jiady9im438&t=2310) — And so now the fourth stanza.
+- [00:38:35](https://www.youtube.com/watch?v=jiady9im438&t=2315) — Verses 12 and 13.
+- [00:38:37](https://www.youtube.com/watch?v=jiady9im438&t=2317) — So it begins, hear my prayer, O Lord, and give ear to my cry.
+- [00:38:42](https://www.youtube.com/watch?v=jiady9im438&t=2322) — Hold not your peace at my tears.
+- [00:38:45](https://www.youtube.com/watch?v=jiady9im438&t=2325) — Now, this is a somewhat formulaic yet sincere expression as the psalmist begins to conclude his prayer.
+- [00:38:56](https://www.youtube.com/watch?v=jiady9im438&t=2336) — Oh, hear my prayer, give ear to my cry.
+- [00:39:03](https://www.youtube.com/watch?v=jiady9im438&t=2343) — Because, first of all, where the ESV renders, hold not your peace, it seems that they're taking some bit of liberty here in order to bring some parallel with verse 2, where he's talking about holding his peace.
+- [00:39:25](https://www.youtube.com/watch?v=jiady9im438&t=2365) — The word simply means, as some other translations give, just, oh Lord, do not be silent, do not be silent at my tears.
+- [00:39:35](https://www.youtube.com/watch?v=jiady9im438&t=2375) — It's really the same meaning.
+- [00:39:37](https://www.youtube.com/watch?v=jiady9im438&t=2377) — But moreover, the real irony here is that the psalmist is already twice related the muting or refraining of his own speech, but he pleads for God to answer to him.
+- [00:39:51](https://www.youtube.com/watch?v=jiady9im438&t=2391) — Please, Lord, do not be silent.
+- [00:39:57](https://www.youtube.com/watch?v=jiady9im438&t=2397) — And so now the last two lines of verse 12 are very significant.
+- [00:40:06](https://www.youtube.com/watch?v=jiady9im438&t=2406) — But let me note briefly that in old Testament Judaism, they were aware.
+- [00:40:17](https://www.youtube.com/watch?v=jiady9im438&t=2417) — Of the afterlife.
+- [00:40:20](https://www.youtube.com/watch?v=jiady9im438&t=2420) — But they had very little knowledge about it.
+- [00:40:25](https://www.youtube.com/watch?v=jiady9im438&t=2425) — They hoped for and looked forward to it, as is referenced in many, many, many Old Testament passages.
+- [00:40:34](https://www.youtube.com/watch?v=jiady9im438&t=2434) — So that it's really in the history of Judaism, the tension that's expressed in Jesus' time between the Pharisees and the Sadducees was kind of an outlier.
+- [00:40:48](https://www.youtube.com/watch?v=jiady9im438&t=2448) — The group of religious leaders that were the Sadducees, they did not believe in a resurrection or an afterlife.
+- [00:40:55](https://www.youtube.com/watch?v=jiady9im438&t=2455) — But historically, and honestly, quite clearly throughout the Old Testament, we see a thread of the afterlife and the hope of eternal life with their Savior.
+- [00:41:09](https://www.youtube.com/watch?v=jiady9im438&t=2469) — Okay.
+- [00:41:13](https://www.youtube.com/watch?v=jiady9im438&t=2473) — And so, even though they did not have a deep theological understanding of it, it was something that was a clear hope for them.
+- [00:41:22](https://www.youtube.com/watch?v=jiady9im438&t=2482) — So now we see in the second half of verse 12, he relates, for I am a sojourner with you, a guest like all my fathers.
+- [00:41:31](https://www.youtube.com/watch?v=jiady9im438&t=2491) — Now, these two terms, sojourner and guest, they're they're different Hebrew words, but they're essentially synonymous.
+- [00:41:40](https://www.youtube.com/watch?v=jiady9im438&t=2500) — So some of our mainstream translations actually translate the second of those terms as sojourner and the first as a stranger.
+- [00:41:50](https://www.youtube.com/watch?v=jiady9im438&t=2510) — Again, they're essentially synonymous, meaning sojourner, stranger, alien, temporary or foreign resident.
+- [00:41:58](https://www.youtube.com/watch?v=jiady9im438&t=2518) — They're used synonymously in numerous Old Testament passages, and many times they're actually combined together for emphasis.
+- [00:42:08](https://www.youtube.com/watch?v=jiady9im438&t=2528) — This shows the psalmist understanding that indeed this earthly life is part of a larger journey that extends beyond his mortal frailty.
+- [00:42:23](https://www.youtube.com/watch?v=jiady9im438&t=2543) — Where verse 11 contains the realization that this earthly life is Havel, a mere vapor, the expression in verse 12 shows his awareness that he walks with his God as a sojourner, a temporary resident of this world.
+- [00:42:42](https://www.youtube.com/watch?v=jiady9im438&t=2562) — This world is not his home.
+- [00:42:50](https://www.youtube.com/watch?v=jiady9im438&t=2570) — This is echoed all the more for us in the New Testament.
+- [00:42:55](https://www.youtube.com/watch?v=jiady9im438&t=2575) — For example, in 1 Peter chapter 2, verse 11, beloved, I urge you, this is us Christians, believers, followers of Jesus Christ.
+- [00:43:03](https://www.youtube.com/watch?v=jiady9im438&t=2583) — I urge you as sojourners and exiles to abstain from the passions of the flesh which wage war against your soul.
+- [00:43:11](https://www.youtube.com/watch?v=jiady9im438&t=2591) — The NASB puts that as aliens and strangers.
+- [00:43:15](https://www.youtube.com/watch?v=jiady9im438&t=2595) — And even the New Testament testimony about the Old Testament saints recognizes as a pattern for us the hope for the afterlife.
+- [00:43:28](https://www.youtube.com/watch?v=jiady9im438&t=2608) — In the hall of faith, Hebrews chapter 11, we also read that they, having acknowledged that they were strangers and exiles on the earth, for people who speak thus, make it clear that they're seeking a homeland.
+- [00:43:44](https://www.youtube.com/watch?v=jiady9im438&t=2624) — If they had been thinking about that land from which they had gone out, they would have had opportunity to return.
+- [00:43:49](https://www.youtube.com/watch?v=jiady9im438&t=2629) — But as it is, they desire a better country, that is a heavenly one.
+- [00:43:55](https://www.youtube.com/watch?v=jiady9im438&t=2635) — Therefore, God is not ashamed to be called their God, for he has prepared for them a city.
+- [00:44:09](https://www.youtube.com/watch?v=jiady9im438&t=2649) — Which which may seem interesting for us.
+- [00:44:13](https://www.youtube.com/watch?v=jiady9im438&t=2653) — Look away from me that I may smile again before I depart.
+- [00:44:16](https://www.youtube.com/watch?v=jiady9im438&t=2656) — Heart and am no more.
+- [00:44:19](https://www.youtube.com/watch?v=jiady9im438&t=2659) — So the psalmist here is returned to his plea for release from his struggle in the discipline.
+- [00:44:27](https://www.youtube.com/watch?v=jiady9im438&t=2667) — It reminds us that his struggle is oh so our struggles are real.
+- [00:44:41](https://www.youtube.com/watch?v=jiady9im438&t=2681) — We don't just say this just it's it's gonna it's just for this mortal life, just hold on tight.
+- [00:44:52](https://www.youtube.com/watch?v=jiady9im438&t=2692) — They're real, they're genuine, they hurt, and they should bring us to the Lord.
+- [00:45:00](https://www.youtube.com/watch?v=jiady9im438&t=2700) — So he ends this prayer with his prayer, his plea for relief, if the Lord would be so willing, yes, even in this life.
+- [00:45:14](https://www.youtube.com/watch?v=jiady9im438&t=2714) — A little bit ago, I read from the opening of the book of Ecclesiastes.
+- [00:45:19](https://www.youtube.com/watch?v=jiady9im438&t=2719) — Book of Ecclesiastes is a remarkable book.
+- [00:45:23](https://www.youtube.com/watch?v=jiady9im438&t=2723) — Um I remember when I first read the book of Ecclesiastes as a new believer.
+- [00:45:35](https://www.youtube.com/watch?v=jiady9im438&t=2735) — I came to Christ out of atheism.
+- [00:45:39](https://www.youtube.com/watch?v=jiady9im438&t=2739) — I was kind of dogmatic about it.
+- [00:45:44](https://www.youtube.com/watch?v=jiady9im438&t=2744) — Um I felt very very strong about my atheistic views.
+- [00:45:51](https://www.youtube.com/watch?v=jiady9im438&t=2751) — And I knew that the playing out of those views, I knew, I recognized, was hopelessness and misery.
+- [00:46:06](https://www.youtube.com/watch?v=jiady9im438&t=2766) — I knew that that's all I had.
+- [00:46:12](https://www.youtube.com/watch?v=jiady9im438&t=2772) — But it's what I thought was real.
+- [00:46:15](https://www.youtube.com/watch?v=jiady9im438&t=2775) — It's all I figured out until I came to know Jesus.
+- [00:46:24](https://www.youtube.com/watch?v=jiady9im438&t=2784) — And when I first read the book of Ecclesiastes, I just could not believe what I was reading.
+- [00:46:34](https://www.youtube.com/watch?v=jiady9im438&t=2794) — It felt like someone way smarter and way more articulate than Rob was writing that book.
+- [00:46:43](https://www.youtube.com/watch?v=jiady9im438&t=2803) — Way smarter than me.
+- [00:46:46](https://www.youtube.com/watch?v=jiady9im438&t=2806) — The overarching theme of the book of Ecclesiastes is this exploration of what could possibly give meaning to life apart from God.
+- [00:47:09](https://www.youtube.com/watch?v=jiady9im438&t=2829) — And so he logs his working through of these various pursuits in search of meaning, and all he can find at the end of them, at the end of them is vanity.
+- [00:47:30](https://www.youtube.com/watch?v=jiady9im438&t=2850) — Havel.
+- [00:47:33](https://www.youtube.com/watch?v=jiady9im438&t=2853) — And the conclusion is found at the end of the book.
+- [00:47:41](https://www.youtube.com/watch?v=jiady9im438&t=2861) — Chapter twelve, where he writes in chapter twelve, verse thirteen, this is King Solomon, wise Solomon.
+- [00:47:56](https://www.youtube.com/watch?v=jiady9im438&t=2876) — He writes, the end of the matter.
+- [00:47:59](https://www.youtube.com/watch?v=jiady9im438&t=2879) — What do you think he means by the word end?
+- [00:48:02](https://www.youtube.com/watch?v=jiady9im438&t=2882) — The end of the matter, all has been said.
+- [00:48:05](https://www.youtube.com/watch?v=jiady9im438&t=2885) — Fear God and keep his commandments, for this is the whole duty of man.
+- [00:48:13](https://www.youtube.com/watch?v=jiady9im438&t=2893) — There is there is no meaning to be found.
+- [00:48:17](https://www.youtube.com/watch?v=jiady9im438&t=2897) — Otherwise.
+- [00:48:20](https://www.youtube.com/watch?v=jiady9im438&t=2900) — That's his message there.
+- [00:48:22](https://www.youtube.com/watch?v=jiady9im438&t=2902) — That's our message.
+- [00:48:23](https://www.youtube.com/watch?v=jiady9im438&t=2903) — This is what the psalmist understands.
+- [00:48:29](https://www.youtube.com/watch?v=jiady9im438&t=2909) — So, brothers and sisters and friends, some takeaways for us from this amazing psalm.
+- [00:48:38](https://www.youtube.com/watch?v=jiady9im438&t=2918) — Again, if you don't know Christ, if you don't know God, purpose can only be found in what is spiritual.
+- [00:48:49](https://www.youtube.com/watch?v=jiady9im438&t=2929) — In the Lord.
+- [00:48:51](https://www.youtube.com/watch?v=jiady9im438&t=2931) — Life is only in Him.
+- [00:48:53](https://www.youtube.com/watch?v=jiady9im438&t=2933) — All else is vanity or false gods.
+- [00:48:59](https://www.youtube.com/watch?v=jiady9im438&t=2939) — And I would encourage anyone who hears this, who's here, if you want to talk about this, there are many here who would love to talk and pray with you.
+- [00:49:11](https://www.youtube.com/watch?v=jiady9im438&t=2951) — You could see one of the elders here, myself, Mike Joe.
+- [00:49:16](https://www.youtube.com/watch?v=jiady9im438&t=2956) — We would love to talk with you more about this.
+- [00:49:19](https://www.youtube.com/watch?v=jiady9im438&t=2959) — Now, if you are a believer in our Lord Jesus, and you're dealing with sin, remember that that's kind of what drove him to these musings, the discipline he's enduring for his sin.
+- [00:49:36](https://www.youtube.com/watch?v=jiady9im438&t=2976) — Do not take the Lord's chastisement lightly.
+- [00:49:43](https://www.youtube.com/watch?v=jiady9im438&t=2983) — We must do business with our sin for his glory and our greater spiritual blessing.
+- [00:49:51](https://www.youtube.com/watch?v=jiady9im438&t=2991) — And then finally, also for the believer.
+- [00:49:55](https://www.youtube.com/watch?v=jiady9im438&t=2995) — What is the end of your days?
+- [00:50:00](https://www.youtube.com/watch?v=jiady9im438&t=3000) — For what are we living?
+- [00:50:02](https://www.youtube.com/watch?v=jiady9im438&t=3002) — For what days are we living?
+- [00:50:04](https://www.youtube.com/watch?v=jiady9im438&t=3004) — These fleeting days?
+- [00:50:05](https://www.youtube.com/watch?v=jiady9im438&t=3005) — Our earthly existence or in the light of eternity.
+- [00:50:11](https://www.youtube.com/watch?v=jiady9im438&t=3011) — What is the end?
+- [00:50:12](https://www.youtube.com/watch?v=jiady9im438&t=3012) — It doesn't just mean after death.
+- [00:50:15](https://www.youtube.com/watch?v=jiady9im438&t=3015) — Heaven, it ironically means our purpose today.
+- [00:50:21](https://www.youtube.com/watch?v=jiady9im438&t=3021) — This day, in light of eternity.
+- [00:50:25](https://www.youtube.com/watch?v=jiady9im438&t=3025) — How do we, how do I prioritize in light of eternity, in light of God's purposes?
+- [00:50:31](https://www.youtube.com/watch?v=jiady9im438&t=3031) — How do I prioritize my life?
+- [00:50:33](https://www.youtube.com/watch?v=jiady9im438&t=3033) — How do I steward my time and my energies and my resources?
+- [00:50:38](https://www.youtube.com/watch?v=jiady9im438&t=3038) — And can I express with the psalmist?
+- [00:50:43](https://www.youtube.com/watch?v=jiady9im438&t=3043) — For I am a sojourner with you, O God.
+- [00:50:47](https://www.youtube.com/watch?v=jiady9im438&t=3047) — I am a sojourner with you, O God.
+- [00:50:51](https://www.youtube.com/watch?v=jiady9im438&t=3051) — Let's pray.
+- [00:50:59](https://www.youtube.com/watch?v=jiady9im438&t=3059) — Once again for the opportunity to gather, to fellowship, to worship, to learn to grow.
+- [00:51:11](https://www.youtube.com/watch?v=jiady9im438&t=3071) — Each of us and us together.
+- [00:51:15](https://www.youtube.com/watch?v=jiady9im438&t=3075) — We love you.
+- [00:51:16](https://www.youtube.com/watch?v=jiady9im438&t=3076) — We praise you.
+- [00:51:18](https://www.youtube.com/watch?v=jiady9im438&t=3078) — You are holy, you are good, you are mighty, sovereign, just.
+- [00:51:24](https://www.youtube.com/watch?v=jiady9im438&t=3084) — Lord, Lord, I pray for myself and everyone in here.
+- [00:51:32](https://www.youtube.com/watch?v=jiady9im438&t=3092) — Help us to be sensitive to your discipline.
+- [00:51:40](https://www.youtube.com/watch?v=jiady9im438&t=3100) — For our sanctification, Lord.
+- [00:51:46](https://www.youtube.com/watch?v=jiady9im438&t=3106) — We thank you and praise you.
+- [00:51:48](https://www.youtube.com/watch?v=jiady9im438&t=3108) — Oh, we love you.
+- [00:51:49](https://www.youtube.com/watch?v=jiady9im438&t=3109) — In Jesus' name we pray.
+- [00:51:51](https://www.youtube.com/watch?v=jiady9im438&t=3111) — Amen.
+- [00:51:52](https://www.youtube.com/watch?v=jiady9im438&t=3112) — Amen.
+- [00:51:53](https://www.youtube.com/watch?v=jiady9im438&t=3113) — Well, let us all fear God and keep his commandments.
+- [00:51:56](https://www.youtube.com/watch?v=jiady9im438&t=3116) — This is the whole duty of man.
+- [00:51:58](https://www.youtube.com/watch?v=jiady9im438&t=3118) — God bless you, Lord's missed.

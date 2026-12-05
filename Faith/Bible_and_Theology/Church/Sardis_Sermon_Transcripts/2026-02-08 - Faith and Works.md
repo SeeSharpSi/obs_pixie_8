@@ -1,0 +1,561 @@
+---
+title: "Faith and Works"
+passage: "James 2:14-26"
+youtube: "https://www.youtube.com/watch?v=vDXKDTnG-Jo"
+speaker: "Rob Tompkins"
+date: 2026-02-08
+church: "Sardis Baptist Church"
+---
+
+# Faith and Works
+
+[Watch on YouTube](https://www.youtube.com/watch?v=vDXKDTnG-Jo)
+
+**Passage:** James 2:14-26
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=0) — And our passage this morning is from verse 14 through the end of the chapter.
+- [00:00:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=6) — So James 2, beginning in verse 14, we'll begin by having this passage read.
+- [00:00:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=14) — So follow along, please.
+- [00:00:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=19) — What good is it, my brothers, if someone says he has faith but does not have works?
+- [00:00:25](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=25) — Can that faith save him?
+- [00:00:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=27) — If a brother or sister is poorly clothed and lacking in daily food, and one of you says to them, go in peace, be warmed and filled, without giving them the things needed for the body, what good is that?
+- [00:00:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=42) — So also faith by itself, if it does not have works, is dead.
+- [00:00:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=49) — But someone will say, You have faith and I have works.
+- [00:00:54](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=54) — Show me your faith apart from your works, and I will show you my faith by my works.
+- [00:01:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=60) — You believe that God is one, you do well.
+- [00:01:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=64) — Even the demons believe and shudder.
+- [00:01:07](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=67) — Do you want to be shown, you foolish person, that faith apart from works is useless?
+- [00:01:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=73) — Was not Abraham our father justified by works when he offered up his son Isaac on the altar.
+- [00:01:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=80) — You see that faith was active along with his works, and faith was completed by his works.
+- [00:01:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=87) — And the scripture was fulfilled that says, Abraham believed God, and it was counted to him as righteousness, and he was called a friend of God.
+- [00:01:39](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=99) — You see that a person is justified by works and not by faith alone.
+- [00:01:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=105) — And in the same way was not also Rahab, the prostitute, justified by works when she received the messengers and sent them out by another way.
+- [00:01:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=116) — For as the body apart from the spirit is dead, so also faith, apart from works, is dead.
+- [00:02:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=125) — Let's pray.
+- [00:02:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=130) — Lord God, once again, we thank you for this morning, this wonderful blessed Lord's day when we can gather together.
+- [00:02:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=138) — We're grateful for the fellowship of the body, and that we can pray together and worship together, joining our hearts, joining in song.
+- [00:02:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=150) — And we pray that you'll be honored in these things and in the preaching this morning of your word.
+- [00:02:37](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=157) — We pray that your will will be done for the edification of the saints and to draw the lost.
+- [00:02:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=165) — We pray this in Jesus' name.
+- [00:02:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=168) — Amen.
+- [00:02:50](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=170) — Alright.
+- [00:02:51](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=171) — To introduce our message this morning, I want us to consider two kinds of scenarios.
+- [00:03:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=183) — Alright.
+- [00:03:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=184) — And I'm going to just use a fictitious trio of persons.
+- [00:03:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=194) — I'm going to name them Timmy, Jimmy, and Jenny.
+- [00:03:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=199) — Alright?
+- [00:03:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=200) — And so I hope I'm not, you know, I don't think we've got any Timmy's Jimmies or Jennies in here right now.
+- [00:03:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=207) — So that's good.
+- [00:03:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=208) — I've just made those names up.
+- [00:03:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=210) — These are fictitious characters.
+- [00:03:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=212) — However, they represent lots and lots of real people.
+- [00:03:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=221) — Okay?
+- [00:03:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=221) — And this is this is one sort of scenario.
+- [00:03:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=224) — And then I'll introduce another sort of scenario as well.
+- [00:03:47](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=227) — So let's say I'm um just talking among uh brothers and sisters in the body of Christ, and a beloved brother or sister may come up to me and
+- [00:04:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=240) — Asked for prayer for their loved one, Timmy.
+- [00:04:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=244) — Alright, and Timmy is going through a rough time.
+- [00:04:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=249) — And at the same time, Timmy hasn't been to church for years, years and years, and really hasn't shown any interest in God.
+- [00:04:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=262) — Alright.
+- [00:04:24](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=264) — Now I know that as the person relates, they know that Timmy, you know, as a child came to church, and you know, at some point made some sort of profession of faith, walked the aisle, so not worried about Timmy's salvation, but pray for Timmy.
+- [00:04:43](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=283) — Maybe he'll come back to church and uh grow in things he needs, but also he's going through this rough time, so please pray for Timmy.
+- [00:04:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=292) — Similarly, Jimmy.
+- [00:04:54](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=294) — Alright, Jimmy, now Jimmy's not going through a rough time.
+- [00:04:57](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=297) — Actually, Jimmy's life's pretty good by all appearances' sake.
+- [00:05:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=302) — And uh, but all the same, um, someone would like you to pray for Jimmy.
+- [00:05:07](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=307) — All right.
+- [00:05:07](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=307) — Am I on Jimmy or Timmy?
+- [00:05:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=309) — Jimmy, alright.
+- [00:05:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=310) — So we're praying for Jimmy.
+- [00:05:11](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=311) — Jimmy, again, he things are going really well, but but I'm concerned about Jimmy because he also hasn't been to church for years, and doesn't really show any interest at all in Jesus or God.
+- [00:05:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=329) — Um, but but he he when he was a kid, he did.
+- [00:05:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=333) — He he was he was you know, he sang in the choir, and uh uh I know he invited Jesus in his heart.
+- [00:05:40](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=340) — Um so even though he's doing really well, I'm really worried about you know his relationship with God that he'll come back, he'll come back to church and continue to grow as as he should.
+- [00:05:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=352) — Alright.
+- [00:05:53](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=353) — Or let's take Jenny.
+- [00:05:55](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=355) — Let's take Jenny.
+- [00:05:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=356) — We're concerned about Jenny, the prayer request for Jenny is Jenny, you know, she's uh she is um getting ready to get married, all right.
+- [00:06:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=368) — Jenny and you know, um Jenny, she she again as a youth, she was uh active in the church, and um, you know, uh I remember the day she came down the aisle to give her life to Jesus, and uh, but you know, after she got in high school and especially college, she really she really dropped out, she hasn't been to church for years.
+- [00:06:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=393) — Doesn't really and now she's this guy she's marrying, he's a nice guy, but he's he's definitely not a believer, you know, and so you know, pray pray for Jenny that that maybe God's gonna get a hold of her heart, bring her back, alright?
+- [00:06:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=409) — That sort of thing.
+- [00:06:51](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=411) — Alright.
+- [00:06:53](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=413) — Now that's that's one set of circumstances.
+- [00:06:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=416) — Another one, this is this is a little bit different, but there's a relationship between them.
+- [00:07:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=421) — Alright.
+- [00:07:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=423) — Uh want you to pray for me.
+- [00:07:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=425) — I want you to pray for me.
+- [00:07:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=426) — Um, because I I just I have a lot of guilt in my life.
+- [00:07:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=432) — I've got sin in my life that I just I hate it so much.
+- [00:07:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=438) — I can't I I just don't seem like I can ever have victory over it.
+- [00:07:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=443) — Um it beats me down, I'm struggling, and it makes me it makes me question if I'm even saved.
+- [00:07:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=452) — It makes me question if I'm even saved.
+- [00:07:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=454) — This this sin is is just it's it am I even a child of God?
+- [00:07:43](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=463) — So with these things, they're related in terms of assurance.
+- [00:07:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=468) — They're related in terms of assurance.
+- [00:07:50](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=470) — And this can be an uncomfortable conversation, but of course it's an important one and a serious one.
+- [00:08:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=480) — And so, you know, as I consider, I mean, I've got, I've got a relative that I'm not sure about.
+- [00:08:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=488) — I, Rob, I'm not being fictitious now.
+- [00:08:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=492) — All right.
+- [00:08:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=493) — Um, and uh, you know, ultimately, as I consider my loved one, ultimately, now, whatever happened in their relationship with God those years ago, that is or is not significant, but I don't know.
+- [00:08:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=512) — Okay, what's ultimately important is today?
+- [00:08:38](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=518) — What's ultimately important is today, does my loved one have a relationship with Jesus Christ?
+- [00:08:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=524) — And that's that's ultimately where we derive our assurance.
+- [00:08:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=528) — Now we'll we'll have a word about the concept and the doctrine of eternal security, because that's some people will attach that to it.
+- [00:08:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=536) — We'll we'll have a word about that a little bit later.
+- [00:08:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=539) — Okay, but but because I'm not talking about did the person lose their salvation, I'm not even talking about that.
+- [00:09:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=548) — I mean, I'm just talking about right now, does my loved one know Jesus?
+- [00:09:21](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=561) — And so God sees the heart, and as I care for, pray for, minister to, love, and talk with my loved one, I want to discern as much as I can so I can properly do those things in my love for them.
+- [00:09:47](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=587) — Now, for me, in the second scenario, goodness, am I am I saved?
+- [00:09:54](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=594) — Am I not saved in all of these struggles?
+- [00:09:57](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=597) — It's just wrecking me.
+- [00:09:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=599) — How can I know?
+- [00:10:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=603) — And so the purpose this morning is not to cause perpetual doubt, but to lay out some things rightly and decisively.
+- [00:10:17](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=617) — For example, you're not saved by works.
+- [00:10:25](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=625) — Hallelujah, or none of us would be there.
+- [00:10:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=630) — Not even in the slightest are we saved by works.
+- [00:10:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=642) — That said, if in the overall mode of my life, there are no works, I'm not saved.
+- [00:11:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=662) — Rob, how can you say that?
+- [00:11:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=664) — I don't say that.
+- [00:11:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=668) — Scripture does.
+- [00:11:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=673) — And so, as we'll also unpack the the question for me to ask when struggling with sin and evaluating the works in my life, isn't to jump right to, oh well goodness, am I saved or not?
+- [00:11:37](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=697) — It's not, did I really make a decision or didn't I?
+- [00:11:40](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=700) — Years ago.
+- [00:11:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=702) — Am I doing enough?
+- [00:11:47](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=707) — It's what kind of faith is in the center of my heart.
+- [00:11:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=716) — Am I devoted to Jesus?
+- [00:11:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=718) — Am I devoted to Jesus?
+- [00:12:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=721) — Am I devoted to Jesus?
+- [00:12:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=725) — Is he my Lord?
+- [00:12:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=729) — Not am I perfect?
+- [00:12:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=730) — That's not the question.
+- [00:12:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=734) — Is Jesus my Lord?
+- [00:12:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=739) — So let's begin to look at our passage.
+- [00:12:24](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=744) — James chapter 2.
+- [00:12:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=746) — First of all, let's give briefly a little bit of background here.
+- [00:12:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=750) — So this is the letter by James.
+- [00:12:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=755) — This James is not one of the two Jameses that are of the twelve original disciples of Jesus.
+- [00:12:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=764) — This James we understand to be the brother or technically half brother of Jesus.
+- [00:12:54](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=774) — Alright.
+- [00:12:55](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=775) — And so we see him mentioned in Mark chapter six, mentioned of James and Joseph and Judas and Simon, brothers of Jesus, sons of Mary and Joseph.
+- [00:13:11](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=791) — They did not apparently originally believe in Jesus or his message.
+- [00:13:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=798) — The Gospel of John relates that to us in John chapter 7.
+- [00:13:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=802) — But also apparently, praise the Lord, James, among other of his brothers, was converted to Jesus, possibly related to a post-resurrection appearance of Jesus, as is particularly related in 1 Corinthians 15, mentioning James.
+- [00:13:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=822) — Okay.
+- [00:13:43](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=823) — James would become a pillar of the church.
+- [00:13:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=828) — And Paul discusses James, the Lord's brother, alright, and evidently he would become a leader of leaders in the church at Jerusalem.
+- [00:14:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=842) — Okay, he was one of the elders there, possibly a prime elder, akin to what we might think of as a senior pastor today.
+- [00:14:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=852) — Alright.
+- [00:14:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=853) — And so this is the James.
+- [00:14:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=855) — So he is writing this letter, then, in a, it is a pastoral kind of a letter, written predominantly to Jewish believers, scattered outside of Jerusalem and Palestine.
+- [00:14:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=872) — And so as a pastoral letter, this is a very practical book.
+- [00:14:39](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=879) — In it, James moves rather quickly from one topic to another topic.
+- [00:14:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=884) — Sometimes he cycles and recycles through them as he teaches and exhorts.
+- [00:14:50](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=890) — Alright.
+- [00:14:50](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=890) — From the outset, James grounds his encouragement in standing strong under trials.
+- [00:15:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=901) — However, it seems that his major concern is that of quote unquote true religion.
+- [00:15:11](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=911) — True religion.
+- [00:15:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=912) — Now sometimes we use the word religion in almost kind of a pejorative way.
+- [00:15:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=918) — Okay, you know, um, like Christianity is a relationship, not a religion.
+- [00:15:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=923) — James is not using it in that same fact.
+- [00:15:25](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=925) — He uses it in the proper way.
+- [00:15:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=927) — Yes, Christianity is a religion, it is a faith, alright, the true faith in the revealed Lord.
+- [00:15:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=935) — Alright.
+- [00:15:36](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=936) — So his major concern seems to be the practice of true religion.
+- [00:15:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=941) — Alright.
+- [00:15:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=942) — And so that's all the background we need for this morning, as we now come to our passage in the second half of chapter two.
+- [00:15:53](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=953) — This passage is a distinct section of instruction within the letter.
+- [00:16:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=960) — All right, on a particular topic.
+- [00:16:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=964) — And the strong teaching is expressed very clearly in verses 14 and verse 17 and verse 26.
+- [00:16:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=975) — In its essence, the message is loud and clear.
+- [00:16:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=979) — It's not a mystery.
+- [00:16:21](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=981) — Faith without works is dead.
+- [00:16:25](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=985) — Now, if you were to be writing that down, I would say don't write it down yet.
+- [00:16:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=988) — Leave a little bit of space before the word faith.
+- [00:16:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=992) — Because he's really saying that a so-called faith without works is dead.
+- [00:16:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1002) — A so-called faith without works is dead.
+- [00:16:47](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1007) — A professed faith without works is dead.
+- [00:16:53](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1013) — Telling us that a genuine faith in Jesus Christ without works is dead.
+- [00:17:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1022) — Because his point is going to be that that doesn't exist.
+- [00:17:07](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1027) — Okay?
+- [00:17:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1028) — A genuine faith in Jesus Christ without works doesn't exist.
+- [00:17:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1034) — Alright.
+- [00:17:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1035) — His point is that a genuine faith in Jesus Christ will produce works.
+- [00:17:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1043) — Period.
+- [00:17:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1047) — So by contrast, this so-called faith, this professed faith without works, James is going to argue that it's not salvific, that it's of no worth, and he's even going to compare it to that of the demons.
+- [00:17:54](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1074) — That type of faith is not a genuine Christian faith.
+- [00:18:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1081) — And the whole dynamic of faith and works still, I think it's because of our human nature that we think we want to just deserve, deserve, earn, we still have a tendency in the evangelical church to confuse this.
+- [00:18:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1102) — Again, we're not talking about when we're talking about maybe taking a look at works.
+- [00:18:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1108) — We're not talking about perfection, and we're not saying that James is condemning a professing believer who struggles or has difficult spiritual times.
+- [00:18:53](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1133) — So the structure of our passage, uh, he's going to introduce his strong truth in verse 14 with a couple of rhetorical questions, and then in verses 15 and 16, he's going to give an example, and then he's going to clearly state his maxim in verse 17.
+- [00:19:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1159) — Verses 18 through 26, he's going to give further argument or explanation, and then he's going to restate the truth with an analogy in verse 2.
+- [00:19:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1174) — So let's take a look.
+- [00:19:38](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1178) — Verses 14 through 17 is our first chunk of the passage.
+- [00:19:43](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1183) — Again, he begins in verse 14 with rhetorical questions, and then in verses 15 and 16, he's going to say kind of for example, and then strongly restate his case in verse 17.
+- [00:19:55](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1195) — Verse 14, what good is it, my brothers, if someone says he is.
+- [00:20:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1200) — Faith, but does not have works.
+- [00:20:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1203) — Can that faith save him?
+- [00:20:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1206) — So let's define terms faith and works.
+- [00:20:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1215) — Faith is internal.
+- [00:20:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1219) — Works are external.
+- [00:20:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1222) — Faith involves belief, trust, and commitment.
+- [00:20:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1233) — Works involve, well, essentially, words and deeds.
+- [00:20:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1244) — A to hone it down in just a little bit more, a biblical salvific faith, a biblical salvific faith involves belief in Jesus as Lord and Savior on terms of the gospel.
+- [00:21:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1264) — And with this belief, again, trust, commitment, love, and devotion.
+- [00:21:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1278) — This is a biblical salvific faith.
+- [00:21:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1286) — Works, then would be the outward manifestation of such Christian faith.
+- [00:21:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1295) — So James is going to start off by saying, look, anyone can say or claim they have faith, and he's even going to say, you might even be able to articulate certain things about your faith.
+- [00:21:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1309) — But we're going to notice right away.
+- [00:21:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1312) — James again is not arguing for salvation by faith and works.
+- [00:22:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1324) — And we we see this in his rhetorical questions in verse 14.
+- [00:22:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1332) — The first question, he does not ask, what good is it if someone has faith but does not have works?
+- [00:22:25](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1345) — I just left something really important out.
+- [00:22:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1348) — He says, What good is it, my brothers, if someone says he has faith but does not have works?
+- [00:22:36](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1356) — In other words, someone who claims he has faith but doesn't have works.
+- [00:22:51](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1371) — But such person might say he has faith, but his works demonstrate something else.
+- [00:23:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1389) — In the second question, he doesn't ask, can faith by itself save him?
+- [00:23:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1400) — He asks, can that faith save him?
+- [00:23:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1406) — This is a so-called faith that doesn't produce works.
+- [00:23:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1414) — Can that faith save him?
+- [00:23:38](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1418) — No.
+- [00:23:55](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1435) — We haven't got there yet, but we will.
+- [00:23:57](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1437) — Okay.
+- [00:23:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1438) — And in comparing it to Paul's use of the word justified or justification.
+- [00:24:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1448) — And trying to equate the terms when they're used differently.
+- [00:24:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1454) — We'll bring this out.
+- [00:24:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1455) — We'll bring this out.
+- [00:24:16](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1456) — Okay?
+- [00:24:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1459) — There is no contradiction.
+- [00:24:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1462) — Verses 15 and 16, we see, we see, for example, here we that James is going to give us, we see empty words with no corresponding action.
+- [00:24:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1473) — If a brother or sister is poorly clothed and lacking in daily food, and one of you says to them, go in peace, be warmed and filled, without giving them the things needed for the body, what good is that?
+- [00:24:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1488) — And so the emptiness of these words reveals the true heart of the speaker.
+- [00:24:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1496) — He says, What good is that?
+- [00:24:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1498) — What benefit is it?
+- [00:25:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1500) — What use is it?
+- [00:25:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1502) — That's a rhetorical question.
+- [00:25:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1503) — Again, the answer being none.
+- [00:25:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1509) — And if you look just a little bit closer, you don't have to look very close, it's right out here for us to see.
+- [00:25:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1514) — This isn't just, this isn't even just a so-called faith or a worthless faith.
+- [00:25:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1519) — This is a disingenuous, disingenuous faith.
+- [00:25:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1523) — The person said, go in peace, be warned, but his wish wasn't genuine, as his lack of action demonstrated.
+- [00:25:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1535) — We could relate this to Jesus' words in Matthew 7 21, where he says, Not everyone who says to me, Lord, Lord will enter the kingdom of heaven, but the one who does the will of my Father who is in heaven.
+- [00:25:47](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1547) — Now, this doesn't mean, oh, you just got to start obeying.
+- [00:25:51](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1551) — You just got to start doing these things.
+- [00:25:54](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1554) — This is saying that if you're not doing any of these things, Jesus isn't your Lord.
+- [00:26:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1563) — You might think of 1 John 3, where the Apostle John and that epistle relates to us, how can you, and I'm paraphrasing, if you see your brother in need and you have the material possessions to help, but you do not, how can you say the love of God is in you?
+- [00:26:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1587) — So James's beef, if you will, isn't merely a lack of works, it's a dead faith, a worthless faith, a false faith, a disingenuous faith that's demonstrated by lack of works.
+- [00:26:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1608) — Verse 17.
+- [00:26:51](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1611) — So also faith by itself, if it does not have works, is dead.
+- [00:26:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1619) — This is the central statement of the passage.
+- [00:27:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1622) — And it's specific.
+- [00:27:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1625) — It's a statement about faith.
+- [00:27:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1628) — Faith by itself, that is the so-called faith, is dead if it does not show works.
+- [00:27:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1640) — You have a dead faith, not a faith that is spiritually alive.
+- [00:27:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1646) — Again, he's not saying faith by itself is not enough.
+- [00:27:31](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1651) — Genuine faith by itself is not enough.
+- [00:27:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1653) — But without works, your faith is false, worthless, and dead.
+- [00:28:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1682) — Starting in verse 18, when he says, I will show you my faith by faith.
+- [00:28:07](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1687) — By my works.
+- [00:28:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1689) — The genuineness of faith is what's in play.
+- [00:28:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1692) — Is one's faith, dead or alive.
+- [00:28:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1695) — Is one's profession of Christ genuine?
+- [00:28:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1698) — James's litmus test here is the presence of godly works.
+- [00:28:24](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1704) — He's getting at, having not used it yet, but getting at his usage of the term justified.
+- [00:28:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1713) — We'll see that in a minute.
+- [00:28:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1715) — He says, Can such faith save?
+- [00:28:39](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1719) — Consider the works.
+- [00:28:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1722) — Now, even at this point, pause for three seconds and say it may, it can still sound like this is a works based salvation, and we're just using a semantic a semantic trick.
+- [00:29:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1740) — But no, no, you are saved by faith, not works.
+- [00:29:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1755) — We'll continue to stake out this relationship some more.
+- [00:29:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1759) — All right.
+- [00:29:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1762) — In verses 18 to 26, James explains further.
+- [00:29:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1766) — Verse 18, but someone will say, You have faith, and I have works.
+- [00:29:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1772) — Show me your faith apart from your works, and I will show you my faith by my works.
+- [00:29:39](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1779) — Now, James is punctuating his point with a hypothetical dialogue.
+- [00:29:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1785) — All right.
+- [00:29:46](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1786) — Now, if you have some different translations, respected good translations, you might find that the locations of the quotation marks are not consistent across these translations.
+- [00:30:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1804) — And looking close at who's saying what to whom when it may become a little bit fuzzy, all right.
+- [00:30:17](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1817) — But the message of it, the point of it, is still no mystery.
+- [00:30:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1826) — In fact, here's a news flash for you.
+- [00:30:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1828) — In the original Greek, there were no quotation marks.
+- [00:30:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1834) — So the editors have supplied quotation marks to help us to track with the supposed dialogue.
+- [00:30:43](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1843) — But not all of the editors or translators agree on the placements of those quotation marks.
+- [00:30:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1849) — That's okay.
+- [00:30:50](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1850) — Either way, it doesn't diminish the clear purpose of the text here.
+- [00:30:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1858) — Irregardless, the point could be more clear.
+- [00:31:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1860) — James's hypothetical friend is asserting that he has faith against James' works, to which James retorts that he will show or that he does show his faith by his works, implying that his friend's faith is merely superficial.
+- [00:31:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1886) — Verse 19.
+- [00:31:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1889) — Furthermore, this so-called faith, even if it rose to the level of intellectual ascent, it's still no better than even that of the demons.
+- [00:31:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1901) — You believe, here's what he says you believe that God is one.
+- [00:31:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1905) — You do well, even the demons believe, and shudder.
+- [00:31:53](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1913) — You believe that God is one.
+- [00:31:55](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1915) — This is surely a reference to the what's called the Jewish Shema, this core declaration of faith.
+- [00:32:07](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1927) — For the Jews from the Old Testament from Deuteronomy chapter 6.
+- [00:32:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1930) — Alright.
+- [00:32:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1932) — And the irony, there's some irony that's that's in there, a little bit veiled, is in that passage in Deuteronomy 6.
+- [00:32:21](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1941) — Okay, it immediately talks about how they are to love the Lord their God and keep his commands.
+- [00:32:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1952) — You believe that God is one.
+- [00:32:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1955) — So they've only gotten as far as the intellectual statement, the ascent to a proposition, if you will.
+- [00:32:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1965) — All right.
+- [00:32:46](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1966) — And then James says, you do well, you do well.
+- [00:32:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1969) — Now that could be taken in one of two ways.
+- [00:32:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1972) — You do well, meaning that's a good start, all right.
+- [00:32:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1978) — It's not faith, but that's a good start.
+- [00:33:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1984) — All right, it's lacking the devotion and the trust and the commitment and the love.
+- [00:33:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1990) — Or James may mean it in a rather sarcastic manner.
+- [00:33:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=1995) — He may mean it, well, hooray for you.
+- [00:33:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2000) — Whoopdy do.
+- [00:33:21](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2001) — Even the even the demons have gotten that far.
+- [00:33:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2006) — Yet they shudder.
+- [00:33:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2008) — What do the demons lack?
+- [00:33:31](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2011) — Demons lack genuine faith, a belief that rules their heart, repentance, the lordship of Christ, devotion to the Lord.
+- [00:33:51](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2031) — It's impossible to have that kind of devotion and it not show up.
+- [00:33:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2039) — The demons know this and they shudder.
+- [00:34:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2041) — Their destiny is sealed.
+- [00:34:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2045) — Yet there are people around us with false faith, with as yet the same destiny, and may not even realize.
+- [00:34:24](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2064) — Verse 20.
+- [00:34:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2067) — Now, James will shift to arguing his truth based on the scriptures they already know.
+- [00:34:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2075) — The Old Testament.
+- [00:34:37](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2077) — Verse 20, do you want to be shown, you foolish person, that faith apart from works is useless?
+- [00:34:46](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2086) — This so-called faith, this faith that one says he has, because again, he's not arguing that a genuine devotion to the Lord is without works, or that it is useless.
+- [00:35:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2105) — So in verses 21 through 24, he gives us two examples in their history.
+- [00:35:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2115) — We have the forefather of their nation, Abraham, and we have the prostitute, Rahab.
+- [00:35:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2123) — Verse 21, was not Abraham our father justified by works when he offered up his son Isaac on the altar.
+- [00:35:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2134) — So James is going to hold up Abraham as an illustration.
+- [00:35:37](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2137) — And he had, yeah, here we see his use of the term justified.
+- [00:35:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2144) — But we can't responsibly read into this term, something that is contrary to what James has already been so.
+- [00:36:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2166) — Forcefully establishing.
+- [00:36:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2173) — James's use of justified is not identical to Paul's use of the term.
+- [00:36:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2187) — Now, this should not trouble us.
+- [00:36:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2194) — Just as in general, and true of scripture, for sure, we have words that are used in different places and in different contexts that don't convey always the identical meaning.
+- [00:36:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2216) — Now you might say, yeah, but this is an important word.
+- [00:36:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2219) — The important words, surely they would.
+- [00:37:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2223) — No.
+- [00:37:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2225) — For example, the word world as we encounter it in scripture.
+- [00:37:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2230) — And that's an important word.
+- [00:37:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2232) — Word.
+- [00:37:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2233) — World, all right.
+- [00:37:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2235) — It might mean the terra firma, it might mean all of creation, and it might mean all of humanity.
+- [00:37:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2246) — And the differences in its usage becomes clear by way of the context.
+- [00:37:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2253) — And those differences are really important.
+- [00:37:37](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2257) — They're doctrinally important.
+- [00:37:38](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2258) — Another word, flesh.
+- [00:37:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2261) — Flesh is another word that's used a couple of different and significant ways in understanding the theology of the New Testament.
+- [00:37:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2272) — Another word, okay, let's use another really important word, the word sanctification or sanctify.
+- [00:37:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2279) — That's a very important, we might say, theological term, biblical term, infused with important meaning for our faith.
+- [00:38:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2288) — But it's not always used in the same way in the New Testament.
+- [00:38:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2294) — Here's another important word, saved.
+- [00:38:17](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2297) — Is that an important word?
+- [00:38:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2300) — Saved.
+- [00:38:21](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2301) — The word saved or salvation is not always used in the same way, having the exact identical meaning every time it occurs.
+- [00:38:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2313) — It is no trouble.
+- [00:39:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2362) — Come back to this.
+- [00:39:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2362) — Keep going.
+- [00:39:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2363) — Verse 22.
+- [00:39:25](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2365) — We see that Abraham's faith was active along with his works.
+- [00:39:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2369) — In other words, his faith was acting with or in his works.
+- [00:39:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2374) — Works are the expression of an active faith, a faith that is spiritually alive.
+- [00:39:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2381) — And then it says that his faith was completed by his works.
+- [00:39:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2389) — Folks, I'm not trying to sound like a broken record, but we've got to absolutely get this.
+- [00:39:54](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2394) — And we've got to be able to explain this to the people that we love after we leave here.
+- [00:40:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2401) — Faith and works are distinct.
+- [00:40:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2403) — Faith and works are distinct.
+- [00:40:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2408) — Here, the works of the outgrowth of a genuine faith.
+- [00:40:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2413) — So while distinct, they're inseparable.
+- [00:40:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2420) — Abraham, as James is relating, Abraham's offering of Isaac on the altar was not merely an act of sterile, dutiful obedience, but it was an act of faith.
+- [00:40:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2442) — This work was an exercise of his faith.
+- [00:40:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2448) — So there's no contrast between faith and works.
+- [00:40:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2452) — The real contrast, James is showing us is the contrast between a genuine faith and a so-called faith.
+- [00:41:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2462) — A faith that has works, faith that produces works, and a faith that has no works.
+- [00:41:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2468) — And the faith without works is an incomplete faith.
+- [00:41:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2475) — Now, to be clear, by incomplete, when I say an incomplete faith, I'm not talking about, and James is not talking about the faith of a baby Christian or an immature believer.
+- [00:41:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2489) — He's talking about the faith of a non-believer.
+- [00:41:36](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2496) — So in verse twenty three, he peels this back to the core of Salvitic faith.
+- [00:41:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2505) — And scripture was fulfilled that says Abraham believed God, and it was counted to him as righteousness.
+- [00:41:53](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2513) — Here he's quoting from Genesis chapter 15.
+- [00:41:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2518) — And when he says it was credited to him as righteousness, here, this is justification as Paul uses it.
+- [00:42:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2532) — Paul uses the same example.
+- [00:42:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2534) — We'll see it, and says, This is justification, as Paul uses the term, and as we more often use the term, being counted or declared as righteous.
+- [00:42:31](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2551) — James doesn't disagree with Paul, praise the Lord.
+- [00:42:36](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2556) — This is the Holy Spirit writing through both of them, but there is no disagreement, there's no shade of disagreement.
+- [00:42:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2568) — Abraham then was clearly saved by faith, which was manifest in his work of offering Isaac.
+- [00:43:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2582) — James puts this as completing his faith, so to speak, without manifest works, any so-called faith, so-called faith is incomplete and illegitimate.
+- [00:43:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2594) — The works complete the picture of saving faith.
+- [00:43:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2599) — And the scripture was fulfilled.
+- [00:43:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2602) — Now, this is an interesting phrase here, because when he says the scripture was fulfilled, he does not mean this in a prophetic sense, like a prophecy has been fulfilled.
+- [00:43:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2614) — He's talking about it that it was fully realized.
+- [00:43:38](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2618) — What's what do we mean here?
+- [00:43:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2621) — Okay, as James is giving us the picture here in the illustration, Abraham was credited as righteousness from Genesis chapter 15.
+- [00:43:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2638) — And in Genesis chapter 22, we read of Abraham taking Isaac up the mountain to offer him, and the Lord providing the sacrifice.
+- [00:44:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2650) — So the scripture, the scripture, Genesis 15, that relates to us of Abraham's belief and God crediting it to him as righteousness comes to be fully realized or fulfilled in Genesis 22 when Abraham offers Isaac on the altar.
+- [00:44:39](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2679) — And so verse 24 here, you see that a person is justified as James uses the term by works and not by faith alone.
+- [00:44:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2692) — Now, for some, that's the gotcha verse.
+- [00:44:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2696) — No, no, no, no, no.
+- [00:44:57](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2697) — You're saved by faith and works.
+- [00:44:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2699) — It says it right there.
+- [00:45:02](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2702) — But now we can see that that is not the case at all.
+- [00:45:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2708) — In view of a the full force, the full force of James's argument here.
+- [00:45:16](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2716) — And second, how we now see James's use of justification, and how it's not identical to Paul's usage of that term.
+- [00:45:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2728) — So, yeah, you could you could rip this verse right out of context and make it say something that's completely separated from James's complete argument here, and in terms of an inaccurate definition of James's term justified, and which would make it completely in contrast to the whole rest of God breathed scripture.
+- [00:46:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2763) — It's not Paul versus James, it's all from God.
+- [00:46:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2766) — So now, that said, let's let's take just a moment and see how Paul addresses this.
+- [00:46:11](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2771) — Okay.
+- [00:46:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2772) — Turn to Romans.
+- [00:46:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2773) — Turn to Romans chapter 3.
+- [00:46:15](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2775) — Romans chapter 3.
+- [00:46:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2783) — Oftentimes Paul is going to use the phrase works of the law.
+- [00:46:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2789) — And that's because Paul is writing to address an idea or an assumption of the Jews that by doing the works of the law, the works of the Mosaic law, that's where they find their assurance of favor with God and salvation.
+- [00:46:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2809) — And Paul's going to say, no, works of the law don't do it.
+- [00:46:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2812) — But by extension, it's about all works, any human work whatsoever.
+- [00:46:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2819) — Alright.
+- [00:46:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2819) — And Paul does make this clear as well.
+- [00:47:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2821) — Sometimes he doesn't use works of the law.
+- [00:47:04](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2824) — He's talking about all works.
+- [00:47:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2826) — And his example of Abraham is prior to the Mosaic Law, so he's talking about human works.
+- [00:47:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2833) — Romans chapter 3.
+- [00:47:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2834) — If you look at verse 9, what then are we Jews any better off?
+- [00:47:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2840) — No, not at all.
+- [00:47:21](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2841) — For we have already charged that all, both Jews and Greeks, are under sin.
+- [00:47:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2846) — So he's saying there is no advantage to being a Jew.
+- [00:47:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2850) — Now, another place he's going to talk about a certain advantage of being a Jew in terms of revelation.
+- [00:47:39](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2859) — He provides an example.
+- [00:47:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2862) — But in terms of justification, no, no advantage.
+- [00:47:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2865) — We're all under sin.
+- [00:47:47](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2867) — Jump to verse 20.
+- [00:47:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2869) — For by works of the law, no human being will be justified in his sight, since through the law comes knowledge of sin.
+- [00:47:57](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2877) — But now the righteousness of God has been manifested apart from the law, although the law and the prophets bear witness to it, the righteousness of God through faith in Jesus Christ for all.
+- [00:48:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2890) — Who believe.
+- [00:48:11](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2891) — For there is no distinction, for all have sinned and fall short of the glory of God, and are justified by his grace as a gift through the redemption that is in Christ Jesus, whom God put forward as a propitiation by his blood to be received by faith.
+- [00:48:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2909) — This was to show God's righteousness, God's righteousness, because in his divine forbearance, he had passed over the former sins.
+- [00:48:37](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2917) — It was to show his righteousness at the present time, so that he might be just and the justifier of the one who has faith in Jesus, justified, the one who declares us righteous.
+- [00:48:53](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2933) — Verse 27, then what becomes of our boasting?
+- [00:48:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2936) — It is excluded by what kind of law?
+- [00:48:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2939) — By a law of works?
+- [00:49:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2941) — No, but by the law of faith.
+- [00:49:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2943) — For behold that one is justified by faith apart from works of the law.
+- [00:49:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2948) — Now jump over to chapter 4, verse 1.
+- [00:49:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2952) — What then shall we say was gained by Abraham, our forefather according to the flesh?
+- [00:49:19](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2959) — For if Abraham was justified by works, he has not works of the law, just works.
+- [00:49:25](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2965) — He has something to boast about, but not before God.
+- [00:49:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2968) — For what does the scripture say?
+- [00:49:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2970) — Abraham believed God and it was counted to him as righteousness.
+- [00:49:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2975) — Wow, the same model that James uses.
+- [00:49:39](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2979) — Now to the one who works, his wages are not counted as a gift, but as is due.
+- [00:49:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2984) — And to the one who does not work but believes in him who justifies the ungodly, his faith is counted as righteousness.
+- [00:49:55](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=2995) — Oh, we could read so much more in this chapter, but uh one of my very favorite verses is chapter 5, verse 1.
+- [00:50:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3001) — Therefore, since we have been justified by faith, we have peace with God through our Lord Jesus Christ.
+- [00:50:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3009) — Amen and amen.
+- [00:50:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3010) — There's no conflict whatsoever.
+- [00:50:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3012) — Paul says, by the Holy Spirit, you are saved by faith, not works.
+- [00:50:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3018) — You can't earn it.
+- [00:50:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3022) — Such faith produces works.
+- [00:50:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3028) — Praise God, both of these are in the Bible.
+- [00:50:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3030) — These are our scriptures.
+- [00:50:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3034) — Paul consistently expresses this.
+- [00:50:36](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3036) — We have the beautiful verses in Ephesians 2, 8 and 9, for by grace you have been saved through faith, and this not of your own doing.
+- [00:50:43](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3043) — It is the gift of God, not a result of works, so that no one may boast.
+- [00:50:57](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3057) — In verse 25.
+- [00:50:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3058) — And in the same way was not also Rahab the prostitute justified by works when she received the messengers and sent them out by another way.
+- [00:51:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3066) — It's the same sense.
+- [00:51:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3069) — Her belief has been credited as righteousness, but also her works are the proof of her faith.
+- [00:51:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3080) — So she is justified.
+- [00:51:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3082) — In the chapter of the New Testament that is sometimes called the hall of faith.
+- [00:51:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3087) — That's Hebrews chapter 11.
+- [00:51:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3089) — You don't have to turn there because I'll be very quick.
+- [00:51:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3093) — Verse 17 of Hebrews 11.
+- [00:51:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3095) — By faith, Abraham, when he was tested, offered up Isaac.
+- [00:51:40](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3100) — And then in verse 31, the writer says, By faith, Rahab, the prostitute, did not perish with those who were disobedient, because she had given a friendly welcome to the spies.
+- [00:51:55](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3115) — And so, verse 26.
+- [00:52:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3121) — Here, James concludes with a restatement of the truth that he's already posed.
+- [00:52:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3129) — With rhetorical questions in verse 14.
+- [00:52:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3133) — And then again in verse 17 here by way of analogy.
+- [00:52:21](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3141) — For as the body apart from the spirit is dead, so also faith apart from works is dead.
+- [00:52:28](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3148) — Now there's always a danger of taking an analogy too far.
+- [00:52:31](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3151) — This is not to say that as the spirit gives life to the body, so works give life to faith.
+- [00:52:39](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3159) — That's not the analogy that has actually nothing to do with what he has already brought forth.
+- [00:52:49](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3169) — It is simply to say that a faith without works is a dead faith, as the body without the spirit is too dead.
+- [00:53:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3181) — So we praise the Lord for his word and this teaching.
+- [00:53:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3185) — And now in our last couple of minutes, I want to drill down a little bit more on this relationship of faith and works.
+- [00:53:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3198) — Salvation is a gift of God's grace, received by faith, not works.
+- [00:53:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3209) — A genuine salvific faith produces works.
+- [00:53:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3212) — Salvific faith, salvific faith.
+- [00:53:36](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3216) — What you know, and the posture of your heart.
+- [00:53:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3221) — This is a biblical Christian faith.
+- [00:53:47](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3227) — What you know, belief in who Jesus is, and the gospel of our redemption.
+- [00:53:56](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3236) — The posture of your heart, trust in and commitment to Jesus, as Lord.
+- [00:54:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3248) — In a word, devotion.
+- [00:54:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3252) — Devotion.
+- [00:54:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3254) — Do you love Jesus?
+- [00:54:16](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3256) — Do I love Jesus as my Lord?
+- [00:54:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3262) — Works then, works then.
+- [00:54:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3263) — Again, the fruit that springs from my devotion.
+- [00:54:29](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3269) — Such as spiritual disciplines of prayer, Bible study unto spiritual growth, love for the brotherhood, the body of Christ, the community of local church, sacrificial love for brothers and sisters, then for neighbors, and the loss, the desire to share the gospel, the spiritual fruit that we may have a memory verse from Galatians 5, the fruit of the Spirit, love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control, fruit.
+- [00:55:11](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3311) — Here's the takeaway, though.
+- [00:55:16](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3316) — The application of James 2, the application of James 2, it is not a rubric through which to evaluate each day of my life.
+- [00:55:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3330) — Oh, did I have works?
+- [00:55:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3332) — Do I have a real faith?
+- [00:55:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3334) — Every day, every moment, every hour.
+- [00:55:36](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3336) — It's he's talking about the mode of a person's life.
+- [00:55:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3342) — Sin is serious.
+- [00:55:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3348) — But yes, our Christian lives are messy.
+- [00:55:50](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3350) — We have rough days, we have rough seasons, we struggle.
+- [00:55:59](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3359) — But on the other hand, then there's this temptation.
+- [00:56:03](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3363) — Well, not the other hand, this is really the same hand.
+- [00:56:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3365) — There's then this temptation to become legalistic.
+- [00:56:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3369) — If I'm if I'm not doing enough for Christ, maybe I'm not saved.
+- [00:56:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3372) — If I keep falling into sin, maybe I'm not saved.
+- [00:56:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3374) — If I'm not having my quiet time seven for seven every week, maybe I'm not really saved.
+- [00:56:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3382) — I feel God is distant these days.
+- [00:56:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3386) — Maybe I'm not really saved.
+- [00:56:30](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3390) — Boy, did I mess that up.
+- [00:56:33](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3393) — Maybe I'm not really saved.
+- [00:56:37](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3397) — Don't do this, brothers and sisters.
+- [00:56:40](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3400) — Don't do this.
+- [00:56:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3402) — That's not the point.
+- [00:56:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3404) — Don't jump from my works to maybe I'm not saved, maybe I'm not saved.
+- [00:56:55](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3415) — Do this.
+- [00:57:00](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3420) — As I consider those things and other things like that.
+- [00:57:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3426) — Where's my devotion?
+- [00:57:11](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3431) — Where's my devotion?
+- [00:57:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3433) — When I have a bad day, when I have a bad day, I still know Jesus is my Lord.
+- [00:57:27](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3447) — And it breaks my heart.
+- [00:57:32](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3452) — Maybe even a season.
+- [00:57:34](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3454) — But Jesus is my Lord.
+- [00:57:38](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3458) — I might even be mad, which I have no excuse for.
+- [00:57:46](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3466) — But I might be.
+- [00:57:48](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3468) — But I still know Jesus is my Lord.
+- [00:57:54](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3474) — I have nothing without Jesus.
+- [00:57:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3478) — I have no hope without Jesus.
+- [00:58:01](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3481) — And my world is crazy right now.
+- [00:58:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3485) — But I'm nothing without Jesus.
+- [00:58:10](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3490) — That's my devotion.
+- [00:58:12](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3492) — That's where I rest.
+- [00:58:16](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3496) — Now, on the other hand, if my mode of thinking is so what?
+- [00:58:23](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3503) — I don't care.
+- [00:58:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3506) — You know, maybe I'll figure it out later.
+- [00:58:31](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3511) — And over the course of my days in the ebb and flow of life, that's what it looks like.
+- [00:58:42](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3522) — Where's my devotion?
+- [00:58:47](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3527) — Because as a child of God, my works can clue me into where I need to do business with the Lord.
+- [00:58:58](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3538) — But if there's never any works, and there's never any conviction, and that rest isn't there.
+- [00:59:13](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3553) — I need the gospel.
+- [00:59:18](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3558) — I need the gospel.
+- [00:59:20](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3560) — So don't fool yourself.
+- [00:59:22](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3562) — Don't fool yourself.
+- [00:59:26](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3566) — Tim and Jim and Jen that I mentioned at the beginning, as you think of your loved ones, be concerned for their souls.
+- [00:59:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3575) — Be concerned for the souls of your loved ones.
+- [00:59:38](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3578) — Pray for them, love them, talk to them.
+- [00:59:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3585) — The doctrine of eternal security is not.
+- [01:00:09](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3609) — Whether that's two steps ahead and one step back from time to time.
+- [01:00:14](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3614) — If you're not, if you don't persevere, you're not his child.
+- [01:00:25](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3625) — We have to have discernment as we love our loved ones.
+- [01:00:31](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3631) — And as we take our own faith.
+- [01:00:35](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3635) — What business do you need to do with the Lord?
+- [01:00:41](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3641) — Let's be ready to share the gospel.
+- [01:00:44](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3644) — Let's pray.
+- [01:00:45](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3645) — Lord, we thank you for this morning, your gifts, your goodness, your grace, your word.
+- [01:00:52](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3652) — And as we are going to sing a song of devotion to you in response, have your way with us today, and let us grow in our own faith and our own understanding.
+- [01:01:05](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3665) — We love you and we pray.
+- [01:01:06](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3666) — All these things for your glory.
+- [01:01:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3668) — In Jesus' name.
+- [01:01:08](https://www.youtube.com/watch?v=vDXKDTnG-Jo&t=3668) — Amen.

@@ -1,0 +1,310 @@
+---
+title: "How Long O Lord?"
+passage: "Psalm 13"
+youtube: "https://www.youtube.com/watch?v=XWge_ZifEDg"
+speaker: "Rob Tompkins"
+date: 2024-05-26
+church: "Sardis Baptist Church"
+---
+
+# How Long O Lord?
+
+[Watch on YouTube](https://www.youtube.com/watch?v=XWge_ZifEDg)
+
+**Passage:** Psalm 13
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=XWge_ZifEDg&t=0) — So, as Pastor Mike has been taking us this year in his preaching through the Gospel of John, as I've had the occasion to preach, what I've been doing is we've sort of been skipping a rock across the book of Psalms.
+- [00:00:17](https://www.youtube.com/watch?v=XWge_ZifEDg&t=17) — And so we're going to be in Psalm 13 this morning.
+- [00:00:22](https://www.youtube.com/watch?v=XWge_ZifEDg&t=22) — So I'm going to encourage you to go ahead and grab your Bible.
+- [00:00:25](https://www.youtube.com/watch?v=XWge_ZifEDg&t=25) — If by chance you forgot your Bible, don't have your Bible today.
+- [00:00:28](https://www.youtube.com/watch?v=XWge_ZifEDg&t=28) — We have Bibles in the Purex that we'd love for you to grab one of those, and you can find the book of Psalms.
+- [00:00:34](https://www.youtube.com/watch?v=XWge_ZifEDg&t=34) — It's usually pretty much right smack in the middle of that book, that holy scriptures.
+- [00:00:39](https://www.youtube.com/watch?v=XWge_ZifEDg&t=39) — We're going to be in Psalm 13 today.
+- [00:00:43](https://www.youtube.com/watch?v=XWge_ZifEDg&t=43) — And so if you want to turn there, we're going to begin by reading this psalm.
+- [00:00:47](https://www.youtube.com/watch?v=XWge_ZifEDg&t=47) — So follow along as I read.
+- [00:00:58](https://www.youtube.com/watch?v=XWge_ZifEDg&t=58) — Alright.
+- [00:01:00](https://www.youtube.com/watch?v=XWge_ZifEDg&t=60) — How long, O Lord, will you forget me forever?
+- [00:01:04](https://www.youtube.com/watch?v=XWge_ZifEDg&t=64) — How long will you hide your face from me?
+- [00:01:07](https://www.youtube.com/watch?v=XWge_ZifEDg&t=67) — How long must I take counsel in my soul and have sorrow in my heart all the day?
+- [00:01:14](https://www.youtube.com/watch?v=XWge_ZifEDg&t=74) — How long shall my enemy be exalted over me?
+- [00:01:18](https://www.youtube.com/watch?v=XWge_ZifEDg&t=78) — Consider and answer me, O Lord my God, light up my eyes, lest I sleep the sleep of death, lest my enemies say I have prevailed over him, lest my foes rejoice because I am shaken.
+- [00:01:32](https://www.youtube.com/watch?v=XWge_ZifEDg&t=92) — But I have trusted in your steadfast love.
+- [00:01:36](https://www.youtube.com/watch?v=XWge_ZifEDg&t=96) — My heart shall rejoice in your salvation.
+- [00:01:39](https://www.youtube.com/watch?v=XWge_ZifEDg&t=99) — I will sing to the Lord, because he has dealt bountifully with me.
+- [00:01:46](https://www.youtube.com/watch?v=XWge_ZifEDg&t=106) — Amen.
+- [00:01:47](https://www.youtube.com/watch?v=XWge_ZifEDg&t=107) — Let's pray once again.
+- [00:01:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=108) — Lord, we're so thankful for your holy word.
+- [00:01:51](https://www.youtube.com/watch?v=XWge_ZifEDg&t=111) — And as we look at this psalm today, we pray that you'll bless us, that your spirit will work in us, Lord God, for your purposes.
+- [00:02:01](https://www.youtube.com/watch?v=XWge_ZifEDg&t=121) — We delight in your word, Lord, in your presence together as we fellowship and worship together.
+- [00:02:06](https://www.youtube.com/watch?v=XWge_ZifEDg&t=126) — And now as we look into your word today, we love you and we praise you.
+- [00:02:11](https://www.youtube.com/watch?v=XWge_ZifEDg&t=131) — In Jesus' name we pray.
+- [00:02:12](https://www.youtube.com/watch?v=XWge_ZifEDg&t=132) — Amen.
+- [00:02:20](https://www.youtube.com/watch?v=XWge_ZifEDg&t=140) — So in this third message that I've brought now from the book of Psalms, what I want to do, I want to review just a couple of points because they're going to be very pertinent to this morning.
+- [00:02:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=155) — First of all, you may recall that the Psalms record expressions that were prayed and proclaimed and sung and taken together, they reflect not only a robust theology of God, but also a full range of genuine human experience.
+- [00:02:59](https://www.youtube.com/watch?v=XWge_ZifEDg&t=179) — In the Psalms, we read of expressions of sublime joy to deep despondency.
+- [00:03:05](https://www.youtube.com/watch?v=XWge_ZifEDg&t=185) — We find victory and celebration and defeat and despair.
+- [00:03:11](https://www.youtube.com/watch?v=XWge_ZifEDg&t=191) — We find frustration and anxiety and hope and strength.
+- [00:03:16](https://www.youtube.com/watch?v=XWge_ZifEDg&t=196) — In the Psalms, we find uncertainty and doubt as well as competence and trust.
+- [00:03:24](https://www.youtube.com/watch?v=XWge_ZifEDg&t=204) — We even find in the Psalms conviction and repentance unto righteousness and even God's favor.
+- [00:03:46](https://www.youtube.com/watch?v=XWge_ZifEDg&t=226) — So little also review or note here, when you're looking at a given psalm, there will oftentimes be a heading at the top of that psalm before verse 1 begins.
+- [00:04:05](https://www.youtube.com/watch?v=XWge_ZifEDg&t=245) — Now, in some of your printed Bibles, there may be a couple of headings.
+- [00:04:09](https://www.youtube.com/watch?v=XWge_ZifEDg&t=249) — There may be something that the editors of that particular Bible edition have supplied to sort of give a bit of a title to the psalm.
+- [00:04:23](https://www.youtube.com/watch?v=XWge_ZifEDg&t=263) — But usually in a smaller font, you will see, as there is on Psalm 13, a heading as well.
+- [00:04:30](https://www.youtube.com/watch?v=XWge_ZifEDg&t=270) — For example, in this Psalm, and I didn't read it, but it is actually a part of the Hebrew text.
+- [00:04:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=275) — In this Psalm, that heading is to the choir master.
+- [00:04:39](https://www.youtube.com/watch?v=XWge_ZifEDg&t=279) — A Psalm of David.
+- [00:04:42](https://www.youtube.com/watch?v=XWge_ZifEDg&t=282) — Many, many of the Psalms have a heading.
+- [00:04:45](https://www.youtube.com/watch?v=XWge_ZifEDg&t=285) — Most of them are very short, some of them are a little bit longer.
+- [00:04:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=288) — And as I mentioned a second ago, several of them even contain information about the circumstances surrounding the origin of that psalm.
+- [00:04:57](https://www.youtube.com/watch?v=XWge_ZifEDg&t=297) — For example, turn to a few pages over to Psalm 34.
+- [00:05:02](https://www.youtube.com/watch?v=XWge_ZifEDg&t=302) — Turn to Psalm 34.
+- [00:05:04](https://www.youtube.com/watch?v=XWge_ZifEDg&t=304) — I just want to point out the heading that is there.
+- [00:05:07](https://www.youtube.com/watch?v=XWge_ZifEDg&t=307) — Again, this heading that is a part of the biblical text, but it actually proceeds verse 1.
+- [00:05:14](https://www.youtube.com/watch?v=XWge_ZifEDg&t=314) — In Psalm 34, we can read of David when he changed his behavior before Abimelech so that he drove him out and he went away.
+- [00:05:25](https://www.youtube.com/watch?v=XWge_ZifEDg&t=325) — They've supplied some of the context that's behind the composition of this Psalm.
+- [00:05:30](https://www.youtube.com/watch?v=XWge_ZifEDg&t=330) — Now we understand all the Psalms are inspired by God through the agency of man, many of them through David.
+- [00:05:38](https://www.youtube.com/watch?v=XWge_ZifEDg&t=338) — Go over a few more pages to Psalm number 54, Psalm number 54.
+- [00:05:45](https://www.youtube.com/watch?v=XWge_ZifEDg&t=345) — We read in the heading of Psalm 54 to the choir master with stringed instruments, a mascot of David.
+- [00:05:54](https://www.youtube.com/watch?v=XWge_ZifEDg&t=354) — But then this context, when the Ziphites went and told Saul is not David hiding among us.
+- [00:06:04](https://www.youtube.com/watch?v=XWge_ZifEDg&t=364) — And then maybe on the same page, or maybe you have to turn a page over just to number 56, number 56.
+- [00:06:12](https://www.youtube.com/watch?v=XWge_ZifEDg&t=372) — Another.
+- [00:06:27](https://www.youtube.com/watch?v=XWge_ZifEDg&t=387) — Sometimes the references to a mascell or a midcom has to do with perhaps the rhythm that they would sing it to or a particular tune.
+- [00:06:36](https://www.youtube.com/watch?v=XWge_ZifEDg&t=396) — Those are also lost to us today.
+- [00:06:37](https://www.youtube.com/watch?v=XWge_ZifEDg&t=397) — But now we have this context given as well at the heading of 56.
+- [00:06:41](https://www.youtube.com/watch?v=XWge_ZifEDg&t=401) — When the Philistines seized him, David in Gath.
+- [00:06:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=408) — And then if you turn back just a couple more backwards to number 51, this is a well-known psalm, Psalm 51.
+- [00:06:59](https://www.youtube.com/watch?v=XWge_ZifEDg&t=419) — This is a psalm of penitence, and we see why in the heading.
+- [00:07:04](https://www.youtube.com/watch?v=XWge_ZifEDg&t=424) — Psalm 51 in the heading to the choir master, a psalm of David, when Nathan the prophet went to him after he had gone into Bathsheba, referring to the account of David's sin with Bathsheba.
+- [00:07:20](https://www.youtube.com/watch?v=XWge_ZifEDg&t=440) — And there are many others like this.
+- [00:07:25](https://www.youtube.com/watch?v=XWge_ZifEDg&t=445) — Okay.
+- [00:07:26](https://www.youtube.com/watch?v=XWge_ZifEDg&t=446) — Now, while we will from time to time find in the headings of the Psalms some of the context for the composition of the psalm, we would note that in the body of those psalms, we don't find any more retelling of those stories.
+- [00:07:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=468) — We don't find specific biographical references or any additional information about the circumstances.
+- [00:08:00](https://www.youtube.com/watch?v=XWge_ZifEDg&t=480) — And when proper references and names are used, they are by and large generalized or symbolic because this is poetic writing.
+- [00:08:07](https://www.youtube.com/watch?v=XWge_ZifEDg&t=487) — Why do I point this out?
+- [00:08:08](https://www.youtube.com/watch?v=XWge_ZifEDg&t=488) — There's a reason I point this out.
+- [00:08:11](https://www.youtube.com/watch?v=XWge_ZifEDg&t=491) — And that is that while the author has seen fit to relate to us some of the settings behind the psalm.
+- [00:08:23](https://www.youtube.com/watch?v=XWge_ZifEDg&t=503) — The worship that is expressed in the body of the psalm will reflect universal human expressions.
+- [00:08:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=515) — So there are no specific references to names and places unless it's referring to something that the Lord has done in the history of Israel.
+- [00:08:45](https://www.youtube.com/watch?v=XWge_ZifEDg&t=525) — But in terms of those circumstances, we don't find those.
+- [00:09:10](https://www.youtube.com/watch?v=XWge_ZifEDg&t=550) — Reminds me of 1 Corinthians 10, 13 in the New Testament, where Paul writes that there is no temptation that is seized you except that which is common to man.
+- [00:09:23](https://www.youtube.com/watch?v=XWge_ZifEDg&t=563) — And he goes on to talk about the blessing of God's provision when we are tempted.
+- [00:09:28](https://www.youtube.com/watch?v=XWge_ZifEDg&t=568) — But there he gives this in an encouragement.
+- [00:09:34](https://www.youtube.com/watch?v=XWge_ZifEDg&t=574) — Not to say, hey, buddy, you're not going through anything no one else has.
+- [00:09:39](https://www.youtube.com/watch?v=XWge_ZifEDg&t=579) — Shape up.
+- [00:09:40](https://www.youtube.com/watch?v=XWge_ZifEDg&t=580) — But rather an encouragement.
+- [00:09:43](https://www.youtube.com/watch?v=XWge_ZifEDg&t=583) — You're not as alone and on an island as you may think you are.
+- [00:09:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=588) — Others have gone before you that have encountered similar trials.
+- [00:09:52](https://www.youtube.com/watch?v=XWge_ZifEDg&t=592) — Others have struggled in the same types of ways.
+- [00:09:56](https://www.youtube.com/watch?v=XWge_ZifEDg&t=596) — There's not a temptation that's going to be strange to you categorically.
+- [00:10:04](https://www.youtube.com/watch?v=XWge_ZifEDg&t=604) — In Charles Spurgeon's classic work that's called A Treasury of David, he relates that whenever you look into the Psalms, you will somewhere or other see yourself.
+- [00:10:19](https://www.youtube.com/watch?v=XWge_ZifEDg&t=619) — The 13th Psalm demonstrates that truth.
+- [00:10:25](https://www.youtube.com/watch?v=XWge_ZifEDg&t=625) — So let's begin to look at these verse by verse.
+- [00:10:28](https://www.youtube.com/watch?v=XWge_ZifEDg&t=628) — Verse 1.
+- [00:10:32](https://www.youtube.com/watch?v=XWge_ZifEDg&t=632) — How long, O Lord, will you forget me forever?
+- [00:10:36](https://www.youtube.com/watch?v=XWge_ZifEDg&t=636) — How long will you hide your face from me?
+- [00:10:42](https://www.youtube.com/watch?v=XWge_ZifEDg&t=642) — How long?
+- [00:10:43](https://www.youtube.com/watch?v=XWge_ZifEDg&t=643) — How long?
+- [00:10:45](https://www.youtube.com/watch?v=XWge_ZifEDg&t=645) — In this question, there is a really a statement involved.
+- [00:10:50](https://www.youtube.com/watch?v=XWge_ZifEDg&t=650) — It's relating the psalmist's impatience, the psalmist's weariness, perhaps a complaint to the Lord, a cry for help.
+- [00:11:01](https://www.youtube.com/watch?v=XWge_ZifEDg&t=661) — Certainly a very burdened soul.
+- [00:11:06](https://www.youtube.com/watch?v=XWge_ZifEDg&t=666) — And who is he directing this to?
+- [00:11:08](https://www.youtube.com/watch?v=XWge_ZifEDg&t=668) — How long?
+- [00:11:09](https://www.youtube.com/watch?v=XWge_ZifEDg&t=669) — He's directing it to the Lord.
+- [00:11:10](https://www.youtube.com/watch?v=XWge_ZifEDg&t=670) — How long, O Lord?
+- [00:11:13](https://www.youtube.com/watch?v=XWge_ZifEDg&t=673) — Will you forget me?
+- [00:11:17](https://www.youtube.com/watch?v=XWge_ZifEDg&t=677) — How long will you hide your face from me?
+- [00:11:19](https://www.youtube.com/watch?v=XWge_ZifEDg&t=679) — So the psalmist here is reflecting that he feels, he has this intense feeling of being forgotten by God, ignored by God, abandoned by God.
+- [00:11:45](https://www.youtube.com/watch?v=XWge_ZifEDg&t=705) — Because we all deal with these things from time to time.
+- [00:11:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=708) — For example, Psalm 94, verse 3, O Lord, how long?
+- [00:11:53](https://www.youtube.com/watch?v=XWge_ZifEDg&t=713) — How long shall the wicked?
+- [00:11:54](https://www.youtube.com/watch?v=XWge_ZifEDg&t=714) — How long shall the wicked exult?
+- [00:11:57](https://www.youtube.com/watch?v=XWge_ZifEDg&t=717) — In Psalm 44, verse 24.
+- [00:12:01](https://www.youtube.com/watch?v=XWge_ZifEDg&t=721) — Why do you hide your face?
+- [00:12:03](https://www.youtube.com/watch?v=XWge_ZifEDg&t=723) — Why do you forget our affliction and oppression?
+- [00:12:08](https://www.youtube.com/watch?v=XWge_ZifEDg&t=728) — The idea of God's face shining on a person would indicate favor, blessing, and deliverance.
+- [00:12:17](https://www.youtube.com/watch?v=XWge_ZifEDg&t=737) — Psalm 67, one, may God be gracious to us and bless us and make his
+- [00:12:23](https://www.youtube.com/watch?v=XWge_ZifEDg&t=743) — Face to shine upon us.
+- [00:12:25](https://www.youtube.com/watch?v=XWge_ZifEDg&t=745) — In Psalm 31, verses 15 and 16, the psalmist writes, My times are in your hand.
+- [00:12:31](https://www.youtube.com/watch?v=XWge_ZifEDg&t=751) — Rescue me from the hand of my enemies and from my persecutors.
+- [00:12:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=755) — Make your face shine on your servant, save me in your steadfast love.
+- [00:12:40](https://www.youtube.com/watch?v=XWge_ZifEDg&t=760) — And of course, this really harkens all the way back to the Aaronic blessing found in Numbers chapter 6.
+- [00:12:47](https://www.youtube.com/watch?v=XWge_ZifEDg&t=767) — This blessing that the it's a priestly blessing upon the people of the Lord when they would say, The Lord bless you and keep you, the Lord make his face to shine upon you and be gracious to you.
+- [00:12:59](https://www.youtube.com/watch?v=XWge_ZifEDg&t=779) — The Lord lift up his countenance upon you and give you peace.
+- [00:13:07](https://www.youtube.com/watch?v=XWge_ZifEDg&t=787) — But here what we see reflected in Psalm 13 is that the psalmist feels precisely the opposite.
+- [00:13:16](https://www.youtube.com/watch?v=XWge_ZifEDg&t=796) — That God has hidden his face from him.
+- [00:13:21](https://www.youtube.com/watch?v=XWge_ZifEDg&t=801) — Let's keep going.
+- [00:13:24](https://www.youtube.com/watch?v=XWge_ZifEDg&t=804) — The first part of verse 2, how long must I take counsel in my soul and have sorrow in my heart all the day?
+- [00:13:37](https://www.youtube.com/watch?v=XWge_ZifEDg&t=817) — This expression now of the psalmist is reflecting the anguished wrestling of one's thoughts and anxieties.
+- [00:13:47](https://www.youtube.com/watch?v=XWge_ZifEDg&t=827) — This phrase, taking counsel in my soul.
+- [00:13:49](https://www.youtube.com/watch?v=XWge_ZifEDg&t=829) — Some of the other translations render this, for example, in the NIV, how long must I wrestle with my thoughts?
+- [00:13:56](https://www.youtube.com/watch?v=XWge_ZifEDg&t=836) — Or in the New Living Translation, how long must I struggle with anguish in my soul?
+- [00:14:03](https://www.youtube.com/watch?v=XWge_ZifEDg&t=843) — The Christian Standard Bible renders it, how long will I store up anxious concerns within me?
+- [00:14:11](https://www.youtube.com/watch?v=XWge_ZifEDg&t=851) — The New American Standard Bible says, How long am I to feel anxious in my soul?
+- [00:14:18](https://www.youtube.com/watch?v=XWge_ZifEDg&t=858) — And where does this wrestling in his soul take him?
+- [00:14:21](https://www.youtube.com/watch?v=XWge_ZifEDg&t=861) — We see it right here.
+- [00:14:22](https://www.youtube.com/watch?v=XWge_ZifEDg&t=862) — He lays it out, his profound feelings of sorrow.
+- [00:14:29](https://www.youtube.com/watch?v=XWge_ZifEDg&t=869) — And then in the rest of that verse, the fourth and last how long statement.
+- [00:14:47](https://www.youtube.com/watch?v=XWge_ZifEDg&t=887) — It does also invite the question, because as it may or may not help us in our understanding of this psalm, invite the question of what kind of struggle is really going on here.
+- [00:14:59](https://www.youtube.com/watch?v=XWge_ZifEDg&t=899) — What kind of struggle is really going on here?
+- [00:15:02](https://www.youtube.com/watch?v=XWge_ZifEDg&t=902) — Is this related to a struggle that David was experiencing with an enemy who seemed to have the upper hand over him?
+- [00:15:10](https://www.youtube.com/watch?v=XWge_ZifEDg&t=910) — Is it something related to his kingdom and his kingship, perhaps?
+- [00:15:15](https://www.youtube.com/watch?v=XWge_ZifEDg&t=915) — Or is it something else entirely?
+- [00:15:17](https://www.youtube.com/watch?v=XWge_ZifEDg&t=917) — The point here, maybe perhaps being that David's struggle might give cause for his enemies to rejoice.
+- [00:15:25](https://www.youtube.com/watch?v=XWge_ZifEDg&t=925) — Commentators on this psalm do not know for certain.
+- [00:15:32](https://www.youtube.com/watch?v=XWge_ZifEDg&t=932) — Some suggest, because of verse 3 that it may even be revercing an intense sickness, or that the psalmist is close to death.
+- [00:15:45](https://www.youtube.com/watch?v=XWge_ZifEDg&t=945) — I think it's again as mentioned about those headings and the circumstances.
+- [00:15:50](https://www.youtube.com/watch?v=XWge_ZifEDg&t=950) — I think it's just as significant what's left out as what's given.
+- [00:15:55](https://www.youtube.com/watch?v=XWge_ZifEDg&t=955) — Because the overall point for the worshipper is the same.
+- [00:15:59](https://www.youtube.com/watch?v=XWge_ZifEDg&t=959) — The struggle that he's undergoing makes the psalmist feel as though it may give delight to his enemies and that they have victoriously outlasted him.
+- [00:16:16](https://www.youtube.com/watch?v=XWge_ZifEDg&t=976) — So, is any of this relatable by anybody here?
+- [00:16:22](https://www.youtube.com/watch?v=XWge_ZifEDg&t=982) — I think if we look within, maybe not having to go very deeply, I think it very much is.
+- [00:16:38](https://www.youtube.com/watch?v=XWge_ZifEDg&t=998) — These seasons, comparing ourselves to others around us, even feeling as though we may be losing our spiritual battles.
+- [00:16:49](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1009) — Friends, let's keep reading.
+- [00:16:51](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1011) — Let's keep reading.
+- [00:16:52](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1012) — Verses three and four.
+- [00:16:56](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1016) — Consider and answer me, O Lord my God.
+- [00:17:00](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1020) — So he's been praying and calling out how long, but now he pleads more and more.
+- [00:17:06](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1026) — Consider and answer me, O Lord my God, light up my eyes, lest I sleep the sleep of death.
+- [00:17:12](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1032) — Let my enemies say, I'm sorry, lest my enemy say, I have prevailed over him, lest my foes rejoice because I am shaken.
+- [00:17:24](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1044) — So he continues his prayer imploring God for an answer.
+- [00:17:31](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1051) — What does he mean when he says, Light up my eyes, light up my eyes?
+- [00:17:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1055) — Well, in Scripture, dim eyes often refer, it is an expression of someone who is under affliction, or perhaps grief or intense longing.
+- [00:17:49](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1069) — For example, Job, we know somewhat of Job's suffering and story.
+- [00:17:55](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1075) — In Job 17, 7, Job utters to the Lord that my eye has grown dim from vexation, or the New American Standard renders that my eye has grown dim because of grief.
+- [00:18:12](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1092) — And he says, lest in verse 3 here, lest I taste the sleep of death.
+- [00:18:19](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1099) — It could be the fear of death, or very probably an expression of his feeling of despondency.
+- [00:18:30](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1110) — So he's praying for his eyes to be lit, expressing his despondency, light up my eyes, praying for God to restore him, to bring him out of his darkness and calamity.
+- [00:18:46](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1126) — And then he continues on, remarking on the enemy's potential joy over his being shaken.
+- [00:18:54](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1134) — Shaken would indicate defeat.
+- [00:18:56](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1136) — It may be used to indicate an outward defeat or even a feeling of being defeated in one's soul.
+- [00:19:04](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1144) — Usually that word shaken is taken in a positive regard as far as something causing me to not be shaken.
+- [00:19:12](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1152) — For example, Psalm 16, 8, I have set the Lord always before me, because he is at my right hand, I shall not be shaken.
+- [00:19:21](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1161) — Or Psalm 62, 6, he, the Lord, is he only is my rock, and my salvation, my fortress, I shall not be shaken.
+- [00:19:33](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1173) — And so the psalmist feels that his relationship with God, that in this relationship he is forgotten, that he is distant, that he's alone, that he's anguished and that he's longing.
+- [00:19:50](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1190) — He pleads for deliverance, he's longing to once again feel the face of God shining upon him.
+- [00:19:59](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1199) — Now you might have picked up that I've placed some stress on the word feel.
+- [00:20:05](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1205) — As we've related these feelings that the psalmist is expressing in his worship, mind you, in his worship.
+- [00:20:15](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1215) — But there's a big difference between what the psalmist feels, between what Psalmist feels, feels about his circumstances, feels about his journey, feels about the Lord, and what he knows.
+- [00:20:36](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1236) — There's a big difference between what he feels and what he knows and believes and trusts to be bedrock truth.
+- [00:20:49](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1249) — Verses five and six.
+- [00:20:53](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1253) — But I have trusted in your steadfast love.
+- [00:21:10](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1270) — Despite the burden on his soul, and that he doesn't feel God's presence with him, nevertheless, he trusts in God's goodness.
+- [00:21:20](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1280) — In the end, he knows that he is saved, and the enemy does not prevail.
+- [00:21:27](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1287) — And so it is he and not his foe who rejoices.
+- [00:21:34](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1294) — Now, rejoice here in verse 5 is in the imperative sense.
+- [00:21:40](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1300) — So, as a, you could say, result of his stead of his trust for God's steadfast love, he can do no other than but to rejoice in his salvation.
+- [00:21:56](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1316) — In the midst of his storm, the psalmist stands on what he believes to be absolutely true, not simply what he feels subjectively.
+- [00:22:11](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1331) — And so he sings.
+- [00:22:14](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1334) — When it says, I will sing, this is not a statement about the future.
+- [00:22:19](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1339) — He's not saying, so I will later sing.
+- [00:22:24](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1344) — The verb tense here in the language, it's called, and I am not a scholar of English grammar, but it's called the imperfect coordinative.
+- [00:22:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1355) — And it's a present tense expression of the speaker's intent, desire, or will.
+- [00:22:42](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1362) — It is his will to do this.
+- [00:22:44](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1364) — So he's saying, I will sing verses, I will not sing.
+- [00:22:50](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1370) — You follow.
+- [00:23:04](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1384) — In fact, shine on me.
+- [00:23:06](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1386) — Now, it's really important to understand, this is not about putting on a happy face.
+- [00:23:14](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1394) — This is not about putting on airs, having a facade, you're at church, you need to smile all the time.
+- [00:23:21](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1401) — It has everything to do with his faith.
+- [00:23:26](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1406) — It has all to do with his faith that is deeper than his circumstances, even deeper than his present feelings.
+- [00:23:37](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1417) — It's what he trusts, it's what he believes, it's what he understands to be true.
+- [00:23:44](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1424) — Consider some of the expressions that we find in probably the most famous Psalm, Psalm number 23, Psalm number 23, where it says, The Lord is my shepherd, I shall not want.
+- [00:24:08](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1448) — He says, even that the Lord prepares a table before me in the presence of my enemies.
+- [00:24:16](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1456) — And in that same psalm, he expresses, even though, and you know what comes next, even though I walk through the valley of the shadow of death, I will fear no evil, for you are with me.
+- [00:24:39](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1479) — So, what about us?
+- [00:24:43](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1483) — Can you identify with how long, O Lord?
+- [00:24:51](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1491) — Is there a loved one of yours that you know is at this place?
+- [00:24:58](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1498) — I think a lot of people, even followers of Christ, often feel as if God has forgotten them.
+- [00:25:07](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1507) — Because of hardships, sickness, family and relationship difficulties, failures, lost dreams, things that don't work out the way that we thought that they would or should, because of being poorly treated, because of our own struggles with sin, even because of our own mistakes and messups, on and on, we can find ourselves crying out the same way that the psalmist does.
+- [00:25:40](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1540) — And how do we respond?
+- [00:25:44](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1544) — Well, there are as many ways as books that they can fit on the shelves of Barnes and Noble.
+- [00:25:53](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1553) — There's a lot of coping mechanisms, a lot of things that we can do to numb ourselves or escape, a lot of things we can do to cover it up, though it never really goes away.
+- [00:26:03](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1563) — And we think that over time maybe these will just get fixed on their own.
+- [00:26:11](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1571) — But we need God.
+- [00:26:19](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1579) — We need God's help.
+- [00:26:24](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1584) — None of the world's answers are going to bring us any close to God, to his presence, to his purposes.
+- [00:26:34](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1594) — Here's the thing.
+- [00:26:44](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1604) — But he's not hopeless.
+- [00:27:02](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1622) — But we see that he knows better.
+- [00:27:08](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1628) — He knows there's a big difference between what he feels and what's true.
+- [00:27:16](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1636) — And it's not that our feelings are not genuine.
+- [00:27:19](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1639) — This is why the Psalms are so powerful in our lives.
+- [00:27:24](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1644) — But sometimes, even oftentimes, our feelings need to catch up with our beliefs or be brought into conformity with the truth, because our hearts are deceptive.
+- [00:27:37](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1657) — Our feelings are so often misleading, misguided, misinformed, flat out wrong, incomplete in terms of what's actually true.
+- [00:27:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1668) — You've probably heard Jeremiah 17, 9, which tells us the heart is deceitful above all things, desperately sick.
+- [00:27:58](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1678) — Who can understand it?
+- [00:28:00](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1680) — But also listen to the words of Deuteronomy 11, 16, which says, take care lest your heart be deceived, and you turn aside and serve other gods and worship them.
+- [00:28:17](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1697) — Gods that are all over the place today.
+- [00:28:32](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1712) — Let me read these verses to you.
+- [00:28:33](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1713) — Paul writes to the church.
+- [00:28:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1715) — Corinth.
+- [00:28:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1715) — He says, though we walk in the flesh, we're not waging war according to the flesh.
+- [00:28:43](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1723) — For the weapons of our warfare are not of the flesh, but have divine power to destroy strongholds.
+- [00:28:49](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1729) — We destroy arguments and every lofty opinion raised against the knowledge of God and take every thought captive to obey Christ.
+- [00:28:58](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1738) — In spite of his hurt, the psalmist places his confidence in God's truth and in God's steadfast love.
+- [00:29:07](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1747) — Psalm 42, 11, another expression.
+- [00:29:10](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1750) — Why are you cast down, O my soul?
+- [00:29:13](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1753) — Why are you in turmoil within me?
+- [00:29:15](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1755) — Hope in God, for I shall again praise him, my salvation and my God.
+- [00:29:26](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1766) — All that said, there's one more absolutely critical point that needs to be made here.
+- [00:29:32](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1772) — In verse 5, the psalmist proclaims his trust in God's steadfast love.
+- [00:29:37](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1777) — The word here, variously translated, steadfast love, might be in your version, faithful love, kindness, loving kindness, or even mercy.
+- [00:29:46](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1786) — It comes from the Hebrew word that, and I don't know if I'm pronouncing it right, chesed.
+- [00:29:52](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1792) — Alright.
+- [00:29:53](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1793) — And that word conveys a devotion that is rooted in a covenantal relationship.
+- [00:30:02](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1802) — Let me say that again.
+- [00:30:04](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1804) — It conveys the idea of the devotion that is rooted in a covenantal relationship.
+- [00:30:12](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1812) — That's the steadfast love, like perhaps a marriage.
+- [00:30:17](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1817) — Or in this case, God's covenant relationship with his people.
+- [00:30:25](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1825) — So the psalmist isn't trusting in just some wishy, washy metaphysical idea of love.
+- [00:30:39](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1839) — It's a love that God has revealed is his purpose for his redeemed people.
+- [00:30:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1848) — The obvious truth of this for us today is that our corresponding hope is in Christ Jesus, based on our faith in him.
+- [00:31:01](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1861) — This is our hope.
+- [00:31:03](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1863) — This is our purpose.
+- [00:31:05](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1865) — This is our life truly.
+- [00:31:08](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1868) — Only in Christ can we rejoice in his stated promise that he gives us in John 16, 33, that in this world you will have trouble, but take heart, I have overcome the world.
+- [00:31:21](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1881) — Only in Christ can we have this promise and even really understand this promise.
+- [00:31:26](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1886) — Only in Christ can we live as pilgrims through this world, aliens and strangers, even battered and bruised at times, but with our eternal sights set on heaven, just as we see listed in the hall of faith of Hebrews chapter 11.
+- [00:31:44](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1904) — Only in Christ can we not only know but experience that God has a purpose in sufferings of all kinds, and there are many kinds indeed.
+- [00:32:08](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1928) — Only in Christ can we join with this psalmist in truly declaring our praises to the Lord, that even through our tears and as we are bruised and scraped and battered, I still will rejoice in his steadfast love, in his salvation, and yes, his bountiful blessings, such as those transcendent blessings, even that Pastor Mike read earlier.
+- [00:32:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1955) — In our scripture reading from Ephesians chapter 1, the transcendent blessings we saw testified to in Roy's baptism this morning only in Christ.
+- [00:32:46](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1966) — And so I do want to encourage you.
+- [00:32:48](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1968) — If you've never, if you've never repented of your sins and trusted in Jesus Christ as your Lord, as we've seen on display this morning, I want to invite you to consider your eternity and your hope in this life.
+- [00:33:05](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1985) — We'd love to talk with you some more about that even after the service.
+- [00:33:09](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1989) — Myself, there's many people in this church family that would love to talk with you and even pray with you.
+- [00:33:18](https://www.youtube.com/watch?v=XWge_ZifEDg&t=1998) — And so, in closing, I want us to note three fundamental things that the psalmist does in his hurt.
+- [00:33:31](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2011) — I want you to note, and this is very quick, three fundamental things that the psalmist does in his hurt.
+- [00:33:37](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2017) — Number one, he prays.
+- [00:33:41](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2021) — What does he do in his hurt?
+- [00:33:43](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2023) — He prays.
+- [00:33:47](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2027) — And he seeks him.
+- [00:33:49](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2029) — Number two, he trusts.
+- [00:33:55](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2035) — This might be the hardest part sometimes.
+- [00:34:00](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2040) — He trusts.
+- [00:34:02](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2042) — In spite of his hurt, in spite of his feelings, he believes God as God has revealed himself and he trusts that God is faithful.
+- [00:34:14](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2054) — And number three, he praises.
+- [00:34:19](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2059) — He praises.
+- [00:34:22](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2062) — Through his tears, but still recognizing God's, yes, God's bountiful blessings.
+- [00:34:35](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2075) — And he humbly worships the Lord.
+- [00:34:40](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2080) — Amen.
+- [00:34:41](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2081) — Amen.
+- [00:34:42](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2082) — Amen.
+- [00:34:42](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2082) — Let's pray.
+- [00:34:44](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2084) — Lord, we give you great thanks this morning.
+- [00:34:46](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2086) — It's been a wonderful morning together, Lord.
+- [00:34:52](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2092) — We're so thankful that we've had a that we have a lot of guests here with us today.
+- [00:34:59](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2099) — We're blessed by that, Lord, and I pray that all of them and each of them would be blessed today as well by being able to witness the testimony of Roy.
+- [00:35:12](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2112) — And it's the testimony of your gospel in his life.
+- [00:35:19](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2119) — And Lord, we pray that you'll just continue to chisel away at us as we submit to you, Lord.
+- [00:35:26](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2126) — Have your way in our lives.
+- [00:35:28](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2128) — We love you.
+- [00:35:29](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2129) — And we praise you.
+- [00:35:30](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2130) — In Jesus' name.
+- [00:35:32](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2132) — Amen.
+- [00:35:33](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2133) — Amen.
+- [00:35:33](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2133) — Oh, brothers and sisters, let us show our faith in the Lord Jesus to a lost world as we grow in holiness unto his glory.
+- [00:35:41](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2141) — Amen?
+- [00:35:42](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2142) — You are dismissed.
+- [00:35:43](https://www.youtube.com/watch?v=XWge_ZifEDg&t=2143) — You are dismissed.

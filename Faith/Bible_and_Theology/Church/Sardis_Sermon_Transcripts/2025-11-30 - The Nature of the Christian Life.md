@@ -1,0 +1,419 @@
+---
+title: "The Nature of the Christian Life"
+passage: "Galatians 2:20"
+youtube: "https://www.youtube.com/watch?v=EtB3F5THMmU"
+speaker: "Rob Tompkins"
+date: 2025-11-30
+church: "Sardis Baptist Church"
+---
+
+# The Nature of the Christian Life
+
+[Watch on YouTube](https://www.youtube.com/watch?v=EtB3F5THMmU)
+
+**Passage:** Galatians 2:20
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=0) — Well, church, this morning uh we will be looking at uh numerous different scriptures today, but our focus is on one particular verse, Galatians 220, and from that verse uh we will be exploring the subject of the nature of the Christian life, the nature of the Christian life, and so when we talk about the nature of something, what is really even meant by that?
+- [00:00:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=35) — Okay, so we're gonna lay this out first.
+- [00:00:38](https://www.youtube.com/watch?v=EtB3F5THMmU&t=38) — So, you know, if you kind of look that up in the dictionary, uh you might read that the nature of something is the basic or inherent features of something, especially when seen as characteristic of it, okay, or an inherent character or constitution, uh meaning what characterizes or constitutes a thing, and understanding the fundamental nature of something can help us to understand how that thing works, what it's about, its purpose, its drive, its motivations, why it behaves how it does, how it responds, and what it's moving toward.
+- [00:01:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=95) — So when we think about the nature of the Christian life, that could be a very vague thing, um, but we mean those things indeed, the how our Christian life operates, how it works, its purpose, its drive, its motivations, how it behaves.
+- [00:01:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=117) — And so what is the essence of it?
+- [00:02:03](https://www.youtube.com/watch?v=EtB3F5THMmU&t=123) — What is it boil down to?
+- [00:02:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=126) — What is that Christian life?
+- [00:02:10](https://www.youtube.com/watch?v=EtB3F5THMmU&t=130) — And so let's go ahead now as we begin to unpack this.
+- [00:02:16](https://www.youtube.com/watch?v=EtB3F5THMmU&t=136) — Go ahead and turn if you haven't yet to the book of Galatians, Galatians 2 verse 20.
+- [00:02:23](https://www.youtube.com/watch?v=EtB3F5THMmU&t=143) — Galatians 2, verse 20.
+- [00:02:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=146) — And here the Apostle Paul is written under the inspiration of the Holy Spirit, I have been crucified with Christ.
+- [00:02:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=155) — It is no one no longer I who live, but Christ who lives in me.
+- [00:02:40](https://www.youtube.com/watch?v=EtB3F5THMmU&t=160) — And the life I now live in the flesh, I live by faith in the Son of God who loved me and gave himself for me.
+- [00:02:52](https://www.youtube.com/watch?v=EtB3F5THMmU&t=172) — Let's pause there and pray.
+- [00:02:56](https://www.youtube.com/watch?v=EtB3F5THMmU&t=176) — Lord, again, thank you for allowing us to gather today, and as we open your word more fully to spirit, we pray for your blessing.
+- [00:03:08](https://www.youtube.com/watch?v=EtB3F5THMmU&t=188) — Not as we might expect necessarily or imagine, but according to your purposes by your spirit, Lord.
+- [00:03:17](https://www.youtube.com/watch?v=EtB3F5THMmU&t=197) — Help us to just to submit our hearts to you.
+- [00:03:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=201) — As you love us, help us to consider our devotion even to you today.
+- [00:03:28](https://www.youtube.com/watch?v=EtB3F5THMmU&t=208) — Ah, you're so good, and we praise you and love you.
+- [00:03:30](https://www.youtube.com/watch?v=EtB3F5THMmU&t=210) — In Jesus' name we pray.
+- [00:03:32](https://www.youtube.com/watch?v=EtB3F5THMmU&t=212) — Amen.
+- [00:03:34](https://www.youtube.com/watch?v=EtB3F5THMmU&t=214) — Again, the nature of the Christian life.
+- [00:03:37](https://www.youtube.com/watch?v=EtB3F5THMmU&t=217) — Now, that also might seem like a very broad or even ambitious subject, but we're going to mean of it something that's pretty precise.
+- [00:03:54](https://www.youtube.com/watch?v=EtB3F5THMmU&t=234) — So by the nature of the Christian life, we don't mean so much about how.
+- [00:04:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=240) — One is, we might say how one gets saved, how one is saved.
+- [00:04:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=246) — Okay, so we we can read, for example, in Ephesians 2, 8, and 9, for by grace you have been saved through faith, and this is not your own doing, it is the gift of God, not a result of works, so that no one may boast.
+- [00:04:19](https://www.youtube.com/watch?v=EtB3F5THMmU&t=259) — Speaking of our justification in Christ, our rebirth in him, we're not so much considering that particularly when we're talking about the nature of the Christian life.
+- [00:04:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=273) — We're also not so much considering Christian living per se, such as is all over the New Testament.
+- [00:04:45](https://www.youtube.com/watch?v=EtB3F5THMmU&t=285) — For example, in 1 Thessalonians chapter 4, Paul writes, finally, then, brothers, we ask and urge you in the Lord Jesus that as you receive from us how you ought to walk and to please God, just as you are doing, that you do so more and more.
+- [00:05:03](https://www.youtube.com/watch?v=EtB3F5THMmU&t=303) — For you know what instructions we gave you through the Lord Jesus.
+- [00:05:08](https://www.youtube.com/watch?v=EtB3F5THMmU&t=308) — Verse 7 there, for God is not called us for impurity, but in holiness.
+- [00:05:13](https://www.youtube.com/watch?v=EtB3F5THMmU&t=313) — Therefore, whoever disregards this disregards not man, but God who gives his Holy Spirit to you.
+- [00:05:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=320) — Yes, so much to grow in and understand about Christian living, living out our faith.
+- [00:05:28](https://www.youtube.com/watch?v=EtB3F5THMmU&t=328) — We're not so much focusing on that particularly, and many other aspects of the Christian life, repentance and forgiveness and trust and obedience, these are all entailed in the Christian life, but very specifically today, as we'll see through this scripture, we're gonna talk about the nature of the Christian life.
+- [00:06:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=361) — The essence of, you might say, the inherent character of, you might say, the Christian life.
+- [00:06:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=395) — We have here the book of Galatians, written under the inspiration of the Holy Spirit by the Apostle Paul.
+- [00:06:42](https://www.youtube.com/watch?v=EtB3F5THMmU&t=402) — It is, as we understand, one of his earliest letters, and we see that it's not written to a church, but we see in the opening, verse 2, it's written to the churches of Galatia.
+- [00:06:56](https://www.youtube.com/watch?v=EtB3F5THMmU&t=416) — That area would have been what is today modern day Turkey, and the precise area, there's a couple of different possibilities for where scholars think that more precise area is that's designated as Galatia.
+- [00:07:12](https://www.youtube.com/watch?v=EtB3F5THMmU&t=432) — There's a more of a geopolitical possibility or a more cultural historical possibility that it may have been.
+- [00:07:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=441) — But at any rate, it would have been a letter then circulated among the churches that Paul had planted, and he had seen the first generation of their converts there.
+- [00:07:36](https://www.youtube.com/watch?v=EtB3F5THMmU&t=456) — Now, the essence of this letter, the essence of the book of Galatians, we might say that it's encapsulated in a couple of the verses.
+- [00:07:51](https://www.youtube.com/watch?v=EtB3F5THMmU&t=471) — If you look at chapter 1, verse 6, he writes, I am.
+- [00:08:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=480) — Astonished that you are so quickly deserting him who called you in the grace of Christ and are turning to a different gospel.
+- [00:08:13](https://www.youtube.com/watch?v=EtB3F5THMmU&t=493) — Then turn over to chapter three, verse three.
+- [00:08:22](https://www.youtube.com/watch?v=EtB3F5THMmU&t=502) — He writes, are you, you all, are you all so foolish?
+- [00:08:28](https://www.youtube.com/watch?v=EtB3F5THMmU&t=508) — Having begun by the Spirit, are you now being perfected by the flesh?
+- [00:08:37](https://www.youtube.com/watch?v=EtB3F5THMmU&t=517) — Galatians is a stern letter.
+- [00:08:42](https://www.youtube.com/watch?v=EtB3F5THMmU&t=522) — And in it, Paul pulls no punches to combat a heretical false gospel that was causing great harm among the brethren.
+- [00:08:58](https://www.youtube.com/watch?v=EtB3F5THMmU&t=538) — Great harm.
+- [00:08:59](https://www.youtube.com/watch?v=EtB3F5THMmU&t=539) — And that's underscored in chapter 5, verse 4, regarding those who are accepting this false teaching, we'll talk about in just a second.
+- [00:09:12](https://www.youtube.com/watch?v=EtB3F5THMmU&t=552) — He says, You are severed from Christ, you who would be justified by the law.
+- [00:09:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=560) — You have fallen away from grace.
+- [00:09:25](https://www.youtube.com/watch?v=EtB3F5THMmU&t=565) — Strong language, a strong warning.
+- [00:09:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=571) — And so as the letter begins, after the few verses of his salutation and greeting to them, he jumps right to the point.
+- [00:09:41](https://www.youtube.com/watch?v=EtB3F5THMmU&t=581) — In fact, we don't find in Galatians what we usually do in his letters, an area right after the greeting of thanksgiving.
+- [00:09:51](https://www.youtube.com/watch?v=EtB3F5THMmU&t=591) — It's conspicuously absent from this letter.
+- [00:09:56](https://www.youtube.com/watch?v=EtB3F5THMmU&t=596) — And so we read once again, chapter one, verse six, and then I'll add now verse seven.
+- [00:10:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=601) — Once again he says, I'm astonished that you're so quickly deserting him who called you in the grace of Christ and are turning to a different gospel.
+- [00:10:08](https://www.youtube.com/watch?v=EtB3F5THMmU&t=608) — Not that there is another one, but there are some who trouble you and want to distort the gospel of Christ.
+- [00:10:18](https://www.youtube.com/watch?v=EtB3F5THMmU&t=618) — So some have come in to the churches there and have been teaching a distortion of the true gospel.
+- [00:10:30](https://www.youtube.com/watch?v=EtB3F5THMmU&t=630) — And then Paul spills lots of ink, discussing this topic, but he begins by talking about interestingly his own journey and his apostleship.
+- [00:10:45](https://www.youtube.com/watch?v=EtB3F5THMmU&t=645) — So why would Paul do that?
+- [00:10:47](https://www.youtube.com/watch?v=EtB3F5THMmU&t=647) — Well, he does this, he discusses his own pathway as becoming an apostle, being called as an apostle, but he brings this out not for selfish reasons, but because he's establishing the truth of his message.
+- [00:11:13](https://www.youtube.com/watch?v=EtB3F5THMmU&t=673) — So we see in verses, still in the first chapter, verses eleven and twelve, he says, For I would have you know, brothers, that the gospel that was preached by me is not man's gospel, for I did not receive it from any man, nor was I taught it, but I received it through a revel through a revelation of Jesus Christ.
+- [00:11:38](https://www.youtube.com/watch?v=EtB3F5THMmU&t=698) — So Paul is concerned with the gospel and the faith of the gospel, and he's concerned with refuting here a false gospel.
+- [00:11:50](https://www.youtube.com/watch?v=EtB3F5THMmU&t=710) — So his defense of his apostleship, right up to how it records his confrontation with Peter, is about.
+- [00:12:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=720) — Preserving the true gospel.
+- [00:12:05](https://www.youtube.com/watch?v=EtB3F5THMmU&t=725) — And in this sense, it's not simply the gospel in terms of how one comes to Christ, but about in fact the very nature of the Christian life.
+- [00:12:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=741) — So the heresy that Paul is addressing, confronting here, is that which we use the term Judaizers for.
+- [00:12:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=753) — Not Judaism, which is the practice of the Jewish faith, but the Judaizers.
+- [00:12:39](https://www.youtube.com/watch?v=EtB3F5THMmU&t=759) — That was a group who were bringing a particular heresy.
+- [00:12:44](https://www.youtube.com/watch?v=EtB3F5THMmU&t=764) — And I'm going to go ahead and put in here, because this is really important for us, that as it's going to address a relationship of God that is through works, we can extend the teaching here to really any teaching that we may fall prey to that teaches that we come to God.
+- [00:13:17](https://www.youtube.com/watch?v=EtB3F5THMmU&t=797) — It's the same heresy.
+- [00:13:19](https://www.youtube.com/watch?v=EtB3F5THMmU&t=799) — Here's very specific.
+- [00:13:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=801) — The heresy of the Judaizers was that, yes, while you are saved by faith in Christ, it is important, in fact, you are obligated then to continue to practice the Mosaic covenant, the Old Testament law.
+- [00:13:41](https://www.youtube.com/watch?v=EtB3F5THMmU&t=821) — You are saved into a faith which must continue to practice the Old Testament law.
+- [00:13:48](https://www.youtube.com/watch?v=EtB3F5THMmU&t=828) — So if you are a Jew, you come to Jesus Christ as the Messiah that you had long been awaiting, and then you continue to live your faith out by practicing the Old Testament law, upholding the law through the works of the law.
+- [00:14:08](https://www.youtube.com/watch?v=EtB3F5THMmU&t=848) — If you were a Gentile, a non-Jew, coming to Christ in faith, you must then continue to live out your faith in Christ according to the Old Testament Mosaic law.
+- [00:14:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=866) — This was the heresy of the Judaizers, which Paul is addressing.
+- [00:14:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=873) — And so a common phrase that he uses is the phrase, by works of the law.
+- [00:14:41](https://www.youtube.com/watch?v=EtB3F5THMmU&t=881) — By works of the law.
+- [00:14:46](https://www.youtube.com/watch?v=EtB3F5THMmU&t=886) — Paul uses this phrase to indicate a form of legalism by which a person attempts to gain God's approval and relationship and favor through his works.
+- [00:15:04](https://www.youtube.com/watch?v=EtB3F5THMmU&t=904) — Okay, and particularly the works of the law, the Old Testament law.
+- [00:15:12](https://www.youtube.com/watch?v=EtB3F5THMmU&t=912) — Ironically, the state of the practice of Judaism in the first century had already somewhat gone awry because it was never God's intention, as is clearly revealed in the Old Testament, that their relationship to him was of essence by works.
+- [00:15:42](https://www.youtube.com/watch?v=EtB3F5THMmU&t=942) — It was always to be by faith.
+- [00:15:50](https://www.youtube.com/watch?v=EtB3F5THMmU&t=950) — Paul is always addressing this in his letters, in fact, in one form or another, at least frequently, they they the Judaizers were even
+- [00:16:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=960) — Expressing a corrupted view of what would have been an old testament faith.
+- [00:16:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=966) — That they gain God's favor through their works.
+- [00:16:13](https://www.youtube.com/watch?v=EtB3F5THMmU&t=973) — In our book in Galatians in 3 11, Paul writes, now it is evident that no one is justified before God by the law, for, and then he quotes the Old Testament scripture from the prophet Habakkuk, for the righteous shall live by faith.
+- [00:16:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=995) — Paul also writes in Romans chapter 3, verse 20, for by works of the law no one will be justified in God's sight.
+- [00:16:48](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1008) — This false view is that you can be right with God from simply doing the right works.
+- [00:16:59](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1019) — In the case of the Judaizers, this is expressed as the works of the law, the Old Testament law.
+- [00:17:08](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1028) — But as I mentioned a minute ago, this could apply to us as well, without the same exact heresy of the Judaizers, but that we think that we gain either salvation or favor, or that we gain God's love by our works.
+- [00:17:36](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1056) — So the message, the primary message of the book of Galatians is the way we're saved, which is by faith, is also the way we live, which is by faith.
+- [00:17:59](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1079) — We're not saved by works.
+- [00:18:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1082) — We're saved by grace through faith.
+- [00:18:05](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1085) — And so we don't live by works, we live by faith.
+- [00:18:11](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1091) — Now the way Paul puts it is not by the flesh, but by the Spirit.
+- [00:18:42](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1122) — So our verse 220 falls some somewhat early in the letter.
+- [00:18:48](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1128) — And after Paul's initial presentation of the problem in chapter 1, starting in verse 6, going on through verse 12, Paul then begins to discuss his background and his apostleship right up to his confrontation with the apostle Peter.
+- [00:19:04](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1144) — So we see in chapter 2, you could look, say, in verse 4, he writes, yet because of false brothers secretly brought in, who slipped in to spy out our freedom that we have in Christ Jesus, so that they might bring us into slavery, to them we did not yield in submission even for a moment, so that the truth of the gospel might be preserved for you.
+- [00:19:40](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1180) — Now jump ahead to verse 11.
+- [00:19:48](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1188) — But when Cephas came to Antioch, I opposed him to his face because he stood condemned.
+- [00:19:55](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1195) — For before certain men came from James, he was eating with
+- [00:20:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1200) — Gentiles, but when they came, but when they came, he drew back and separated himself, fearing the circumcision party.
+- [00:20:08](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1208) — And the rest of the Jews acted hypocritically along with him, so that even Barnabas was led astray by their hypocrisy.
+- [00:20:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1221) — Verse 14, but when I saw that their conduct was not in step with the truth of the gospel, I said to Cephas before them all, if you, though a Jew live like a Gentile and not like a Jew, how can you force the Gentiles to live like Jews?
+- [00:20:37](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1237) — What's going on here?
+- [00:20:40](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1240) — Alright.
+- [00:20:44](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1244) — Verse 14, when I saw their conduct was not in step with the truth of the gospel.
+- [00:20:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1249) — Paul's concern is the truth of the gospel.
+- [00:20:54](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1254) — He'd already begun to see this taking place within some of the churches.
+- [00:20:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1257) — He refers to that in verse 5, and he says, We didn't yield in submission to this, so that the truth of the gospel might be preserved.
+- [00:21:05](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1265) — Something in the actions of Peter and his party is reflecting a false gospel, or is minimally misleading others about the gospel.
+- [00:21:24](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1284) — He writes, I said to Cephas before them all.
+- [00:21:28](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1288) — So Cephas is Peter.
+- [00:21:29](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1289) — Cephas is the Aramaic name that Peter went by.
+- [00:21:40](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1300) — And his Aramaic is Cephas.
+- [00:21:43](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1303) — Alright.
+- [00:21:44](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1304) — And when he says, though a Jew live like a Gentile, Gentile, as you may or may not know, refers to the non-Jews, a Jew versus non-Jew.
+- [00:21:54](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1314) — Okay, I said to Cephas before them all, if you, though a Jew live like a Gentile and not like a Jew, okay.
+- [00:22:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1326) — Though a Jew living like a Gentile and not like a Jew, Peter, Peter was a Jew by descent and by his former practice before Christ.
+- [00:22:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1340) — But Peter knew, in fact, that in Christ he was no longer obligated to uphold the Mosaic law.
+- [00:22:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1351) — So although Peter was born a Jew, he now lived as a non-Jew.
+- [00:22:40](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1360) — So up to that comma right there, so far, so good.
+- [00:22:46](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1366) — But then how then we might say, how can you force the Gentiles to live like Jews?
+- [00:22:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1377) — This is not good.
+- [00:22:59](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1379) — This is his hypocrisy.
+- [00:23:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1381) — How can you now require new converts to Christ?
+- [00:23:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1386) — You, though born a Jew, and realizing that you are set free from the works of the law, how is it that you now would require the new converts to Christ where you are by your actions and your example to live out the Mosaic law.
+- [00:23:37](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1417) — Starting in verse 15.
+- [00:23:38](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1418) — We ourselves, so he's saying, hey, I get it, we we are Jews by birth, and not quote unquote Gentile sinners.
+- [00:23:47](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1427) — We came from Jewish stock with full appreciation for the law.
+- [00:23:51](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1431) — Yet, verse 16, we know that a person is not justified by works of the law, but through
+- [00:24:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1440) — Faith in Christ Jesus.
+- [00:24:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1442) — So we also have believed in Christ Jesus in order to be justified by faith in Christ and not by works of the law, because by works of the law no one will be justified.
+- [00:24:22](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1462) — Now I want to go ahead and interrupt this for a moment because I think it's important to say, and I think in this room we realize this, but in our day and age of our the Christian culture that it is among us today, it's important that we emphasize this is not to say that there's no value in the Old Testament for the Christian.
+- [00:24:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1493) — This is absolutely not to say that.
+- [00:24:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1497) — We must read, study, learn from the entire scriptures, all 66 books of God's word to us.
+- [00:25:11](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1511) — All scripture, all scripture is God breathed and profitable for teaching, rebuking, correcting, and training in righteousness.
+- [00:25:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1526) — The New Testament attests to the importance of the Old Testament for the knowledge and growth of the believer of Christ.
+- [00:25:38](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1538) — The Old Testament points us to Christ.
+- [00:25:43](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1543) — You can read in places like 1 Corinthians 10, how the testimony of the Old Testament was in fact written for the benefit of the church.
+- [00:25:55](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1555) — So this is not to say that there is no or even little value in the Old Testament scriptures.
+- [00:26:04](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1564) — But the point is that we have no obligation to uphold the particulars of the Mosaic law.
+- [00:26:13](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1573) — And there's a lot of other ways we could we could qualify that statement, but this is Paul's point.
+- [00:26:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1581) — We're not saved by the law or by works of the law, and the nature of the Christian life, even after salvation, is the same.
+- [00:26:29](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1589) — We walk by faith, not by works.
+- [00:26:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1593) — Not works of the law, not works of the flesh.
+- [00:26:42](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1602) — And I'll conclude this little interruption, which will unpack this a little bit more, but to also point out that a right faith will result in works as an outgrowth and manifestation of our life in Christ, our life by the Spirit of God.
+- [00:27:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1626) — But we can't get that order mixed up.
+- [00:27:10](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1630) — Alright, the next couple of verses, I don't want to spend too much time on, but they do address a little bit of a conundrum here that can be a bit vague to us.
+- [00:27:19](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1639) — Verse 17.
+- [00:27:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1640) — But if in our endeavor to be justified in Christ, we too were found to be sinners, is Christ then a servant of sin?
+- [00:27:28](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1648) — Certainly not.
+- [00:27:30](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1650) — So he's answering to the Judaizers a potential objection that look, if our salvation in Christ only leads to us transgressing the law, the Old Testament law, then isn't Christ just a servant of sin?
+- [00:27:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1673) — And Paul's answer is absolutely not.
+- [00:27:58](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1678) — You don't get it.
+- [00:28:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1680) — You've missed the whole point.
+- [00:28:05](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1685) — So in verse 18, for if I rebuild what I tore down, if I try to build up what has been demolished, I prove myself to be a transgressor.
+- [00:28:17](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1697) — For through the law, I've died to the law so that I might live to God.
+- [00:28:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1700) — Before Christ, I couldn't live up to the expectations of the law to begin with.
+- [00:28:25](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1705) — Why would I try to rebuild that?
+- [00:28:29](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1709) — I've died to the law and lived to God by faith.
+- [00:28:40](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1720) — So verse 20.
+- [00:28:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1729) — I now live in the flesh, I live by faith in the Son of God who loved me and gave himself for me.
+- [00:28:54](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1734) — So in this context, this is a massive statement.
+- [00:29:03](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1743) — And we'll come back to it in about 60 seconds.
+- [00:29:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1746) — But in verse 21, he puts the final punctuation on this by rephrasing that if these views of the Judaizers were in fact legitimate, then Christ's sacrifice was for nothing.
+- [00:29:22](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1762) — Verse 21.
+- [00:29:36](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1776) — So let's now look even more closely at verse 20.
+- [00:29:44](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1784) — I'm going to divide this into four clauses, four clauses.
+- [00:29:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1793) — The first clause, I have been crucified with Christ.
+- [00:30:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1801) — Well, what does this mean?
+- [00:30:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1802) — I mean, I'm right here.
+- [00:30:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1806) — So what has been crucified with Christ?
+- [00:30:10](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1810) — The answer, my old self.
+- [00:30:14](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1814) — My old self.
+- [00:30:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1820) — The person that was ruled by self, enslaved to sin, and living in spiritual darkness.
+- [00:30:29](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1829) — The person who lived for self, by self-will, for the fulfillment of my own worldly desires and ambitions.
+- [00:30:39](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1839) — In chapter 6, verse 14, he writes, but far be it from me to boast except in the cross of our Lord Jesus Christ, by which the world has been crucified to me and I to the world.
+- [00:30:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1853) — So the world crucified to me and I to the world.
+- [00:30:55](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1855) — It's putting it in a little bit of a different way, but it's the same sense as what we've read in verse 20 here.
+- [00:31:19](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1879) — In chapter 5, verse 24, he puts it like this.
+- [00:31:22](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1882) — And those who belong to Christ Jesus have crucified the flesh with its passions and desires.
+- [00:31:30](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1890) — The flesh, this is often and here used by Paul in a particular manner.
+- [00:31:39](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1899) — It has a meaning to it, and that meaning it's a term for the self, as just described of the old self, the flesh.
+- [00:31:48](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1908) — Okay?
+- [00:31:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1909) — It's the self will.
+- [00:31:50](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1910) — It is the self purpose.
+- [00:31:52](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1912) — It's the self desires and pleasures and ambitions.
+- [00:31:56](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1916) — In contrast to the spirit.
+- [00:32:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1920) — That control and shaping of the Holy Spirit characterized by God's will, God's purposes, and God's glory.
+- [00:32:09](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1929) — If you turn to Romans chapter 8, Romans chapter 8.
+- [00:32:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1940) — Beginning in verse 5.
+- [00:32:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1946) — Paul writes, for those who live according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit set their minds on the things of the Spirit.
+- [00:32:39](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1959) — For to set the mind on the flesh is death, but to set the mind on the Spirit is life and peace.
+- [00:32:46](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1966) — For the mind that is set on the flesh is hostile to God, for it does not submit to God's law.
+- [00:32:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1973) — Indeed, it cannot.
+- [00:32:55](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1975) — Those who are in the flesh cannot please God.
+- [00:32:59](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1979) — The old self is in bondage to sin and darkness.
+- [00:33:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1986) — Yes, even when that darkness seems to be a noble light.
+- [00:33:16](https://www.youtube.com/watch?v=EtB3F5THMmU&t=1996) — This is the old self.
+- [00:33:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2001) — In Romans 6, verse 6, he writes, we know that our old self was crucified with him in order that the body of sin might be brought to nothing, so that we would no longer be enslaved to sin.
+- [00:33:37](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2017) — But as followers of Christ, we know that we do still sin, don't we?
+- [00:33:51](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2031) — And so this speaks to the already not yet perspective of our Christian lives.
+- [00:34:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2041) — The old self is crucified, but we still struggle with the memory and habits of the old self, brothers and sisters.
+- [00:34:15](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2055) — The selfishness that we regularly revert to, not because we're in bondage to it any longer, because we have the Holy Spirit, but because we're used to it and still learning to put away our selfishness.
+- [00:34:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2075) — So although we are fully justified in Christ, we are progressively being sanctified.
+- [00:34:46](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2086) — So you might say, we are those who are in Christ, we are fully saved, but we're not fully formed.
+- [00:35:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2100) — We are progressively growing up and into the salvation that we have obtained by grace through faith.
+- [00:35:09](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2109) — I read Romans 6, 6.
+- [00:35:12](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2112) — I'm going to continue that a couple more verses, starting again in verse 6.
+- [00:35:16](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2116) — We know that our old self was crucified with him in order that the body of sin might be brought to nothing, so that we would no longer be enslaved to sin.
+- [00:35:25](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2125) — For one who has died has been set free from sin.
+- [00:35:29](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2129) — Now if we have died with Christ, we believe that we will also live with him.
+- [00:35:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2135) — I'm going to skip to verse 11 of that chapter.
+- [00:35:38](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2138) — So you must also consider yourselves dead to sin and alive to God in Christ Jesus.
+- [00:35:46](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2146) — Let not sin therefore reign in your mortal body to make you obey its passions.
+- [00:35:51](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2151) — Now do you see what just happened there?
+- [00:35:52](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2152) — He said, consider yourselves dead to sin.
+- [00:35:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2157) — And then he exhorts them, let not
+- [00:36:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2160) — Sin therefore reign.
+- [00:36:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2162) — We have the presence of sin around us, and we still battle the old man in its habits and its memories, but we're not enslaved to it.
+- [00:36:15](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2175) — That man has been crucified.
+- [00:36:19](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2179) — Galatians 5 16.
+- [00:36:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2181) — But I say, walk by the Spirit, and you will not gratify the desires of the flesh.
+- [00:36:28](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2188) — Walk by the Spirit, and you will not gratify the desires of the flesh.
+- [00:36:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2193) — For the unbeliever, this is impossible.
+- [00:36:40](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2200) — But for the believer, it's not automatic.
+- [00:36:50](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2210) — So we're exhorted to walk in the salvation that's already been obtained.
+- [00:37:04](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2224) — Ephesians chapter 4.
+- [00:37:07](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2227) — If you'd like to turn there, Ephesians chapter 4, Paul writes.
+- [00:37:15](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2235) — Now this I say, starting in verse 17.
+- [00:37:18](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2238) — 17.
+- [00:37:19](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2239) — Now this I say and testify in the Lord that you must no longer walk as the Gentiles do.
+- [00:37:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2246) — Here's not even simply non-Jews, but those separated from God.
+- [00:37:30](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2250) — Don't walk as one separated from God.
+- [00:37:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2253) — In the futility of their minds, they are darkened in their understanding, alienated from the life of God because of the ignorance that is in them due to their hardness of heart.
+- [00:37:44](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2264) — They have become callous and have given themselves up to sensuality, greedy to practice every kind of impurity.
+- [00:37:51](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2271) — But that is not the way you learned Christ, assuming that you have heard about him and were taught in him as the truth is in Jesus to put off your old self, which belongs to your former manner of life, and is corrupt through deceitful desires, and to be renewed in the spirit of your minds and to put on, be putting on continually the new self, created after the likeness of God in true righteousness and holiness.
+- [00:38:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2311) — So while I have not yet completed my journey, I can be confident that if I'm in Christ, then my old self with its enslavement to the flesh has been crucified.
+- [00:38:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2329) — I am a new creation.
+- [00:38:56](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2336) — The second clause.
+- [00:39:58](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2398) — Meaning, I don't
+- [00:40:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2400) — Live for me.
+- [00:40:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2402) — Meaning, my life is not found in me.
+- [00:40:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2406) — It is not self-purposed.
+- [00:40:08](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2408) — It is not centered on me.
+- [00:40:09](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2409) — It's not about fulfilling my will and desires.
+- [00:40:11](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2411) — It's not from me, it's not for me, it's not of me.
+- [00:40:16](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2416) — Have you ever seen sports is a big deal in our society.
+- [00:40:24](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2424) — Alright.
+- [00:40:25](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2425) — And sometimes you'll see like a shirt, and it'll say, baseball is life.
+- [00:40:32](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2432) — Okay.
+- [00:40:34](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2434) — And you know, hopefully they don't take that too far, but but what idea does that you know evoke in us?
+- [00:40:44](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2444) — Baseball is life.
+- [00:40:45](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2445) — It means I eat, sleep, and drink baseball.
+- [00:40:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2449) — It means everything I do is about baseball.
+- [00:40:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2453) — Now someone I would imagine would again not take that too far, but that's the idea.
+- [00:41:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2460) — All right.
+- [00:41:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2462) — Everything is toward the end of baseball.
+- [00:41:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2466) — Okay.
+- [00:41:07](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2467) — Well, here, in a more real and serious sense, Jesus is life.
+- [00:41:18](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2478) — I do all of those things and more toward, about, for, through, in Christ.
+- [00:41:27](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2487) — My life is centered on, my life is patterned after, and my life is given over to Christ.
+- [00:41:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2495) — Such that, when it's at its very, very, very, there's not much rob that's there.
+- [00:41:46](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2506) — In the selfish, self-centered sense.
+- [00:41:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2513) — 2 Corinthians 5, 17, you may have already thought of this as I quasi-quoted it a minute ago.
+- [00:41:58](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2518) — If anyone is in Christ, he is a new creation.
+- [00:42:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2522) — The old has passed away, behold, the new is come.
+- [00:42:07](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2527) — Colossians chapter 3, verses 3 and 4.
+- [00:42:10](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2530) — For you have died, and your life is hidden with Christ in God.
+- [00:42:14](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2534) — When Christ, who is your life, appears, then you also will appear with him in glory.
+- [00:42:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2541) — And how, friends, is Christ in us?
+- [00:42:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2546) — Well, by the indwelling of the Holy Spirit.
+- [00:42:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2551) — In Galatians chapter 4, verse 6, he writes, and because you are sons, God has sent the Spirit of His Son into our hearts.
+- [00:42:58](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2578) — If in fact the Spirit of God dwells in you.
+- [00:43:00](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2580) — Anyone who does not have the Spirit of Christ does not belong to him.
+- [00:43:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2586) — But if Christ is in you through the Spirit, although the body is dead because of sin, the Spirit is life because of righteousness.
+- [00:43:16](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2596) — If the Spirit of Him who raised Jesus from the dead dwells in you, he who raised Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you.
+- [00:43:29](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2609) — We are in dwelt by the Holy Spirit, the Spirit of Christ, the Spirit of the Father, the Spirit of God, who empowers us, teaches us, guides us, convicts us, and unites us with God.
+- [00:43:45](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2625) — The third clause, the third clause.
+- [00:43:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2629) — And the life I now live in the flesh, I live by faith in the Son of God.
+- [00:43:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2637) — Now, we have this word flesh again.
+- [00:44:04](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2644) — A word, the same word, just like in our everyday lives, just like in the books we read, just like in the holy scriptures, a word that is used may convey different things in different contexts.
+- [00:44:22](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2662) — Paul often uses the word flesh to have that very pregnant meaning in it we talked about.
+- [00:44:28](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2668) — But sometimes it's used in a much more plain way.
+- [00:44:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2671) — This is one of those times.
+- [00:44:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2673) — Context makes it so very clear.
+- [00:44:36](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2676) — Here, the flesh is being used to signify our earthly life.
+- [00:44:42](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2682) — So many translations, several translations translate that word simply body.
+- [00:44:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2689) — The life I now live in the body.
+- [00:44:52](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2692) — Okay.
+- [00:44:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2693) — I live by faith in the Son of God.
+- [00:44:55](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2695) — The CSB, Christian, for example, translates it the same way, except just flips that one word to make that distinction clear.
+- [00:45:04](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2704) — Alright.
+- [00:45:05](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2705) — So, the way that we might inflect this properly would be the life I now live in the body.
+- [00:45:12](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2712) — The life I now live in the flesh versus how I used to live.
+- [00:45:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2720) — The life now that I live in the body, I live by faith in the Son of God.
+- [00:45:27](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2727) — Galatians 5, I read verse 24.
+- [00:45:29](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2729) — I'm going to read that again and add verse 25.
+- [00:45:34](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2734) — Those who belong to Christ Jesus have crucified the flesh, that's the sinful self, with its passions and desires.
+- [00:45:42](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2742) — If we live by the Spirit, let us also keep in step with the Spirit.
+- [00:45:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2749) — So this is this is living by the Spirit, living by faith in the Son of God.
+- [00:45:54](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2754) — You know, Pastor Mike regularly reminds us that faith always has an object.
+- [00:46:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2762) — This isn't, this isn't just live by faith.
+- [00:46:09](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2769) — This isn't faith in myself, faith in my heart, faith in my strength.
+- [00:46:12](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2772) — It's not faith in my friends, it's not faith in my family, it's not faith in the goodness of man, it's not faith in my political party, it's not faith in karma, it's not faith that it's all just gonna work out.
+- [00:46:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2786) — It's not faith in oh, the man upstairs, and it's not faith that all roads lead to the same place or destiny.
+- [00:46:34](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2794) — It's faith in Christ.
+- [00:46:43](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2803) — Still, what does that mean?
+- [00:46:44](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2804) — I live by the means of faith.
+- [00:46:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2809) — It is how I possess life, it's how I live out life.
+- [00:46:54](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2814) — Okay.
+- [00:47:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2821) — And that faith is properly placed in Christ to believe who He is, to trust Him, to love Him, and from those to obey Him.
+- [00:47:30](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2850) — I don't just pray by faith.
+- [00:47:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2853) — I live.
+- [00:47:35](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2855) — I live this mortal life, this body, this flesh by faith in the Son of God.
+- [00:47:46](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2866) — Life is taken hold of by faith in all areas.
+- [00:47:52](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2872) — This is the pattern.
+- [00:47:56](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2876) — This is the nature of the Christian life.
+- [00:48:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2881) — In our daily walk, this side of heaven, it ain't perfect.
+- [00:48:09](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2889) — We're growing.
+- [00:48:11](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2891) — This is the nature of the Christian life.
+- [00:48:15](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2895) — And it's it's frankly, it's not this.
+- [00:48:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2900) — Take it in a certain sense is going to sound awful, but I hope you can track with me.
+- [00:48:24](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2904) — It's not a, it's not about perfection, it's not about doing the right things.
+- [00:48:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2911) — It's about the depths of our hearts, our orientation toward Christ.
+- [00:48:39](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2919) — And this pattern that we progressively fill out in our journeys of devotion.
+- [00:48:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2929) — There's one more clause.
+- [00:49:02](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2942) — Now it's interesting because the theological thrust of this would seem to have been basically complete without this last clause.
+- [00:49:25](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2965) — But it's punctuated here in terms of God's love, his sacrifice, and his desire for relationship with us.
+- [00:49:39](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2979) — It's not, this is not just ornamental.
+- [00:49:45](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2985) — While God's ultimate purpose for all things is his glory, we do see that underneath this, God's primary motivation for the gospel is love.
+- [00:49:59](https://www.youtube.com/watch?v=EtB3F5THMmU&t=2999) — For God's so love the world that he gave.
+- [00:50:07](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3007) — Our holy all-powerful God is personal, is relational.
+- [00:50:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3020) — God loved me.
+- [00:50:22](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3022) — Romans 5:8, but God shows his love for us in that while we were still sinners, Christ died for us.
+- [00:50:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3033) — So as I desire to honor and glorify him, my walk with him is personal and relational and devotional, full of love and thanksgiving and adoration.
+- [00:50:52](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3052) — I have been crucified with Christ.
+- [00:50:55](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3055) — It is no longer I who live, but Christ who lives in me.
+- [00:50:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3057) — And the life I now live in the flesh, I live by faith in the Son of God who loved me and gave himself for me.
+- [00:51:06](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3066) — This is the pattern.
+- [00:51:07](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3067) — This is the nature of the Christian life.
+- [00:51:15](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3075) — Now, a couple of concluding exhortations out of this.
+- [00:51:22](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3082) — First, to the follower of Christ, to the believer, and then to the nonbeliever.
+- [00:51:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3091) — To the believer.
+- [00:51:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3093) — Four quick words.
+- [00:51:36](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3096) — Number one.
+- [00:51:38](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3098) — This shows us that the nature of the Christian life is not about simply appreciating Christ or being a fan of Christ or celebrating Christ.
+- [00:51:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3109) — Your life is in him.
+- [00:51:54](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3114) — Your life is in him.
+- [00:51:58](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3118) — That's the Christian life.
+- [00:52:03](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3123) — Number two, there has been for I don't know how long this Lordship debate, this lordship debate, this debate among professing Christians about do you really have to, do you really have to, does Jesus really have to be your Lord to be your Savior?
+- [00:52:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3146) — Can you have Jesus as your Savior but not your Lord?
+- [00:52:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3151) — And this verse among hundreds of others shows the lunacy of that debate.
+- [00:52:46](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3166) — If your life is not in Christ, we're not talking about perfection, but if your life is not in Christ, he's not your Savior.
+- [00:53:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3181) — With your mouth you confess that Jesus is Lord.
+- [00:53:07](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3187) — Third.
+- [00:53:10](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3190) — The relationship of works and faith.
+- [00:53:17](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3197) — This is a big thing.
+- [00:53:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3200) — Our works flow out of our faith.
+- [00:53:28](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3208) — Our obedience flows out of our devotion.
+- [00:53:33](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3213) — We're not saved by works, but if there is no fruit, there is no root.
+- [00:53:47](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3227) — How much works?
+- [00:53:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3229) — Where's that threshold?
+- [00:53:51](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3231) — If that's your question, you're asking the wrong question.
+- [00:53:58](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3238) — If my life as a professing Christian is deficient in fruit, the answer isn't to make more fruit.
+- [00:54:10](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3250) — The answer is to look at my heart.
+- [00:54:13](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3253) — It's to consider my faith.
+- [00:54:19](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3259) — And fourth, compartmentalizing life.
+- [00:54:25](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3265) — Which means that this area of my life is God's, this area of my life is mine.
+- [00:54:30](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3270) — Okay.
+- [00:54:32](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3272) — Well we can see how the nature of the Christian life projects onto some misguided idea of compartmentalizing my spiritual life.
+- [00:54:44](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3284) — Now my life, my spiritual life is going to show up in different ways in different areas of life, and it takes wisdom.
+- [00:54:51](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3291) — But who am I at work?
+- [00:54:53](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3293) — Who I am at work, I've been crucified with Christ.
+- [00:54:55](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3295) — Who am I at home?
+- [00:54:56](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3296) — I've been crucified with Christ.
+- [00:54:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3297) — Who am I at play?
+- [00:54:58](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3298) — I've been crucified with Christ.
+- [00:55:01](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3301) — When I'm on vacation, I've been crucified with Christ.
+- [00:55:05](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3305) — When I'm at the movies or sporting event, or at the store, I've been crucified with Christ.
+- [00:55:16](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3316) — The life I now live, I live by faith in the Son of God.
+- [00:55:21](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3321) — Now, word finally to the non-Christian.
+- [00:55:26](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3326) — My word is you need Christ.
+- [00:55:32](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3332) — Who loved you and gave himself for you?
+- [00:55:37](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3337) — I say in love and I plead.
+- [00:55:43](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3343) — You need Christ.
+- [00:55:48](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3348) — It's not just a good idea.
+- [00:55:49](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3349) — It's the only way to realize your sinfulness and your need for Christ.
+- [00:55:57](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3357) — And to submit to him.
+- [00:56:05](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3365) — And I would just want to encourage you while we prepare to sing as we sing to contemplate, continue to contemplate, talk these over among one another.
+- [00:56:14](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3374) — I'd love to pray with anyone about any of these things.
+- [00:56:17](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3377) — So let's stand together as you stand.
+- [00:56:20](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3380) — I'm going to pray as you grab your handles.
+- [00:56:24](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3384) — Let's pray.
+- [00:56:25](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3385) — Lord, we thank you for your mighty word and your will, your purposes, and we thank you for Christ.
+- [00:56:31](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3391) — And we thank you for your love and your mercy.
+- [00:56:36](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3396) — In Jesus' name we pray.
+- [00:56:38](https://www.youtube.com/watch?v=EtB3F5THMmU&t=3398) — Amen.

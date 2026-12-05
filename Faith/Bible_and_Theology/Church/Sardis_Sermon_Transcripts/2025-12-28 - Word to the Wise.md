@@ -1,0 +1,411 @@
+---
+title: "Word to the Wise"
+passage: "Proverbs 1:1-7"
+youtube: "https://www.youtube.com/watch?v=lDfQSFv0uqk"
+speaker: "Rob Tompkins"
+date: 2025-12-28
+church: "Sardis Baptist Church"
+---
+
+# Word to the Wise
+
+[Watch on YouTube](https://www.youtube.com/watch?v=lDfQSFv0uqk)
+
+**Passage:** Proverbs 1:1-7
+
+## Transcript
+
+- [00:00:00](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=0) — No, we are about to close out the year 2025 and embark on a new year, 2026.
+- [00:00:09](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=9) — You know, um there's nothing really inherently spiritual about flipping the calendar of the Roman year, right?
+- [00:00:24](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=24) — Um, when we end the year and begin a new year, it does provide what turns out to be a good moment for most of us to do some reflection on the previous year and looking forward, even reflecting, what's I don't know the right English word, proflecting, I'm not sure, uh, ahead toward uh the year that's to come.
+- [00:00:56](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=56) — And in fact, that's why we have this common practice of making resolutions, which again, there's nothing, you know, um directly biblical about doing such on January 1st, but it's not a bad thing to do, to take times to reflect.
+- [00:01:13](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=73) — And you know, next week, Pastor Mike is going to bring a special message as we launch into the new year.
+- [00:01:19](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=79) — And this morning I'm gonna bring a message as we reflect uh on our time and times as well.
+- [00:01:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=85) — We're gonna talk about wisdom.
+- [00:01:27](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=87) — We're gonna talk about wisdom this morning, and so some questions just to kind of um get our brains going this morning.
+- [00:01:36](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=96) — Some of these are kind of simple, but again, just kind of getting us thinking.
+- [00:01:41](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=101) — Is it your desire to be wise?
+- [00:01:45](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=105) — Is it your desire, in fact, to be wise?
+- [00:01:51](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=111) — Uh do you want your children or grandchildren or other loved ones to be people of wisdom, to have wisdom, to have wise insight.
+- [00:02:10](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=130) — Of course, no one in their right mind would say they want to be a fool.
+- [00:02:17](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=137) — No one would want to say they want to possess foolishness, right?
+- [00:02:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=141) — And so, what does it even really mean to be wise?
+- [00:02:29](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=149) — And how do you grow in wisdom?
+- [00:02:34](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=154) — So, this morning, we're gonna consider some foundational truths about wisdom, really boiling down to what wisdom is.
+- [00:02:52](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=172) — And so, if on the street someone were to come up to you and ask you where in the Bible you might turn to study wisdom, there are many places you would go, I think, but probably pretty near the top, if not the top of our list would be in fact the book of Proverbs.
+- [00:03:12](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=192) — Okay, and that's where we're gonna turn today.
+- [00:03:15](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=195) — So if you've got your Bible with you, please turn to Proverbs chapter one.
+- [00:03:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=201) — Proverbs chapter one, and we're gonna read the first seven verses of Proverbs 1.
+- [00:03:32](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=212) — This is the word of God.
+- [00:03:38](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=218) — The Proverbs of Solomon, son of David, King of Israel, to know wisdom and instruction, to understand words of insight, to receive instruction in wise dealing in righteousness, justice, and equity, to give prudence to the simple, knowledge and discretion to the youth.
+- [00:04:01](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=241) — Let the wise hear and increase in learning, and the one who understands obtain guidance.
+- [00:04:08](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=248) — To understand a proverb and a saying, the words of the wise and their riddles.
+- [00:04:15](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=255) — The fear of the Lord is the beginning of knowledge.
+- [00:04:18](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=258) — Fools despise wisdom and instruction.
+- [00:04:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=265) — Let's pray.
+- [00:04:26](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=266) — Let's pray.
+- [00:04:29](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=269) — Lord, thank you so much for making it possible for us to gather this morning for our fellowship together.
+- [00:04:41](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=281) — For us to join our hearts and join our voices in worship.
+- [00:04:47](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=287) — And now to open your word.
+- [00:05:03](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=303) — By the work of your Holy Spirit.
+- [00:05:07](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=307) — And therefore you'll be honored.
+- [00:05:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=311) — We just love you.
+- [00:05:13](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=313) — We praise you.
+- [00:05:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=316) — We thank you for your marvelous blessings.
+- [00:05:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=321) — In Jesus' name we pray.
+- [00:05:23](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=323) — Amen.
+- [00:05:23](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=323) — Amen.
+- [00:05:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=325) — So let's begin by asking what is wisdom.
+- [00:05:34](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=334) — And so I'm thinking of wisdom in relation to insight.
+- [00:05:42](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=342) — Okay.
+- [00:05:43](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=343) — And so I'm gonna toss out to you a super generic definition of wisdom.
+- [00:05:55](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=355) — And if you're writing things down, don't even feel compelled to write this down.
+- [00:06:00](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=360) — All right.
+- [00:06:00](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=360) — I'm gonna start with this.
+- [00:06:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=362) — Really generic definition of wisdom.
+- [00:06:06](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=366) — Okay.
+- [00:06:07](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=367) — Recognizing a desired end, so recognizing a desired end or a goal and the means of reaching it.
+- [00:06:18](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=378) — Recognizing a desired end and a means of reaching it.
+- [00:06:23](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=383) — Again, very generic.
+- [00:06:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=385) — This generic definition would suffice in just secular circles as far as understanding.
+- [00:06:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=395) — Now we we could define it other ways, but this is a way of defining it.
+- [00:06:40](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=400) — And this would actually suffice from a spiritual standpoint.
+- [00:06:47](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=407) — It would conform to a biblical understanding of wisdom.
+- [00:06:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=414) — We know that that wisdom is more than just intelligence.
+- [00:06:59](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=419) — We know the wisdom is more than strength.
+- [00:07:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=422) — Okay.
+- [00:07:04](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=424) — Um in fact, a difference between knowledge and wisdom.
+- [00:07:08](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=428) — Knowledge is knowing that a tomato is a fruit.
+- [00:07:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=434) — Wisdom is knowing that you don't put a tomato in a fruit salad.
+- [00:07:19](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=439) — Okay, you with me?
+- [00:07:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=441) — Okay, I'm just checking to see if you're awake, all right.
+- [00:07:23](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=443) — Thank you.
+- [00:07:24](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=444) — All right.
+- [00:07:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=445) — Um so again, for that for that really generic definition, we we could view this in spiritual terms.
+- [00:07:33](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=453) — A desired end would be God's glory.
+- [00:07:37](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=457) — Ultimately, that is the desired end of all things for us, all right?
+- [00:07:41](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=461) — God's glory, or in a particular circumstance, the desired end would be to seek the will of God, okay?
+- [00:07:50](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=470) — And the means.
+- [00:07:52](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=472) — To achieving the desired end within us would be the capacities that God gives us, the truths, the capacities he gives us, according to his revealed truth and word, according to biblical principles.
+- [00:08:06](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=486) — Now, this is well and good, alright, but this is this is really the 30,000 foot view, alright?
+- [00:08:13](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=493) — And it's it's really just it's just a concept.
+- [00:08:17](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=497) — That's why I said you don't even really need to write this down.
+- [00:08:19](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=499) — We we we really for this to be helpful to talk about wisdom, we need to we need to drill down a little bit more, alright?
+- [00:08:28](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=508) — And so we're gonna go further, we're gonna look at wisdom this morning biblically, really wisdom biblically in three fundamental respects.
+- [00:08:40](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=520) — Alright, and if you if you have a service sheet where you have the invitation to jot down any notes as you feel led, you'll see some blanks there, and you'll see that the ordering is reversed, number three and then number two, and then number one, and this is not to be cute, but you'll see why they are ordered this way.
+- [00:09:03](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=543) — Alright, so we're gonna look into Proverbs, particularly these seven verses.
+- [00:09:10](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=550) — First, I'm gonna make some very brief introductory comments about the book of Proverbs, all right.
+- [00:09:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=561) — A wonderful gift from the Lord this book is, all right.
+- [00:09:27](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=567) — One question that needs to be asked and answered is what is a proverb?
+- [00:09:38](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=578) — What is a proverb?
+- [00:09:41](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=581) — Because a proverb is not a promise.
+- [00:09:49](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=589) — This is important because sometimes when believers study the word, they may come at it in view of proverb being promise.
+- [00:10:07](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=607) — A proverb is a wise saying.
+- [00:10:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=614) — A proverb is a wise saying.
+- [00:10:17](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=617) — There are proverbs from other cultures throughout time.
+- [00:10:24](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=624) — One proverb is all good things come to him that waits.
+- [00:10:29](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=629) — That's a proverb.
+- [00:10:30](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=630) — It's not a proverb you'll find literally in scripture, but it's a proverb in the world.
+- [00:10:39](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=639) — Um here's another proverb for you.
+- [00:10:43](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=643) — Man who lives in glass house should change clothes in basement.
+- [00:10:51](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=651) — Now you're awake.
+- [00:10:52](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=652) — Okay.
+- [00:10:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=654) — Ancient Chinese proverb there.
+- [00:10:57](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=657) — Alright.
+- [00:10:59](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=659) — A proverb is a wise saying.
+- [00:11:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=662) — It is a principle.
+- [00:11:04](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=664) — And in our book of Proverbs, and there, by the way, are many proverbs in the scriptures that are not contained in the book of Proverbs, alright?
+- [00:11:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=674) — But the Proverbs that we have in our scripture are more than wise sayings.
+- [00:11:20](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=680) — They are inspired, they are from God, but they are principles.
+- [00:11:26](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=686) — They are principles to follow.
+- [00:11:31](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=691) — And so it's important when we read Proverbs like Proverb 22, verse 6 train up a child in the way he should go, even when he is old, he will not depart from it.
+- [00:11:46](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=706) — What a great proverb, what an important truth.
+- [00:11:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=714) — That is a principle that should guide us and remind us.
+- [00:12:00](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=720) — It's though a proverb, it's not a promise.
+- [00:12:07](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=727) — As God will allow our children to reject their upbringing.
+- [00:12:13](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=733) — He will allow this.
+- [00:12:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=736) — And that does not make God faithless.
+- [00:12:23](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=743) — If we confuse a proverb with a promise, we will have some crises of our faith that are difficult to swear.
+- [00:12:34](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=754) — Now, in the book of Proverbs, the first nine chapters, the first nine chapters are effectively an extended prologue to the book of Proverbs.
+- [00:12:46](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=766) — All right.
+- [00:12:46](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=766) — There are introductory admonitions and warnings, and in the first nine chapters, it really establishes the importance of wisdom versus the allure of evil, and the significance of heeding to instruction to gain wisdom and insight and prudence and understanding.
+- [00:13:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=791) — Once you hit chapter ten, then the Proverbs begin to roll.
+- [00:13:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=796) — They seem to be rapid fire, all right?
+- [00:13:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=801) — And it's it's in a poetic form from the original Hebrew, and commonly you'll find the Proverbs, in fact, turn over, turn over to chapter ten.
+- [00:13:32](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=812) — Turn over to chapter ten.
+- [00:13:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=815) — Commonly you'll find the Proverbs to be organized in a two-line structure, generally speaking, where the second line, now because of the margins in your Bible, they may have, you know, you can see where it's two lines that it may take up three or four lines, and you see how they use the indentations there.
+- [00:14:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=842) — The second line of this structure usually involves a modified restatement of the first line or a contrast to the first line, or a furthering of the concept from the first line.
+- [00:14:22](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=862) — Usually one of those three things is happening, and it's always got the purpose of expanding or refining the concept that's being related to us in the Proverbs.
+- [00:14:38](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=878) — So you see in chapter 10, the Proverbs of Solomon, a wise son makes a father glad, but a foolish son is a sorrow to his mother.
+- [00:14:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=893) — Treasures gained by wickedness do not profit, but righteousness delivers from death.
+- [00:14:59](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=899) — And when you combine those and begin to look at them closely, you can unpack more of the meaning behind it by using the comparison and the contrast between the first and second lines.
+- [00:15:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=914) — Now, we're going to go ahead and dig into these three aspects of wisdom that we glean from Scripture.
+- [00:15:37](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=937) — The first one is the wisdom of insight.
+- [00:15:44](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=944) — The wisdom of insight.
+- [00:15:46](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=946) — This is wisdom that is gained.
+- [00:15:48](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=948) — All right.
+- [00:15:50](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=950) — And this is what is probably most commonly thought of in terms of wisdom.
+- [00:15:59](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=959) — Possessing wisdom, having wisdom, is this gained insight.
+- [00:16:08](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=968) — So let's look at our passage here.
+- [00:16:10](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=970) — Proverbs chapter one.
+- [00:16:13](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=973) — In the first, um, I'm going to read the first five verses again.
+- [00:16:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=976) — The Proverbs of Solomon, son of David, king of Israel, to know wisdom and instruction, to understand, words of insight, to receive instruction in wise dealing, in righteousness, justice, and equity, to give prudence to the simple, knowledge and discretion to the youth.
+- [00:16:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=995) — Let the wise hear an increase in learning, and the one who understands, obtain guidance.
+- [00:16:42](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1002) — See all of these different words, they're pointing to the same thing.
+- [00:16:49](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1009) — Wisdom, instruction, insight, wise dealing, prudence, knowledge, discretion, learning, guidance.
+- [00:17:08](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1028) — And if you're in a different translation, you may have some other words that are effectively synonymous to those.
+- [00:17:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1036) — They're all pointing to, I'm just gonna put it under the term insight, the wisdom of insight.
+- [00:17:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1045) — Because it's not intelligence, it's not mere knowledge.
+- [00:17:36](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1056) — So in scripture, wisdom that one gains, the insight that one gains, is related to practical living.
+- [00:17:52](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1072) — In scripture, they're not generally talking about it in just an intellectual or academic sense.
+- [00:18:00](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1080) — We see a little bit more of this reflected in the New Testament when Paul addresses the wisdom of the world and the wisdom of the Greeks, because they really began to see in the Hellenistic world the pursuit of what they sometimes call wisdom to be very much more theoretical, all right?
+- [00:18:20](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1100) — That's not the biblical standard of wisdom.
+- [00:18:24](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1104) — And that's really not how most of us in our daily lives think about wisdom in a really very academic way.
+- [00:18:30](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1110) — It's very practical.
+- [00:18:31](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1111) — And in scripture, wisdom can also cover the category of skills, like the craftsmen who were enlisted to lead in the building of the temple, their abilities and craftsmanship was also under the heading of a wisdom that they had been given from the Lord.
+- [00:18:55](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1135) — All right, so but all of this we're gonna focus on wisdom that is gained.
+- [00:19:01](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1141) — We're gonna focus on insight, which includes all of these different words that we've highlighted from the first five verses of chapter one.
+- [00:19:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1151) — Now, essentially, wisdom that is gained, the wisdom of insight comes from three sources.
+- [00:19:19](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1159) — We see this throughout Scripture.
+- [00:19:22](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1162) — There are three sources of gained wisdom, knowledge, experience, and the Holy Spirit.
+- [00:19:38](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1178) — So knowledge, so that's that's insight that is learned.
+- [00:19:44](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1184) — Experience, that is insight that comes from life that is lived.
+- [00:19:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1193) — And sometimes God just grants people wisdom via the Holy Spirit.
+- [00:20:01](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1201) — And what this might look like for us is a perhaps a God given intuition or a wisdom that He gives us for a certain time or a certain circumstance.
+- [00:20:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1214) — Listen to just a couple more Proverbs.
+- [00:20:18](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1218) — Proverbs 13, 16, and I mean, we could have gone, I had to just shorten the list of Proverbs I'm reading as examples of these things.
+- [00:20:27](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1227) — There are so many, all right.
+- [00:20:30](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1230) — Every prudent man acts with knowledge, but a fool flaunts his folly.
+- [00:20:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1235) — So every prudent man acts with knowledge.
+- [00:20:37](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1237) — This is the wisdom gained, all right?
+- [00:20:40](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1240) — Proverbs 14 8.
+- [00:20:42](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1242) — The wisdom of the prudent is to discern his way, but the folly of fools is deceiving.
+- [00:20:49](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1249) — Again, the wisdom of the prudent is to discern his way.
+- [00:20:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1253) — That is his gained insight.
+- [00:20:55](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1255) — These speak of wisdom that is gained.
+- [00:20:58](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1258) — Also, in our first chapter, we didn't read it, but skipping down to verse 22 in chapter one.
+- [00:21:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1271) — Now, you may have quotation marks there.
+- [00:21:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1274) — If you look up at verse 20, oftentimes in scripture, and especially in the wisdom literature, wisdom is personified, usually as a woman.
+- [00:21:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1285) — Here, verse 20, wisdom cries aloud in the street.
+- [00:21:29](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1289) — In the markets, she raises her voice.
+- [00:21:32](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1292) — If you look at verse 22, this is what she calls out.
+- [00:21:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1295) — How wisdom, this is wisdom calling out.
+- [00:21:38](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1298) — How long, O simple ones, will you love being simple?
+- [00:21:40](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1300) — How long will scoffers delight in their scoffing and fools hate knowledge?
+- [00:21:47](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1307) — Fools hate knowledge.
+- [00:21:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1314) — Okay.
+- [00:21:57](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1317) — So this is this is the wisdom of insight.
+- [00:22:00](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1320) — That's number three, yes, on the top of your list.
+- [00:22:04](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1324) — Number two is the wisdom of disposition.
+- [00:22:12](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1332) — The wisdom of disposition.
+- [00:22:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1336) — And this precedes insight.
+- [00:22:20](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1340) — So that's why this is actually number two.
+- [00:22:26](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1346) — This precedes insight.
+- [00:22:28](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1348) — Look at our passage again.
+- [00:22:30](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1350) — I'm going to start in verse 5, but then read verse 6 as well.
+- [00:22:34](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1354) — Let the wise hear and increase in learning, and the one who understands obtain guidance to understand a proverb and saying the words of the wise and their riddles.
+- [00:22:49](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1369) — So this illustrates that the wisdom of gained insight is preceded by a wise disposition.
+- [00:23:03](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1383) — Let the wise hear and increase in learning.
+- [00:23:15](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1395) — So yes, the wise gain wisdom.
+- [00:23:28](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1408) — Listen to chapter 9, verse 9 begins give instruction to a wise man, and he will be still wiser.
+- [00:23:41](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1421) — Just a second ago, I quoted chapter 1, verse 22.
+- [00:23:48](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1428) — And if we look again at that verse.
+- [00:23:55](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1435) — Fools hate knowledge.
+- [00:23:58](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1438) — Okay, how long will scoffers delight in their scoffing and fools hate knowledge?
+- [00:24:04](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1444) — Fools hate knowledge.
+- [00:24:07](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1447) — That is the unwise hate wisdom.
+- [00:24:15](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1455) — The unwise of disposition hate wisdom.
+- [00:24:22](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1462) — They have nothing to do with gained insight.
+- [00:24:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1465) — They delight in scoffing.
+- [00:24:27](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1467) — The fool delights in foolishness.
+- [00:24:32](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1472) — Proverbs 10 8, the wise of heart will receive commandments, but a babbling fool will come to ruin.
+- [00:24:43](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1483) — This reflects the disposition of the wise and the oh so important trait of humility.
+- [00:24:57](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1497) — Humility versus pride or arrogance.
+- [00:25:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1502) — Proverbs 11 2.
+- [00:25:04](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1504) — When pride comes, then comes disgrace, but with the humble is wisdom.
+- [00:25:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1514) — Proverbs 12 15.
+- [00:25:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1516) — The way of a fool is right in his own eyes, but a wise man listens to advice.
+- [00:25:27](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1527) — A wise man gains the wisdom of insight.
+- [00:25:36](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1536) — So the wisdom of disposition reflects one who listens, who heeds the words of others, who wants to grow, who realizes he doesn't have all the answers, who resists the smartest person in the room syndrome.
+- [00:25:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1554) — I like the expression of Proverbs 18 15.
+- [00:25:59](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1559) — An intelligent heart acquires knowledge.
+- [00:26:05](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1565) — And the ear of the wise seeks knowledge.
+- [00:26:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1574) — Now, when I say that at face value, that sounds kind of nonsensical.
+- [00:26:18](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1578) — The wise person becomes wise.
+- [00:26:45](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1605) — We know that's not an absolute, but that is a generality from human nature, I think, as well, and we can understand that obviously because the young have not had the opportunities to gain the insights that the old have through knowledge and experience and their walk with the Lord.
+- [00:27:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1631) — However, however, even the young, even the young can be quite wise in disposition.
+- [00:27:26](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1646) — And that's what we strive to guide our young people to be.
+- [00:27:36](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1656) — And by young people, young children, teenagers in their twenties.
+- [00:27:48](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1668) — So wisdom.
+- [00:27:52](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1672) — As gained insight, wisdom as disposition, and number one, wisdom is fundamentally and firstly spiritual.
+- [00:28:08](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1688) — Wisdom is fundamentally and firstly spiritual.
+- [00:28:17](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1697) — It is moral.
+- [00:28:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1701) — So to in the world, we would use the word that it's it has a moral component.
+- [00:28:27](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1707) — In fact, it is it is first and foremost moral.
+- [00:28:31](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1711) — As believers, I prefer the word spiritual.
+- [00:28:36](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1716) — It's related to our spiritual lives and our relationship with God.
+- [00:28:42](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1722) — This is number one.
+- [00:28:48](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1728) — True wisdom is godly.
+- [00:28:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1734) — This is foundational in relation to both gained insight and disposition.
+- [00:29:09](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1749) — I think that we all already know this, but to express scripture consistently puts wisdom in moral terms.
+- [00:29:22](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1762) — I quoted the beginning of Proverbs 9.
+- [00:29:28](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1768) — I want to go back to that.
+- [00:29:30](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1770) — In fact, if you want to look there, Proverbs 9.
+- [00:29:33](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1773) — Some of you are just waiting for me to get to 9 10.
+- [00:29:38](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1778) — Proverbs 9 9.
+- [00:29:42](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1782) — Give instruction to a wise man and he will be still wiser.
+- [00:29:47](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1787) — Teach a righteous man, and he will increase in learning.
+- [00:29:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1793) — Now, now there's invoked in this dynamic of wisdom.
+- [00:30:06](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1806) — And now to verse 10, chapter 9, verse 10.
+- [00:30:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1811) — The fear of the Lord is the beginning of wisdom, and the knowledge of the holy one is insight.
+- [00:30:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1835) — Chapter 1, verse 7.
+- [00:30:37](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1837) — The fear of the Lord is the beginning of knowledge.
+- [00:30:43](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1843) — Fools despise wisdom and instruction.
+- [00:30:47](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1847) — The fear of the Lord is the beginning of knowledge.
+- [00:30:51](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1851) — The fear of the Lord is the beginning of wisdom.
+- [00:30:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1853) — They're pointing to the same, pointing to the same.
+- [00:31:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1862) — If you can turn back to Deuteronomy chapter four, Deuteronomy chapter four.
+- [00:31:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1871) — Deuteronomy, while the Israelites have wandered in the desert for forty years, and now are finally preparing to cross over into the promised land.
+- [00:31:32](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1892) — The book of Deuteronomy is a Deuteronomy, it's a second law.
+- [00:31:42](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1902) — That's what the essential purpose of Deuteronomy is.
+- [00:31:46](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1906) — And so at the first few chapters, there is a very abbreviated recounting.
+- [00:31:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1914) — Of their journey right to the generation leading up to where they stand now.
+- [00:32:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1922) — And then we have chapter 4 here, verse 1.
+- [00:32:09](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1929) — So this is now Moses speaking to them.
+- [00:32:12](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1932) — As again, they are, this is a covenant renewal, and they are going to then move into the promised land.
+- [00:32:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1941) — And now, O Israel, listen to the statutes and the rules that I'm teaching you, and do them that you may live, and go in and take possession of the land that the Lord, the God of your fathers, is giving you.
+- [00:32:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1955) — You shall not add to the word that I command you, nor take from it, that you may keep the commandments of the Lord your God that I command you.
+- [00:32:44](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1964) — Jump down to verse 5.
+- [00:32:46](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1966) — Verse 5.
+- [00:32:47](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1967) — See, I have taught you statutes and rules as the Lord my God commanded me, that you should do them in the land that you are entering to take possession of it.
+- [00:32:58](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1978) — Keep them and do them, for that will be your wisdom and your understanding, in the sight of the peoples, who, when they hear all these statutes, will say, Surely this great nation is a wise and understanding people.
+- [00:33:13](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=1993) — For what great nation is there that has a God so near to it as the Lord our God is to us whenever we call upon him.
+- [00:33:22](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2002) — And what great nation is there that has statutes and rules so righteous as all this law that I set before you today.
+- [00:33:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2033) — Should compel them to strive to follow the commands and statutes of God.
+- [00:34:03](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2043) — And we see that a result of this, verse six, as they keep and do them, that will be your wisdom and understanding in the sight of the peoples.
+- [00:34:18](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2058) — So by following God's righteous will and decrees, God's people would be seen by the world as uniquely and especially wise.
+- [00:34:38](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2078) — Isn't that amazing?
+- [00:34:48](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2088) — And this spiritual underpinning for wisdom, again, it includes both our disposition, our humility to the Lord, and the gain godly insights.
+- [00:35:06](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2106) — Let's turn to the New Testament for a minute.
+- [00:35:09](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2109) — Go to the book of James, if you would, the book of James.
+- [00:35:17](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2117) — James chapter one.
+- [00:35:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2125) — James chapter 1, verses 5 through 8.
+- [00:35:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2135) — If any of you lacks wisdom, let him ask God, who gives generously to all without reproach, and it will be given him.
+- [00:35:44](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2144) — But let him ask in faith, with no doubting, for the one who doubts, is like a wave of the sea that is driven and tossed by the wind.
+- [00:35:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2153) — For that person must not suppose that he will receive anything from the Lord.
+- [00:35:57](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2157) — He is a double minded man, unstable.
+- [00:36:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2162) — In all his ways.
+- [00:36:03](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2163) — We see here that a few things.
+- [00:36:07](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2167) — One that God is the source of wisdom.
+- [00:36:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2174) — God is the source of wisdom.
+- [00:36:21](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2181) — I love that chapter that Pastor Mike read from the middle of the book of Job, Job 28, resonating that God is the source of and giver of wisdom.
+- [00:36:42](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2202) — Also, another proverb, Proverbs 8, starting in verse 22, the Lord.
+- [00:36:52](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2212) — Now this is this is still part of the introductory portion of Proverbs.
+- [00:36:56](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2216) — All right, the Lord possessed me, that's wisdom.
+- [00:36:59](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2219) — This is still a section where wisdom is calling out.
+- [00:37:03](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2223) — The Lord possessed me, wisdom, at the beginning of his work, the first of his acts of old, ages ago I was set up at the first, before the beginning of the earth, when there were no depths, I was brought forth.
+- [00:37:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2236) — God is the source of all wisdom.
+- [00:37:22](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2242) — Also, we see in these few verses in James that God's will is to give wisdom.
+- [00:37:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2255) — God's will is to give wisdom.
+- [00:37:40](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2260) — Resonating from the Proverbs again in our first chapter, verse 20, wisdom cries aloud in the street, in the markets, she raises her voice.
+- [00:37:55](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2275) — This is wisdom.
+- [00:37:56](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2276) — At the head of the noisy streets, she cries out.
+- [00:37:59](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2279) — At the entrance of the city gates she speaks.
+- [00:38:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2282) — How long, O simple ones, will you love being simple?
+- [00:38:05](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2285) — How long will scoffers delight in their scoffing and fools hate knowledge?
+- [00:38:08](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2288) — If you turn at my reproof, behold, I will pour out my spirit to you.
+- [00:38:14](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2294) — I will make my words known to you.
+- [00:38:18](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2298) — And it continues.
+- [00:38:20](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2300) — God's will is to give wisdom, not to withhold wisdom.
+- [00:38:32](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2312) — Ask James, ask in faith.
+- [00:38:36](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2316) — Let him ask in faith with no doubting.
+- [00:38:40](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2320) — So this does not mean God is our servant or God is a genie, but to ask in faith, yes, he highlights that in asking in faith that we would not doubt, doubt much more than as we when we pray in faith, not doubting, that again that does not mean that we we God is a puppet on a string to us, but we don't doubt who God is, we don't doubt God's character, we don't doubt God's revealed truth, we don't doubt God's ability, power, and we don't doubt that God has his purposes in mind for us.
+- [00:39:40](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2380) — And then, so as we in faith ask for wisdom, he will answer.
+- [00:39:49](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2389) — So, you know, again, to some who who read at a very face value level, this exhortation from James.
+- [00:40:04](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2404) — You can take it in a unfortunately overly simplistic way.
+- [00:40:13](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2413) — God will answer that prayer.
+- [00:40:17](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2417) — But we see, even within there, it doesn't mean an immediate radical change.
+- [00:40:28](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2428) — It includes process of gained insight.
+- [00:40:33](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2433) — And we can see embedded in there the right disposition, the faithful disposition of the one who asks, which will lead to our gained wisdom from God and for God.
+- [00:40:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2454) — You know, Jesus he taught in Matthew 7.
+- [00:41:01](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2461) — Everyone, Matthew 7, starting verse 24.
+- [00:41:03](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2463) — Everyone then who hears these words of mine and does them will be like a wise man who built his house on the rock.
+- [00:41:10](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2470) — And the rain fell, and the floods came, and the winds blew and beat on that house, but it did not fall, because it had been founded on the rock, that is Christ.
+- [00:41:20](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2480) — And everyone who hears these words of mine and does not do them will be like a foolish man who built his house on the sand, that is not Christ.
+- [00:41:33](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2493) — And the rain fell and floods came, the winds blew and beat against that house, and it fell, and great was the fall of it.
+- [00:41:43](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2503) — Our disposition to be wise, ultimately, is to be built on the words of Christ, to be built on Christ.
+- [00:41:55](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2515) — And so now, in terms of these things, we think we think of godly wisdom versus worldly wisdom.
+- [00:42:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2522) — Godly wisdom versus worldly wisdom.
+- [00:42:05](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2525) — There is a wisdom in the world that God gives out as common grace.
+- [00:42:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2536) — Common sense is an example of that.
+- [00:42:19](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2539) — All right.
+- [00:42:20](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2540) — We see in the book of Ecclesiastes, the pursuits of great insights and knowledge.
+- [00:42:30](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2550) — But ultimately, from a worldly standpoint, and we see this in Ecclesiastes, they lead to what?
+- [00:42:37](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2557) — Vanity or meaninglessness.
+- [00:42:44](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2564) — So there is a worldly wisdom.
+- [00:42:48](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2568) — There is a common grace wisdom.
+- [00:42:56](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2576) — But in and of itself, it doesn't possess ultimate value, ultimate value.
+- [00:43:09](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2589) — Worldly wisdom will be based on intuition and experience without fuller spiritual revelation.
+- [00:43:19](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2599) — And so worldly wisdom will have severe limitations.
+- [00:43:25](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2605) — Worldly wisdom on its own will result in attempting to cope with spiritual issues by Godless human wisdom.
+- [00:43:42](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2622) — Now there is also worldly wisdom that is based on the systems and principles of the world as standing opposed to God.
+- [00:43:56](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2636) — That is wickedness.
+- [00:44:00](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2640) — Godly wisdom.
+- [00:44:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2642) — Is ultimately spiritual.
+- [00:44:06](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2646) — It is oriented toward righteousness.
+- [00:44:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2651) — So a really important application of this for the follower of Christ is that what might seem smart from a street smart sense if it's not righteous, if it's not godly, it's foolish.
+- [00:44:41](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2681) — And this may at times involve consequences for the child of God.
+- [00:44:48](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2688) — Because by following street smarts and street wisdom that's not godly, that's not godly, sometimes you can get ahead in the world.
+- [00:45:04](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2704) — And by following godly wisdom may and oftentimes will involve sacrifice.
+- [00:45:18](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2718) — In fact, it godly wisdom, the world may call foolish.
+- [00:45:31](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2731) — This is why we have to be oriented in our disposition and our pursuit of wisdom toward God.
+- [00:45:46](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2746) — James also writes in chapter three, verse 17, but the wisdom from above is first pure, then peaceable, gentle, open to reason, full of mercy and good fruits, impartial and sincere.
+- [00:46:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2762) — Proverbs 1533, the fear of the Lord is instruction in wisdom, and humility comes before honor.
+- [00:46:12](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2772) — And that very last verse of Job 28 that Pastor Mike read.
+- [00:46:20](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2780) — Behold the fear of the Lord, that is wisdom, and to turn away from evil is understanding.
+- [00:46:33](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2793) — So now let's reorder those three aspects.
+- [00:46:43](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2803) — Just briefly.
+- [00:46:45](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2805) — Number one, number one, wisdom is fundamentally and firstly spiritual.
+- [00:46:58](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2818) — Number two, the wisdom of disposition, which precedes number three, the wisdom of insight.
+- [00:47:17](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2837) — In God's economy, growing in insight is something typically that takes time.
+- [00:47:30](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2850) — Again, that's why generally the gray hairs are related to the wisdom, and the young, strong strapping ones, not so much.
+- [00:47:43](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2863) — But disposition, that requires no time.
+- [00:47:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2874) — That's today, each day, every day.
+- [00:48:02](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2882) — Ultimately, again, wisdom is spiritual, it's godly, it's biblical.
+- [00:48:06](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2886) — For the Christian, this means also that we don't compartmentalize our lives.
+- [00:48:12](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2892) — We don't say this is a spiritual place in my life, and this is this is just something else.
+- [00:48:18](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2898) — All right.
+- [00:48:22](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2902) — Now for the unbeliever, for the unbeliever, for number one, this has got to start with the gospel.
+- [00:48:33](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2913) — You can pursue a common grace wisdom that ultimately leads to vanity, and you can get ahead from a certain viewpoint.
+- [00:48:45](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2925) — But it's it truly, ultimately, eternally must begin with the gospel.
+- [00:48:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2934) — First Corinthians chapter 1, verses 20 to 25.
+- [00:48:58](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2938) — Paul writes, now here he's addressing sort of this Hellenistic pursuit of academic wisdom.
+- [00:49:05](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2945) — He says, Where is the one who is wise?
+- [00:49:08](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2948) — Where is the scribe?
+- [00:49:09](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2949) — Where is the debater of this age?
+- [00:49:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2951) — Has not God, has not God made foolish the wisdom of the world?
+- [00:49:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2956) — For since in the wisdom of God the world did not know God through wisdom, it pleased God through the folly of what we preach to save those who believe.
+- [00:49:27](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2967) — For Jews demand signs and Greeks seek wisdom, but we preach Christ crucified.
+- [00:49:35](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2975) — A stumbling block to Jews and folly to the Gentiles, but to those who are called both Jews and Greeks, Christ, the power of God and the wisdom of God.
+- [00:49:46](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2986) — For the foolishness of God, the quote unquote foolishness of God is wiser than men, and the quote unquote weakness of God is stronger than men.
+- [00:49:58](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=2998) — And then finally, we also remember then, according to all of these, Proverbs 3 7.
+- [00:50:09](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3009) — Do not be wise in your own eyes.
+- [00:50:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3011) — Fear the Lord and turn away from evil.
+- [00:50:13](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3013) — Brothers and sisters, we have to watch ourselves.
+- [00:50:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3016) — We have to watch ourselves, because we do indeed tend to see ourselves wiser than we really are.
+- [00:50:27](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3027) — Or maybe that's just me, because I know it's true of me.
+- [00:50:30](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3030) — I know it's very true of me.
+- [00:50:32](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3032) — Oh.
+- [00:50:38](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3038) — What do we want for the loved ones around us?
+- [00:50:44](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3044) — We want them, we want them to manage their money well, we want them to have peace in their lives.
+- [00:50:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3053) — We want them to take care of themselves.
+- [00:50:59](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3059) — But way more.
+- [00:51:48](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3108) — Then you will understand righteousness and justice and equity, every good path.
+- [00:51:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3113) — For wisdom will come into your heart, and knowledge will be pleasant to your soul.
+- [00:52:08](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3128) — Let's pray.
+- [00:52:11](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3131) — Lord God, we thank you for your presence with us.
+- [00:52:16](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3136) — This morning, we thank you for your word, your words, your wisdom, your grace.
+- [00:52:29](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3149) — And as we turn our attention to the table, we thank you for your gospel, your life, your sacrifice, atonement, and the new covenant.
+- [00:52:53](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3173) — In Jesus' name we pray.
+- [00:52:54](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3174) — Amen.
+- [00:52:55](https://www.youtube.com/watch?v=lDfQSFv0uqk&t=3175) — Amen.
