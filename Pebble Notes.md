@@ -28,6 +28,8 @@ Pack Rachel's suitcase and food
 
 get bread
 Ground beef
+Chocolate
+Marshmallows
 
 ## 2026-12-03 23:54
 
