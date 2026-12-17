@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Pebble Notes.md",
-                "mode": "source",
+                "file": "Reference/Stargazing Reading Path/Articles/The Sky Above - Astronomy 2e.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Pebble Notes"
+              "title": "The Sky Above - Astronomy 2e"
             }
           },
           {
@@ -972,8 +972,7 @@
               "title": "Me Semones Concert"
             }
           }
-        ],
-        "currentTab": 68
+        ]
       }
     ],
     "direction": "vertical"
@@ -1003,7 +1002,7 @@
         "state": {
           "type": "search",
           "state": {
-            "query": "Sardis",
+            "query": "",
             "matchingCase": false,
             "explainSearch": false,
             "collapseAll": false,
@@ -1054,7 +1053,7 @@
         }
       }
     ],
-    "currentTab": 0
+    "currentTab": 1
   },
   "right": {
     "id": "a75c9181b8e12027",
@@ -1099,7 +1098,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Mr pack config.md",
+            "file": "Reference/Stargazing Reading Path/Articles/The Sky Above - Astronomy 2e.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -1135,35 +1134,46 @@
       "audio-recorder:Start/stop recording": false
     }
   },
-  "active": "0c725885b0b3cbcf",
+  "active": "44cb9d858b0025a4",
   "lastOpenFiles": [
-    "Me Semones Concert.md",
+    "Reference/Stargazing Reading Path/Stargazing Reading Path.md",
+    "Reference/Stargazing Reading Path/Articles/The Sky Above - Astronomy 2e.md",
+    "Attachments/Image 6.webp",
+    "Attachments/Image 5.webp",
+    "Attachments/Image 4.webp",
+    "Attachments/Image 3.webp",
+    "Attachments/Image 2.webp",
+    "Attachments/Image 1.webp",
+    "Attachments/Image.webp",
+    "Reference/Stargazing Reading Path/Articles/A Beginner's Guide to Stargazing.md",
+    "Attachments/milky-way-above-eso.jpg",
+    "Attachments/bortle-scale.jpg",
+    "Attachments/pleiades-night-sky.jpg",
+    "Reference/Stargazing Reading Path/Articles/Astronomy for Beginners - How to Get Started in Backyard Astronomy.md",
     "Pebble Notes.md",
+    "Reference/Stargazing Reading Path/Articles",
+    "Reference/Stargazing Reading Path/Articles/The Increasing Effects of Light Pollution on Professional and Amateur Astronomy.md",
+    "Reference/Stargazing Reading Path/Articles/The Brightness of Stars - Astronomy 2e.md",
+    "Reference/Stargazing Reading Path/Articles/Starting Out - British Astronomical Association.md",
+    "Reference/Stargazing Reading Path/Articles/Observing and Drawing the Night Sky.md",
+    "Reference/Stargazing Reading Path/Articles/Naked Eye Celestial Objects and Phenomena - How Far Can We See at Night.md",
+    "Reference/Stargazing Reading Path/Articles/How to Use a Planisphere.md",
+    "Reference/Stargazing Reading Path/Articles/How to Star-hop the Night Sky.md",
+    "Reference/Stargazing Reading Path/Articles/How to Find Good Places to Stargaze.md",
+    "Reference/Stargazing Reading Path/Articles/Gaze Mechanisms Enabling the Detection of Faint Stars in the Night Sky.md",
+    "Reference/Stargazing Reading Path/Articles/Gauging Light Pollution - The Bortle Dark-Sky Scale.md",
+    "Reference/Stargazing Reading Path/Articles/Earth and Sky - Astronomy 2e.md",
+    "Reference/Stargazing Reading Path/Articles/Colors of Stars - Astronomy 2e.md",
+    "Reference/Stargazing Reading Path/Articles/Buying Binoculars for Astronomy.md",
+    "Reference/Stargazing Reading Path",
+    "Me Semones Concert.md",
     "Weston's End Info.md",
     "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2024-05-26 - How Long O Lord.md",
     "Home.md",
     "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2026-11-15 - The Parable of the Talents.md",
     "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2026-08-16 - On Prayer.md",
     "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2026-06-28 - Food for Thought.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2026-04-12 - The Joy of the Lord.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2026-02-08 - Faith and Works.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2025-12-28 - Word to the Wise.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2025-12-21 - Good News.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2025-11-30 - The Nature of the Christian Life.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2025-08-31 - Trusting God.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2025-07-27 - No Temptation.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2025-05-18 - The World.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2025-02-16 - The Supremely Rich and Wonderful Word of God.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2024-12-15 - Our Long Awaited Savior.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2024-12-01 - A Child-Like Faith.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2024-08-18 - The Transience of Life.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2024-06-23 - Messiah, Priestly King.md",
-    "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts/2024-04-07 - Remember and Tell.md",
     "Faith/Bible_and_Theology/Church/Sardis_Sermon_Transcripts",
-    "Fun Quotes.md",
-    "Projects/Worship site.md",
-    "Worship Lyrics Site.md",
-    "Logos.md",
     "System/Bases/wip.base",
     "System/Bases/tasks.base",
     "System/Bases/reference.base",
@@ -1171,18 +1181,6 @@
     "System/Bases/games.base",
     "System/Bases/faith.base",
     "System/Templates",
-    "System/Bases",
-    "System",
-    "Faith/Bible Notes/People/Augustine/attachments/Pasted image 20240724004150.png",
-    "Attachments/link-block-heading.png",
-    "Attachments/joshua-reddekopp-BN_ZAk0plVk-unsplash-2048x1011.jpg",
-    "Attachments/internal-links-header.png",
-    "Attachments/bearspray.jpg",
-    "Attachments/bearsafety_3.jpg",
-    "Attachments/barbuchips.png",
-    "Attachments/barbua.gif",
-    "Attachments/barbu.jpg",
-    "Attachments/What-is-DHCP-DHCP-principle.png",
     "plugin-folders/Clippings/Untitled.canvas",
     "Test Canvas.canvas"
   ]

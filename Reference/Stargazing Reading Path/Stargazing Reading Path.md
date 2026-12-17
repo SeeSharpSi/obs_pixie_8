@@ -3,6 +3,7 @@ title: Stargazing Reading Path
 created: 2026-12-17
 tags:
   - stargazing
+  - wip
 type: note
 topic: stargazing
 ---

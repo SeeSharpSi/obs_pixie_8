@@ -13,7 +13,7 @@ topic: "stargazing"
 ---
 No matter where you live or how much you know about space, you can spot wonders above you in the night sky. All it takes is a few basic tips to transform the twinkling lights overhead into your window to the wider Universe.
 
-[![Gazing up at the night sky](https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x799_crop_center-center_82_line/gazing-up-at-night-sky.jpg)](https://www.planetary.org/space-images/gazing-up-at-the-night-sky)
+[![[gazing-up-at-night-sky.jpg|Gazing up at the night sky]]](https://www.planetary.org/space-images/gazing-up-at-the-night-sky)
 
 Gazing up at the night sky A person looking up at the night sky.*Image: ESO/B. Tafreshi (twanight.org)*
 
@@ -29,7 +29,7 @@ On the other hand, if your light is moving steadily across the sky but still doe
 
 Once you can pick out worlds, your next step might be spotting constellations and asterisms. An asterism is just what most people think of as a constellation: a recognizable pattern of lights in the sky, like the Big Dipper. Officially, according to the International Astronomical Union (IAU), a constellation is a little bit different. Unlike asterisms, constellations define areas of the sky, with the entire sky divided up into these different regions. Most constellations are defined around popular asterisms, so they’re easy to confuse — for instance, the constellation Ursa Major frames the Big Dipper asterism.
 
-[![The Pleiades in the night sky](https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x675_crop_center-center_82_line/778023/pleiades-night-sky.jpg)](https://www.planetary.org/space-images/the-pleiades-in-the-night-sky)
+[![[pleiades-night-sky.jpg|The Pleiades in the night sky]]](https://www.planetary.org/space-images/the-pleiades-in-the-night-sky)
 
 The Pleiades in the night sky The Pleiades star cluster in the night sky.*Image: ESA / Hubble (M. Kornmesser & L. L. Christensen)*
 
@@ -37,7 +37,7 @@ The IAU outlines 88 official constellations spanning the entire sky, but many cu
 
 To learn the constellations, you can use a star chart or app to identify what’s overhead. Start with constellations you can rely on as bright landmarks in different seasons, like Orion and Ursa Major in the Northern Hemisphere, or Crux in the Southern Hemisphere. As you learn more, you can gradually wean yourself off your reference guide.
 
-[![The Bortle scale](https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x675_crop_center-center_82_line/bortle-scale.jpg)](https://www.planetary.org/space-images/the-bortle-scale)
+[![[bortle-scale.jpg|The Bortle scale]]](https://www.planetary.org/space-images/the-bortle-scale)
 
 The Bortle scale A depiction of the Bortle scale and how it corresponds to different levels of light pollution.*Image: ESO/P. Horálek, M. Wallner*
 
@@ -49,7 +49,7 @@ No matter where you are, give yourself time for your eyes to adjust to the dark.
 
 When you stargaze is just as important as where you stargaze. Pay attention to the [phase of the Moon](https://www.planetary.org/articles/the-phases-of-the-moon-explained): a near-full Moon will drastically brighten the sky and diminish what you’ll be able to see. Bad weather can also hurt your chances of seeing anything, so check the forecast before you head out. Finally, keep an ear to the ground to learn if anything particularly impressive is going to be visible soon. The Planetary Society’s weekly email newsletter [The Downlink](https://www.planetary.org/articles?keywords=the-downlink) will keep you updated on [night sky highlights](https://www.planetary.org/night-sky/night-sky-what-to-see-this-month).
 
-[![The Milky Way from the VLT](https://planetary.s3.amazonaws.com/web/assets/pictures/_1200x799_crop_center-center_82_line/milky-way-above-eso.jpg)](https://www.planetary.org/space-images/the-milky-way-from-the-vlt)
+[![[milky-way-above-eso.jpg|The Milky Way from the VLT]]](https://www.planetary.org/space-images/the-milky-way-from-the-vlt)
 
 The Milky Way from the VLT The Milky Way in the night sky, as seen from the European Southern Observatory's Very Large Telescope.*Image: ESO/Luis Calçada/Herbert Zodet*
 

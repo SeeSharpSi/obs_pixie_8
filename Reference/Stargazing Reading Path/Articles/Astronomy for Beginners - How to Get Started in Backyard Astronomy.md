@@ -11,7 +11,7 @@ tags:
 type: "clipping"
 topic: "stargazing"
 ---
-![Viewing Comet Hale-Bopp. ](https://dq0hsqwjhea1.cloudfront.net/woman_Horizon_Comet_m1.jpg)
+![[woman_Horizon_Comet_m1.jpg|Viewing Comet Hale-Bopp. ]]
 
 How good an astronomer you become depends less on your gear than on building your knowledge and skills.  
 *Mark Schroeder*
@@ -31,7 +31,7 @@ Astronomy is an outdoor nature hobby, so the best way to begin is to go out into
 - Use the monthly naked-eye star charts in [*Sky & Telescope magazine*](http://www.skyandtelescope.com/subscribe/)
 - Download our free [Getting Started in Astronomy](https://skyandtelescope.org/astronomy-resources/getting-started-in-astronomy/) flyer (with bimonthly maps)
 - Buy yourself an inexpensive [planisphere](https://www.shopatsky.com/maps-globes/star-wheels-planispheres?SID=g1acsaui526u03cr9j83culnt2), which shows the constellations visible at any time throughout the year.
-![Stars and chart](https://dq0hsqwjhea1.cloudfront.net/BigDipper_m.jpg)
+![[BigDipper_m.jpg|Stars and chart]]
 
 It takes some practice... but pretty quickly you'll be able to trace out star patterns in the sky with the help of star charts.  
 *Akira Fujii*
@@ -48,7 +48,7 @@ Even if you live in a densely populated, light-polluted area, there’s more to 
 
 The performance of binoculars is surprisingly respectable. Ordinary 7- to 10-power binoculars improve on the naked-eye view about as much as a good amateur telescope improves on the binoculars — for much less than half the price.
 
-![Guy using image-stabilized binos](https://skyandtelescope.org/wp-content/uploads/isbino-m.jpg)
+![[isbino-m.jpg|Guy using image-stabilized binos]]
 
 Even lightweight binoculars will reveal hundreds of cosmic wonders, from lunar craters and double stars to galaxies millions of light-years away.  
 *SkyWatch / Chuck Baker*
@@ -59,7 +59,7 @@ For astronomy, the larger the front lenses the better. High optical quality is a
 
 Once you have the binoculars, what do you do with them? You can have fun looking at the Moon and sweeping the star fields of the Milky Way, but that will wear thin pretty fast. However, if you’ve learned the constellations and obtained [detailed sky maps](https://shopatsky.com/collections/maps-globes/atlases), binoculars can keep you happily busy for years.
 
-![](https://dq0hsqwjhea1.cloudfront.net/Star_Hop_Step_4_m.jpg)
+![[Star_Hop_Step_4_m.jpg]]
 
 A neat star-chart trick is to make a wire ring the size of your binocular's or finderscope’s field of view. Slide it from point to point on the chart, and you’ll see the star patterns that will appear in your view as you navigate the sky. Here we're narrowing in on NGC 2392, the Eskimo Nebula in Gemini (dark green symbol), using *Sky Atlas 2000.0.* See our [star-hopping article](https://skyandtelescope.org/astronomy-resources/using-a-map-at-the-telescope/) to learn more on navigating the sky this way.  
 *Sky & Telescope*
@@ -95,7 +95,7 @@ For some people, anyway. If this isn’t your thing or becomes too much of a cho
 
 ## Seek Out Other Amateurs
 
-![Waiting for clear skies at Summer Star Party](https://dq0hsqwjhea1.cloudfront.net/Summer-Star-Party-JR-2-1.jpg)
+![[Summer-Star-Party-JR-2-1.jpg|Waiting for clear skies at Summer Star Party]]
 
 For good company and free advice, attend a club meeting or a star party, like the RAC Summer Star Party shown here.  
 *S. N. Johnson-Roehr /* *Sky & Telescope*
@@ -108,7 +108,7 @@ Astronomy clubs range from tiny to huge, from moribund to vital, from ingrown to
 
 Eventually you’ll know you're ready. You’ll have spent hours poring over the ads and reviews. You’ll know the different kinds of telescopes, what you can expect of them, and what you’ll do with the one you pick.
 
-![](https://dq0hsqwjhea1.cloudfront.net/Scopes_l2.jpg)
+![[Scopes_l2.jpg]]
 
 Big ones, little ones, fat ones, skinny ones — whatever kind of telescope you choose, don’t skimp on quality. A good one will serve you for a lifetime.  
 *Sky & Telescope / Craig Michael Utter*
