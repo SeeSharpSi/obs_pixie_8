@@ -11,7 +11,7 @@ tags:
 type: "clipping"
 topic: "stargazing"
 ---
-![M33 should be visible under a Class 4 sky](https://skyandtelescope.org/wp-content/uploads/bortlescale03_m.jpg)
+![[bortlescale03_m.jpg|M33 should be visible under a Class 4 sky]]
 
 The galaxy M33 in Triangulum is a key indicator of sky conditions. A fully dark adapted observer should be able to spot it under skies good enough to rate Class 4 or better on the Bortle scale.  
 *Akira Fujii*
@@ -32,7 +32,7 @@ To help observers judge the true darkness of a site, I have created a nine-level
 
 ## How Dark Is It? Rate Your Skies
 
-![Winter constellations seen from class 8 or 9](https://skyandtelescope.org/wp-content/uploads/bortlescale02_m.jpg)
+![[bortlescale02_m.jpg|Winter constellations seen from class 8 or 9]]
 
 The same constellation panorama as below but seen in an urban, Class 8 or 9 sky.
 
@@ -54,7 +54,7 @@ Some indication of light pollution is evident along the horizon. Clouds may appe
 
 ### Class 4: Rural/Suburban Transition
 
-![Winter constellations seen in a class 4 or 5 sky](https://skyandtelescope.org/wp-content/uploads/bortlescale01_m.jpg)
+![[bortlescale01_m.jpg|Winter constellations seen in a class 4 or 5 sky]]
 
 Winter constellations seen in a class 4 or 5 sky
 
