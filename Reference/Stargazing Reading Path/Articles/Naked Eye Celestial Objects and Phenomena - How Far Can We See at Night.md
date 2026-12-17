@@ -31,7 +31,7 @@ This paper shall provide relevant background information for teaching related op
 
 An object on Earth will be perceived with the eye during daytime if it has a difference of either colour or brightness concerning its surroundings (see companion paper on daytime range \[[1](#ejpadbf74bib1)\]). Focusing only on brightness variations, we define the contrast C as the ratio of the difference of luminance between the object and the background (B<sub>back</sub> –B<sub>obj</sub>) and its background
 
-![Equation (1)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn1.gif)
+![[ejpadbf74eqn1.gif|Equation (1)]]
 
 Equation (1)
 
@@ -51,13 +51,13 @@ Three processes attenuate the light of distant sources such as stars or galaxies
 
 Attenuation of radiation passing through matter, here the atmosphere, is described by the Lambert–Beer-Bouger law (see companion paper \[[1](#ejpadbf74bib1)\]). It gives the internal transmittance of light through matter of thickness *z*
 
-![Equation (2a)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn2.gif)
+![[ejpadbf74eqn2.gif|Equation (2a)]]
 
 Equation (2a)
 
 For clear skies, the extinction coefficient *β* (*λ*), and hence also the optical thickness τ, is predominantly due to single scattering and/or absorption events
 
-![Equation (2b)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn3.gif)
+![[ejpadbf74eqn3.gif|Equation (2b)]]
 
 Equation (2b)
 
@@ -65,7 +65,7 @@ with N<sub>i</sub> being the respective number density of the atoms, molecules, 
 
 In introductory physics courses, the atmosphere is usually described as being isothermal. In many respects, the realistic atmosphere has similar properties to such an ideal isothermal one, with pressure and thus air density decreasing exponentially with a scaling height of around 8 km (see introductory physics textbooks or \[[3](#ejpadbf74bib3)\]). This means that light passing through a clear vertical atmosphere will suffer the same rather small amount of attenuation due to light scattering as light passing a horizontal path at sea level of just 8 km. Figure [1](#ejpadbf74f1) depicts the optical thickness of the clear vertical molecular atmosphere (from equation ([^1])), i.e., for pure Rayleigh scattering. In the blue range (*λ* = 400 nm) it is largest (τ<sub>ver,400nm</sub> ≈ 0.4), and then drops for green at *λ* = 550 nm to τ<sub>ver,550nm</sub> ≈ 0.1 and for red light at *λ* = 700 nm to τ<sub>ver,700nm</sub> ≈ 0.04.
 
-![Figure 1. Refer to the following caption and surrounding text.](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74f1_lr.jpg)
+![[ejpadbf74f1_lr.jpg|Figure 1. Refer to the following caption and surrounding text.]]
 
 **Figure 1.** Optical thickness for a clear vertical molecular atmosphere with Rayleigh scattering (data \[[4](#ejpadbf74bib4)\]).
 
@@ -73,11 +73,11 @@ Download figure:
 
 Light passing through the vertical atmosphere will suffer the least attenuation. Observing the night sky usually involves observations at finite zenith angles *ϕ*<sub>Z</sub> (zenith angle is the angular distance to the zenith direction). This will increase the optical thickness of the respective air mass, usually abbreviated by AM (see figure [2](#ejpadbf74f2) (a), \[[3](#ejpadbf74bib3), [5](#ejpadbf74bib5)\]), i.e.
 
-![Equation (3)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn4.gif)
+![[ejpadbf74eqn4.gif|Equation (3)]]
 
 Equation (3)
 
-![Figure 2. Refer to the following caption and surrounding text.](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74f2_lr.jpg)
+![[ejpadbf74f2_lr.jpg|Figure 2. Refer to the following caption and surrounding text.]]
 
 **Figure 2.** (a): Geometry of star light passing through the atmosphere. Depending on zenith angle *ϕ*<sub>Z</sub>, different amounts of light scattering particles, described by the air mass AM, must be traversed; (b): observable radiance spectra of a blackbody at T = 6000 K outside of the atmosphere and for various zenith angles at sea level for a molecular atmosphere (after \[[3](#ejpadbf74bib3)\]).
 
@@ -93,7 +93,7 @@ Of course, figures [1](#ejpadbf74f1) and [2](#ejpadbf74f2) (b) refer to the clea
 
 The large transmission of above 80% for green light of the atmosphere in figure [2](#ejpadbf74f2) (b) (for zenith angles above 60°) also explains, why it is easily possible to observe Moon or Sun with the naked eye through the clear sky atmosphere (figure [3](#ejpadbf74f3)) at night-time for any zenith angle. As they are also very strong light sources, they are of course also observable at daytime as well. This means that the visual range through the vertical atmosphere must be larger than 380,000 km to the Moon or even 150,000,000 km to the Sun.
 
-![Figure 3. Refer to the following caption and surrounding text.](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74f3_lr.jpg)
+![[ejpadbf74f3_lr.jpg|Figure 3. Refer to the following caption and surrounding text.]]
 
 **Figure 3.** Night time image of the moon with range > 380,000 km and daytime sunset image of the Sun with range > 150,000,000 km.
 
@@ -107,7 +107,7 @@ Note: dust particles and molecules scatter less in the infra-red spectral range.
 
 Figure [4](#ejpadbf74f4) (a) shows an all sky view map of the interstellar dust, which fills the Milky Way (produced from data of the Gaia satellite \[[13](#ejpadbf74bib13)\]). The colour scale refers to the dust concentration. Dark (black) regions in the centre of the galactic plane show the highest concentrations, it decreases in yellow regions, and is lowest in dark blue regions. The impact of dust on visual observations is shown in figure [4](#ejpadbf74f4) (b). It depicts the total brightness and colour of stars, observed by the Gaia satellite between July 2014 and May 2016, based on almost 1.7 billion stars (1.3 billion with colour) \[[14](#ejpadbf74bib14)\]. The dark regions show exact correspondence to the dust clouds of figure [4](#ejpadbf74f4) (a), which obscure the stars behind. The two bright objects in the lower right are the Magellanic clouds.
 
-![Figure 4. Refer to the following caption and surrounding text.](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74f4_lr.jpg)
+![[ejpadbf74f4_lr.jpg|Figure 4. Refer to the following caption and surrounding text.]]
 
 **Figure 4.** Gaia all sky views of the Milky way. The Gaia instrument has a CCD-camera sensor of around 1 billion pixels, sensitive in the spectral region from 330 nm to 1050 nm. It measures astrometry, low spectral resolution photometry, and high resolution radial velocity spectroscopy of around 2 billion stars in the Milky Way. (a) Map of interstellar dust that fills the Milky Way galaxy. Dark (black) regions resemble the highest concentrations, they are lowest in the dark blue regions. (b) Respective total brightness and colour of stars. Bright regions correspond to the dense concentration of bright stars. In dark regions, obscured by dust, fewer stars are observed. \[[13](#ejpadbf74bib13), [14](#ejpadbf74bib14)\] Credit: ESA, GAIA, DPAC.
 
@@ -121,7 +121,7 @@ Any distant bright star or very distant large galaxy in the direction of the gal
 
 Stars are treated as isotropic emitters of radiation. If their emitted light is neither attenuated by interstellar dust nor in our atmosphere, the only mechanism for attenuation with distance is the inverse square law (e.g. \[[3](#ejpadbf74bib3), [6](#ejpadbf74bib6), [11](#ejpadbf74bib11)\]). Assuming isotropic emission of radiation with flux *ϕ* in W, energy conservation automatically gives an irradiance E in W/m<sup>2</sup> at a distance R which decreases according to
 
-![Equation (4)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn5.gif)
+![[ejpadbf74eqn5.gif|Equation (4)]]
 
 Equation (4)
 
@@ -149,7 +149,7 @@ We briefly discuss every aspect. First, in nighttime observations at low light l
 
 The sky is never absolutely dark, i.e. it automatically serves as background with a given luminance. During the course of a day, the observable sky from Earth can appreciably vary in its luminance by more than seven orders of magnitude. Typically, it is due to five different sources (equation ([^3])) \[[20](#ejpadbf74bib20)\].
 
-![Equation (5)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn6.gif)
+![[ejpadbf74eqn6.gif|Equation (5)]]
 
 Equation (5)
 
@@ -159,7 +159,7 @@ During the night, an additional source of sky luminance is scattered radiation f
 
 As we focus on large night-time visual ranges, we will discuss clear night situations, where the first three contributions can be always neglected. We will also assume perfect conditions far away from any artificial light sources, i.e. we will also neglect *B*<sub><em>city</em></sub> and focus solely on the only true night sky luminance source *B*<sub><em>night</em></sub>. It consists of three major contributions, in decreasing importance (equation ([^4])). We omit auroras, i.e., we also neglect all nights with any aurora emission.
 
-![Equation (6)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn7.gif)
+![[ejpadbf74eqn7.gif|Equation (6)]]
 
 Equation (6)
 
@@ -179,7 +179,7 @@ The threshold contrast condition for being able to detect a star must therefore 
 
 Figure [5](#ejpadbf74f5) depicts a respective plot, based on experiments with young experienced observers with both eyes unaided and with natural pupil \[[27](#ejpadbf74bib27)–[29](#ejpadbf74bib29)\].
 
-![Figure 5. Refer to the following caption and surrounding text.](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74f5_lr.jpg)
+![[ejpadbf74f5_lr.jpg|Figure 5. Refer to the following caption and surrounding text.]]
 
 **Figure 5.** Schematic plot of threshold illuminance of point-like objects versus background sky luminance for sea level observers for ideal conditions. The bend in the curve is due to the transition between cones and rods. Minimum clear zenith sky luminance is around (2–3)·10<sup>−4</sup> cd m<sup>−2</sup> (after \[[27](#ejpadbf74bib27)\]).
 
@@ -207,19 +207,19 @@ In contrast, objects which directly emit radiation are either due to incandescen
 
 Equation ([^2]) stated that the detectable irradiance or illuminance due to a star decreases according to the inverse square law. Therefore, we only need to know the illuminance of a star in a given distance to also calculate its value for any other distance. And we know one star and its illuminance quite well, our Sun. The daytime illuminance of the Sun at sea level during summertime can easily reach around 100,000 lux (e.g. \[[31](#ejpadbf74bib31)\]). For simplicity we use this rounded value, which holds for a distance of 1 AU = 150,000,000 km. From equation ([^2]) we find
 
-![Equation (7a)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn8.gif)
+![[ejpadbf74eqn8.gif|Equation (7a)]]
 
 Equation (7a)
 
 We estimate the distance *x* of a just barely visible sun-like star of 6th magnitude. According to figure [5](#ejpadbf74f5), it would have a threshold illuminance of 10<sup>−8</sup> lux.
 
-![Equation (7b)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn9.gif)
+![[ejpadbf74eqn9.gif|Equation (7b)]]
 
 Equation (7b)
 
 Therefrom:
 
-![Equation (8)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn10.gif)
+![[ejpadbf74eqn10.gif|Equation (8)]]
 
 Equation (8)
 
@@ -243,7 +243,7 @@ Let´s start with the assumption that galaxies are on average very distant objec
 
 Let us just assume that we would be able to see radiation from all 10<sup>11</sup> stars and all stars should have average luminosities as the Sun (for simplicity, we neglect any obscuration of stars), In this case, we just have to replace 10<sup>5</sup> lux in equation ([^5]) by 10<sup>11</sup> 10<sup>5</sup> lux = 10<sup>16</sup> lux. Therewith we find the distance in which such a point-like galaxy would just be barely visible similar to an m = 6 star
 
-![Equation (9a)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn11.gif)
+![[ejpadbf74eqn11.gif|Equation (9a)]]
 
 Equation (9a)
 
@@ -255,7 +255,7 @@ Let’s discuss the geometry of Andromeda, which contains roughly 10<sup>12</sup
 
 However, star density in a galaxy is not homogeneous but due to gravitation concentrated towards the centre of a galaxy. If we assume that it may be a factor of around 100 larger than the average density (it may be more), we would end up with an expected number of stars within a region, perceived as a point-like centre of the galaxy, of around 100·7.2·10<sup>7</sup> stars ≈ 7.2·10<sup>9</sup> stars. Let´s redo our simple estimate by now replacing 10<sup>5</sup> lux in equation ([^5]) by 7.2·10<sup>9</sup> 10<sup>5</sup> lux = 7.2·10<sup>14</sup> lux. Therewith we find the distance in which such a galaxy would just be barely visible similar to an m = 6 star to be
 
-![Equation (9b)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn12.gif)
+![[ejpadbf74eqn12.gif|Equation (9b)]]
 
 Equation (9b)
 
@@ -287,7 +287,7 @@ Absolute brightness denoted as *M* is a concept in astrophysics, related to the 
 
 The Sun, e.g., has an absolute brightness of M = 4.8, i.e. it would appear as a star of m = 4.8 in a distance of 32.6 ly. This can also be seen from the inverse square law. The distance of 32.6 ly is around 2·10<sup>6</sup> larger than 1AU, i.e. the illuminance increases from 32.6 ly to 1AU by a factor of 4·10<sup>12</sup>. This corresponds to around 31.5 magnitudes (as 5 magnitudes correspond to a factor of 100) and the sun in the distance of 1 AU thus has the apparent brightness of 4.8–31.5 which gives m = −26.7. The general astronomical mathematics of apparent (m) and absolute (M) brightness related to distance d is given by the distance modulus (e.g. \[[36](#ejpadbf74bib36)\])
 
-![Equation (10)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn13.gif)
+![[ejpadbf74eqn13.gif|Equation (10)]]
 
 Equation (10)
 
@@ -327,11 +327,7 @@ All data that support the findings of this study are included within the article
 
 The author declares no conflicts of interest.
 
-[^1]: ![Equation (1)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn1.gif)
-
-Equation (1)
-
-In the theory of perception, an object is only visible if the contrast C exceeds a contrast threshold C<sub>thresh</sub>. Following Koschmieder \[[2](#ejpadbf74bib2)\], a value of C<sub>thresh</sub> = 0.02 is usually assumed.
+[^1]: ![[ejpadbf74eqn1.gif|Equation (1)]]le if the contrast C exceeds a contrast threshold C<sub>thresh</sub>. Following Koschmieder \[[2](#ejpadbf74bib2)\], a value of C<sub>thresh</sub> = 0.02 is usually assumed.
 
 This value assumes normal eyesight of any observers. Of course, visual range will depend on the acuity of seeing. Nearsighted observers will have much lower ranges. Here, we neglect any eye imperfections and assume standard observers with appropriate visual aid (glasses), however, without any magnifying devices.
 
@@ -339,27 +335,15 @@ Object and background luminances depend on scattering processes within the atmos
 
 In order to understand the differences to night-time ranges, we need to first discuss the processes which attenuate light from distant celestial objects, say, stars at night. Second, stars act as point sources which are observed with respect to the night-time sky background. This requires a modification of the ‘contrast criterion’.
 
-[^2]: ![Equation (4)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn5.gif)
+[^2]: ![[ejpadbf74eqn5.gif|Equation (4)]]tch to photometric quantities. However, illuminance E\* (in lumen/m = lux) in the VIS range also follows this inverse square law for the photometric flux *ϕ\** in lumen. This law, which relates illuminance decrease with distance of a star, serves as a starting point to estimate respective maximum star distances with the naked eye. It can also be easily used in the classroom for demonstration experiments and it is common in student labs (e.g. \[[16](#ejpadbf74bib16), [17](#ejpadbf74bib17)\]).
 
-Equation (4)
-
-As we observe radiation with the eye, we need to switch to photometric quantities. However, illuminance E\* (in lumen/m = lux) in the VIS range also follows this inverse square law for the photometric flux *ϕ\** in lumen. This law, which relates illuminance decrease with distance of a star, serves as a starting point to estimate respective maximum star distances with the naked eye. It can also be easily used in the classroom for demonstration experiments and it is common in student labs (e.g. \[[16](#ejpadbf74bib16), [17](#ejpadbf74bib17)\]).
-
-[^3]: ![Equation (5)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn6.gif)
-
-Equation (5)
-
-The largest contribution *B*<sub><em>day</em></sub> during the day is due to either directly observing the disk of the sun (1.5·10<sup>9</sup> cd m<sup>−2</sup>) or scattered sunlight within the atmosphere. A clear blue sky can have a luminance of up to 8000 cd m<sup>−2</sup>. It decreases during sunset and sunrise, i.e., during twilight conditions, treated here as a separate contribution *B*<sub><em>twilight</em></sub>. Similarly, *B*<sub><em>Moon</em></sub> accounts for the respective day or night-time scattering from moonlight (i.e. reflected sunlight from the lunar surface). The full moon at night can lead to values of up to 0.1 cd m<sup>−2</sup>. Being due to absorption, Rayleigh and Mie scattering processes in the atmosphere, these contributions depend on scattering angle, and therefore on phases and positions of the Sun and the Moon.
+[^3]: ![[ejpadbf74eqn6.gif|Equation (5)]]during the day is due to either directly observing the disk of the sun (1.5·10<sup>9</sup> cd m<sup>−2</sup>) or scattered sunlight within the atmosphere. A clear blue sky can have a luminance of up to 8000 cd m<sup>−2</sup>. It decreases during sunset and sunrise, i.e., during twilight conditions, treated here as a separate contribution *B*<sub><em>twilight</em></sub>. Similarly, *B*<sub><em>Moon</em></sub> accounts for the respective day or night-time scattering from moonlight (i.e. reflected sunlight from the lunar surface). The full moon at night can lead to values of up to 0.1 cd m<sup>−2</sup>. Being due to absorption, Rayleigh and Mie scattering processes in the atmosphere, these contributions depend on scattering angle, and therefore on phases and positions of the Sun and the Moon.
 
 During the night, an additional source of sky luminance is scattered radiation from artificial city lights within the atmosphere *B*<sub><em>city</em></sub>. This so-called light pollution (e.g. \[[21](#ejpadbf74bib21)–[23](#ejpadbf74bib23)\]) is a major threat for observational astronomy. Its amount depends on the type of light sources (their spectrum and their geometrical arrangement for illumination of roads and buildings) and their distance from the observer.
 
 As we focus on large night-time visual ranges, we will discuss clear night situations, where the first three contributions can be always neglected. We will also assume perfect conditions far away from any artificial light sources, i.e. we will also neglect *B*<sub><em>city</em></sub> and focus solely on the only true night sky luminance source *B*<sub><em>night</em></sub>. It consists of three major contributions, in decreasing importance (equation ()). We omit auroras, i.e., we also neglect all nights with any aurora emission.
 
-[^4]: ![Equation (6)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn7.gif)
-
-Equation (6)
-
-Airglow denotes a faint light, emitted by the Earth's atmosphere at heights above 100 km during the day as well as during the night (\[[24](#ejpadbf74bib24)\] and refs. therein). At night it becomes clearly visible in long exposure photos. The origin is the UV radiation of the Sun. During daytime, it photodissociates oxygen molecules, and the resulting oxygen atoms have long lifetimes in the upper atmosphere, triggering a complex chain of chemical reactions with atoms and molecules ending up in excited states which may de-excite via emission of photons. This also happens after sunset. The characteristic air glow spectrum includes line spectra from the UV to the near IR regime with contributions from e.g. O<sub>2</sub> and OH molecules, or oxygen and sodium atoms.
+[^4]: ![[ejpadbf74eqn7.gif|Equation (6)]]s atmosphere at heights above 100 km during the day as well as during the night (\[[24](#ejpadbf74bib24)\] and refs. therein). At night it becomes clearly visible in long exposure photos. The origin is the UV radiation of the Sun. During daytime, it photodissociates oxygen molecules, and the resulting oxygen atoms have long lifetimes in the upper atmosphere, triggering a complex chain of chemical reactions with atoms and molecules ending up in excited states which may de-excite via emission of photons. This also happens after sunset. The characteristic air glow spectrum includes line spectra from the UV to the near IR regime with contributions from e.g. O<sub>2</sub> and OH molecules, or oxygen and sodium atoms.
 
 Zodiacal light appears as a faint diffuse column of light, distributed in a disc in the plane of the ecliptic, most prominently observed in the hours after dusk or before dawn. It is due to scattered sunlight from small grains of dust and ice with sizes between 1 to 100 μm surrounding the Sun in the inner solar system (\[[25](#ejpadbf74bib25)\] and refs. therein). These grains are constantly replenished by remains of comets or colliding asteroids. Their density decreases from the inside out and is around 10<sup>−20</sup> g cm<sup>−3</sup> close to Earth.
 
@@ -367,11 +351,7 @@ The third and final contribution consists of the scattering of the radiation of 
 
 Adding up all three components we end up with a typical minimum value for the zenith night sky of $${B}_{night}\approx \left(2-3\right)\cdot {10}^{-4}\displaystyle \frac{cd}{{m}^{2}}$$ ${B}_{night}\approx \left(2-3\right)\cdot {10}^{-4}\displaystyle \frac{cd}{{m}^{2}}$. This holds for a moonless night and clear Rayleigh atmosphere \[[26](#ejpadbf74bib26)\].
 
-[^5]: ![Equation (8)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn10.gif)
-
-Equation (8)
-
-A sun-like star in a distance of 50 ly would just be barely visible to the naked eye. Of course, there are stars with lower and higher luminosity than the Sun. Dwarf stars need to be closer to be still seen, giant and supergiant stars of great luminosity will be much further away. Assuming a very bright star with a reasonable maximum (visual) luminosity of around 10,000 suns would increase the maximum distance by a factor of $$\sqrt{10,000}=100$$ $\sqrt{10,000}=100$ to around 5000 ly. This means that stars up to a maximum distance (a visual range) of around 5000 ly ≈ 5·10<sup>16</sup> km should be observable with the naked eye. A further, still reasonable, increase of luminosity to 100,000 (visual) solar luminosities will shift the maximum distance to around 15,800 ly.
+[^5]: ![[ejpadbf74eqn10.gif|Equation (8)]] barely visible to the naked eye. Of course, there are stars with lower and higher luminosity than the Sun. Dwarf stars need to be closer to be still seen, giant and supergiant stars of great luminosity will be much further away. Assuming a very bright star with a reasonable maximum (visual) luminosity of around 10,000 suns would increase the maximum distance by a factor of $$\sqrt{10,000}=100$$ $\sqrt{10,000}=100$ to around 5000 ly. This means that stars up to a maximum distance (a visual range) of around 5000 ly ≈ 5·10<sup>16</sup> km should be observable with the naked eye. A further, still reasonable, increase of luminosity to 100,000 (visual) solar luminosities will shift the maximum distance to around 15,800 ly.
 
 We can test this rather rough estimate by comparison to actual data of the Gaia satellite \[[32](#ejpadbf74bib32)\] and a table for naked eye observable stars (the latter is, however, only available in German \[[33](#ejpadbf74bib33)\]). In August 2024, it still included distances of up to 30,000 ly, based on older parallax data. If the mentioned record distances (in July 2024 it was above 40,000 ly) in the Wikipedia star list are corrected for the new Gaia parallax data, we indeed find the most distant stars observable with the naked eye as shown in table (a note of caution: Wikipedia data are constantly revised such that tables after August 2024 may already have correct distances).
 
@@ -391,11 +371,7 @@ There have been claims \[[35](#ejpadbf74bib35)\] that a few other more distant g
 
 Obviously all mentioned galaxies with magnitude above 6 are in the range between 6.5 and 15 million light years. The latter corresponds to the limit from equation () and seems to pose an absolute maximum range for naked eye observations of galaxies.
 
-[^8]: ![Equation (10)](https://content.cld.iop.org/journals/0143-0807/46/3/035301/revision3/ejpadbf74eqn13.gif)
-
-Equation (10)
-
-As an example, we apply it to the Sun. With M = 4.8 and m = −26.7, we find d = 10<sup>−5.3</sup> pc = 5·10<sup>−6</sup> pc ≈ 150,000,000 km as expected.
+[^8]: ![[ejpadbf74eqn13.gif|Equation (10)]] and m = −26.7, we find d = 10<sup>−5.3</sup> pc = 5·10<sup>−6</sup> pc ≈ 150,000,000 km as expected.
 
 We now use the distance modulus to calculate the visual range for supernovae. The absolute brightness of type Ia supernovae ranges between −17 to −19 \[[37](#ejpadbf74bib37)\]. Assuming the upper bound value of M = −19, we search for the distance *d* of the visual threshold defined by m = 6. Equation () readily gives d = 10<sup>6</sup>pc = 3.26 million ly. This range is a bit lower than the 5 million light years estimated above, but reasonably close.
 

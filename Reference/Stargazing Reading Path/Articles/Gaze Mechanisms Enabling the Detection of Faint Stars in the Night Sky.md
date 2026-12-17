@@ -34,7 +34,7 @@ For millennia, people have used “averted vision” to improve their detection 
 
 ## Graphical Abstract
 
-![graphic file with name nihms-1717966-f0001.jpg](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4326/8389526/f8fdca50660a/nihms-1717966-f0001.jpg)
+![[nihms-1717966-f0001.jpg|graphic file with name nihms-1717966-f0001.jpg]]
 
 For over 2,000 years, stargazers have used “averted vision” to improve their detection of celestial objects. We tracked eye position during averted vision to determine the gaze patterns that produce optimal star detection, for the first time. Detectability was highest at ~8–14° from the star, contrary to prior predictions that peak star detection should overlap with the peak of retinal rod density.
 
@@ -108,7 +108,7 @@ The methods described here determine the R,G,B color values for a pixel on a CRT
 
 We used an Ocean Optics USB 2000+ to produce spectral data containing the measurement of spectral irradiance from the center star on the computer screen at each wavelength in the visible spectrum, in units of microwatts per square centimeter per nanometer of wavelength (for the pixel brightness value being measured). We used the measurements of spectral irradiance output from the spectrometer to calculate the number of microwatts entering the human pupil, as a function of the spectral data and the filter attenuation factor. Because the Ocean Optics spectrometer was unable to provide reliable measurements of the light source with the neutral density filters in place, we did not use the neutral density filters when using the spectrometer, but multiplied the measured flux by the filter attenuation factor (10<sup>−1.9</sup>, representing the combined effect of the three 10<sup>−0.2</sup>, 10<sup>−0.6</sup>, and 10<sup>−1.1</sup> neutral density filters used during the experiments). We also adjusted for the ratio of the surface area where the pupil absorbs light energy to the corresponding available area for the spectrometer (the surface area of the bare filter). This conversion implements one of the mappings shown in [Figure 1](#F1).
 
-![Figure 1.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4326/8389526/5bf3d75fb403/nihms-1717966-f0002.jpg)
+![[nihms-1717966-f0002.jpg|Figure 1.]]
 
 The values and functions involved in the calculation of the pixel brightness used to simulate a star of a given apparent magnitude (or conversely, the values and functions involved in the calculation of the apparent magnitude of a given pixel). The calculations described in the [Methods](#S2) section were conducted to achieve equivalence between the three values denoted by the blue boxes in this figure.
 
@@ -178,7 +178,7 @@ To ensure that participants’ responses were driven by detection of the star, r
 
 At each fixation target location, participants indicated whether the star was present or absent by pressing the right vs. left trigger buttons of a Gamepad controller. Trials were aborted (trial failure) if participants did not look at the fixation target within 1.5° of the fixation target’s center within 3 seconds of its appearance on the display, if they failed to respond within 3 seconds of fixating the target, or if they looked more than 1.5° away from the fixation target for more than 0.5 seconds before providing a response. In such cases, a new fixation target was presented, and a “time-out” error was recorded. See [Figure 2](#F2) for a schematic representation of the procedure. Trials were presented in 2-minute blocks and participants manually initiated the next block of trials at the end of each block. [Experiment 1](#S12) was conducted in a single session and included 10 experimental blocks, amounting to 27.5 minutes total (652.4±43.6 trials per subject). [Experiment 2](#S13) was conducted in two sessions, each including 10 experimental blocks (1158.1±67.8 trials per subject).
 
-![Figure 2.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4326/8389526/7e602cbe0ba2/nihms-1717966-f0003.jpg)
+![[nihms-1717966-f0003.jpg|Figure 2.]]
 
 Experimental design. Each block was participant-initiated. Participants were required to foveate the fixation target before making a yes/no response. Trials aborted if participants looked away from the fixation target before providing a response, if they failed to respond within 3 seconds of fixating the target, or if they did not look at the fixation target within 3 seconds of its appearance on the display.
 
@@ -196,7 +196,7 @@ Detection accuracy was lowest from fixation locations within 1° of the star and
 
 Importantly, if solely determined by rod-cone distribution, performance should have peaked at an eccentricity of ~20°–25°. Contrary to this prediction, we found that maximum detection accuracy was first achieved at ~8° from the star ([Figure 3](#F3)). Performance in the 8°–14° range was significantly higher than 84.7% (i.e. the average accuracy across all distances), *z* =8.37, *p* =5\*10<sup>−17</sup>, and decreased at greater eccentricities. Performance in the 19.5°–20.5° range was significantly lower than in the 8°–14° range (W=−60, *p* =.0161), but did not significantly differ from the average accuracy across all distances, *z* =0.49, *p* =0.6218. See [Supplemental Figure 1A](#SD1) for individual participant results.
 
-![Figure 3.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4326/8389526/ea3e8737c723/nihms-1717966-f0004.jpg)
+![[nihms-1717966-f0004.jpg|Figure 3.]]
 
 Participants reached peak detection accuracy at lower eccentricities than predicted based on rod-cone distribution. Accuracy was characterized by chance levels of performance at the fovea, followed by a steep increase in performance peaking at ~8°, with a slow decline at eccentricities greater than 14°. Shading indicates SE. The dashed horizontal line indicates chance. N=12 participants.
 
@@ -204,7 +204,7 @@ Naive ([Supplemental Figure 1B](#SD1)) and non-naive ([Supplemental Figure 1C](#
 
 The accuracy heatmap ([Figure 4](#F4)) showed that maximum performance in the 8°–14° range extended in all directions around the compass, without revealing any particularly ineffective areas in the visual field for averted vision—aside from the regions of minimal sensitivity near the center of the display, and at the furthest (horizontal) eccentricities. Likewise, there were no particularly effective areas in the visual field outside of the above mentioned 8°–14° eccentricity range. Star locations estimated as falling on either optic disc did not result in reduced performance when compared to other equidistant locations. This was anticipated because participants performed the task binocularly.
 
-![Figure 4.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4326/8389526/f15cdbf0f851/nihms-1717966-f0005.jpg)
+![[nihms-1717966-f0005.jpg|Figure 4.]]
 
 Accuracy heatmap. Detection performance is indicated as a function of gaze distance from the star. Detection accuracy was at chance levels in the star’s immediate vicinity and increased steeply with distance in all directions. Accuracy started to decrease once again after ~14° of eccentricity (tested in [Experiment 1](#S12) along the horizontal axis only). Star locations estimated as falling on the optic discs of either eye (dashed circles) did not result in lower performance than in other equidistant locations. N=12 participants.
 
@@ -216,7 +216,7 @@ Thus, [Experiment 2](#S13) extended the eccentricities tested from 20.5° to 32.
 
 Consistent with the results from [Experiment 1](#S12), we found chance levels of performance (43.0±4%) at eccentricities in close distance to the simulated star (0.5°–1°)—*z* =−1.59, *p* =.1123—see [Figure 5](#F5). Also in line with [Experiment 1](#S12), we observed a steep rise in accuracy as eccentricity increased beyond the fovea, in addition to peak performance as close as ~8° from the star, despite having used stars with different brightness values in the two experiments. Once more, performance in the 8°–14° range was significantly higher than the average accuracy across all distances (74.6% average), z=10.8, *p* <0.0001. Performance in the 19.5°–20.5° range was again significantly lower than in the 8°–14° range, *W* =−105, *p* =.00012).
 
-![Figure 5.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4326/8389526/fad911bd9692/nihms-1717966-f0006.jpg)
+![[nihms-1717966-f0006.jpg|Figure 5.]]
 
 (a) Detection accuracy in a greater range of horizontal and vertical eccentricities, and with a dimmer star. Consistent with Experiment 1 ’s results, accuracy was characterized by chance levels of performance at the fovea, followed by a steep increase in performance peaking at ~8°. Around 15°, performance began to decline, further decreasing at distances past 20.5°, which Experiment 2 tested for the first time. Chance levels of performance, indicated by the dashed horizontal line, were approached at ~30°. Shading indicates SE. (b) The accuracy heatmap from the data in (a) further illustrates chance performance at the fovea, followed by peak accuracy at ~8°, and decreased performance after ~15°. The larger range of eccentricities tested in showcases that the decrease in accuracy with eccentricity occurs not only in the horizontal, but also along the vertical axis, especially when foveating the upper part of the display. The black dashed circles indicate the optic discs of either eye, and the gray dashed shape designates the more limited range of ’s display. We note that performance within this region should be similar, but not necessarily identical to that in, given that the star stimuli had different brightness values in the two experiments. N = 14 participants.
 
@@ -240,7 +240,7 @@ More recent work has examined neuronal densities in the downstream retinal circu
 
 Contrary to most predictions and prior findings (but see ([Jackson & Owsley, 2000](#R22); [Riopelle & Chow, 1953](#R33); [Scholtes & Bouman, 1977](#R35))), peak star detection did not take place in the 20–25° range in the present experiments, but instead occurred much closer to the star, at ~8°–14° ([Figure 6](#F6)). Thus, our results indicate that rod density is not the primary factor determining heightened performance in averted vision. Incidentally, the 8°–14° range corresponding to peak performance in the present experiments coincides with the 8°–16° range reported by a few astronomers using averted vision in the field ([Azevedo & Mann, 2016](#R5); [Mobberley, 2009](#R29), p. 198).
 
-![Figure 6.](https://cdn.ncbi.nlm.nih.gov/pmc/blobs/4326/8389526/cd7d23f6ff31/nihms-1717966-f0007.jpg)
+![[nihms-1717966-f0007.jpg|Figure 6.]]
 
 Detection accuracy from [Experiment 1](#S12) (gray line; N = 12) and [Experiment 2](#S13) (black line; N = 14) plotted together for comparison. Peak performance for both experiments occurred in the 8°–14° range. The red-dashed curve represents the known rod density in humans (data from ([Wells-Gray, Choi, Bries, & Doble, 2016](#R42))), which does not resemble the pattern of results obtained from either experiment in the current study. We note that, though the plotted rod density data has been averaged across the nasal and temporal directions, peak rod density is also found at 20°–25° in either direction before averaging. Shading on the black and gray lines indicates SE.
 
