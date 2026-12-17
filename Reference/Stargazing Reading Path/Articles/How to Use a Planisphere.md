@@ -23,7 +23,7 @@ This basic knowledge is useful for casual stargazers and more serious amateur as
 
 ***View our online gallery showing the [history of the planisphere](https://www.skyatnightmagazine.com/space-science/in-pictures-a-history-of-the-planisphere/).***
 
-![](https://c02.purpledshub.com/uploads/sites/48/2018/11/GettyImages-1134057108-02dccc7.jpg?webp=1&w=1200)
+![[GettyImages-1134057108-02dccc7.jpg]]
 
 Use a red light torch to help you see your planisphere as this will help preserve your dark-adapted vision. Photo by VW Pics/Universal Images Group via Getty Images
 
@@ -39,7 +39,7 @@ Marked around the outside of this lower disc are the days and months.
 
 ## What does a planisphere show you?
 
-![](https://c02.purpledshub.com/uploads/sites/48/2018/11/planisphere-f7da7ff.jpg?webp=1&w=1200)
+![[planisphere-f7da7ff.jpg]]
 
 A planisphere is an astronomical tool that can help you navigate the night sky
 
@@ -55,7 +55,7 @@ In this case, they denote the time of day.
 
 By lining up the date and time, the stars visible in the window will match the ones in the night sky at that time.
 
-![](https://c02.purpledshub.com/uploads/sites/48/2018/11/planisphere-closeup-2e72051.jpg?webp=1&w=1200)
+![[planisphere-closeup-2e72051.jpg]]
 
 Line up the correct date and time and your planisphere will reveal an accurate depiction of the stars in the night sky at that moment.
 
@@ -67,7 +67,7 @@ If you try using one too far north or south of the location it has been designed
 
 UK latitudes vary from 50ºN (southern England) to 60ºN (northern Scotland).
 
-![](https://c02.purpledshub.com/uploads/sites/48/2018/11/planisphere-latitude-aefedb4.jpg?webp=1&w=1200)
+![[planisphere-latitude-aefedb4.jpg]]
 
 Be sure to check the planisphere's latitude matches your own.
 
@@ -85,24 +85,24 @@ If you discover a ‘star’ in the sky that’s not shown on the planisphere, t
 
 ## How to use a planisphere
 
-![](https://c02.purpledshub.com/uploads/sites/48/2019/03/How-to-use-planisphere-01-579221f.jpg?webp=1&w=1200)
+![[How-to-use-planisphere-01-579221f.jpg]]
 
 - Get your bearings: understand the cardinal points from where you live.
 - If you don’t have a compass, use the Sun.
 - It rises in the southeast and sets in the southwest in January.
 - Set the planisphere
-![](https://c02.purpledshub.com/uploads/sites/48/2019/03/How-to-use-planisphere-02-3b751ad.jpg?webp=1&w=1200)
+![[How-to-use-planisphere-02-3b751ad.jpg]]
 
 - Say you’re heading out at 9pm on 15 October: align the 9pm marker on the upper disc with the 15 October marker on the lower disc.
 - The stars in the oval window should now match those in the skies above.
-![](https://c02.purpledshub.com/uploads/sites/48/2019/03/How-to-use-planisphere-03-ca3fd88.jpg?webp=1&w=1200)
+![[How-to-use-planisphere-03-ca3fd88.jpg]]
 
 Planispheres: a battery-free guide to the night sky that won't wreck your night-adapted vision. Credit: BBC Sky at Night Magazine.
 
 - Hold the planisphere aloft
 - To start with, look north, holding the planisphere so that the word ‘north’ is at the bottom.
 - If you change the direction you’re facing, move the planisphere round so that the corresponding compass point is now at the bottom.
-![](https://c02.purpledshub.com/uploads/sites/48/2019/03/How-to-use-planisphere-04-bdb8963.jpg?webp=1&w=1200)
+![[How-to-use-planisphere-04-bdb8963.jpg]]
 
 - Test it out with a [star-hop](https://www.skyatnightmagazine.com/advice/skills/guides-star-hop-the-night-sky/)
 - The central pin represents Polaris - the [north star](https://www.skyatnightmagazine.com/advice/skills/how-find-polaris-north-star/) - and the north celestial pole.
@@ -117,7 +117,7 @@ Our pick of some of the best planispheres to buy online.
 
 ### Philip's Planisphere
 
-![](https://c02.purpledshub.com/uploads/sites/48/2022/04/philips-planisphere-1d5f60d.jpg?webp=1&w=1200)
+![[philips-planisphere-1d5f60d.jpg]]
 
 If you mention the word ‘planisphere’ to experienced stargazers, many will immediately think of the Philip’s planisphere, which is one of the most ubiquitous in amateur astronomy circles. The Philip’s planisphere listed here is adapted for 51.5° North, making it suitable for use in the UK and Ireland as well as northern Europe and northern North America.
 
@@ -127,7 +127,7 @@ It features all the visible stars and constellations down to mag. +5, as well as
 
 ### David Chandler Night Sky Planisphere
 
-![](https://c02.purpledshub.com/uploads/sites/48/2022/04/david-chandler-night-sky-planisphere-f7781fc.jpg?webp=1&w=1200)
+![[david-chandler-night-sky-planisphere-f7781fc.jpg]]
 
 - **Buy now** from [David Chandler](https://www.davidchandler.com/products/planispheres-star-charts/)
 - **Buy now** from [First Light Optics](https://www.firstlightoptics.com/books/david-chandler-night-sky-planisphere.html)
@@ -142,7 +142,7 @@ Constellations are drawn with bigger stars matching brighter stars. Deep-sky obj
 
 ### Collins Planisphere
 
-![](https://c02.purpledshub.com/uploads/sites/48/2022/04/collins-planisphere-b0e0a76.jpg?webp=1&w=1200)
+![[collins-planisphere-b0e0a76.jpg]]
 
 This planisphere from publisher Collins comes approved by the Royal Observatory Greenwich and was created by astronomers Storm Dunlop and Wil Tirion. It’s made with British stargazers in mind, meaning it’s suitable for observers located in the UK and Ireland, Northern Europe, Canada and in the northern United States.
 
@@ -152,7 +152,7 @@ The Collins planisphere is another good option for astronomy beginners, as it co
 
 ### Southern Hemisphere Guide to the Stars
 
-![](https://c02.purpledshub.com/uploads/sites/48/2022/04/southern-hemisphere-planisphere-d39593b.jpg?webp=1&w=1200)
+![[southern-hemisphere-planisphere-d39593b.jpg]]
 
 If you're a resident of the southern hemisphere, are planning on observing the [southern hemisphere night sky](https://www.skyatnightmagazine.com/advice/southern-hemisphere-cheat-sheet/) and looking for a planisphere that will match, this is the one for you!
 
@@ -160,8 +160,8 @@ If you're a resident of the southern hemisphere, are planning on observing the [
 
 ### Planisphere and Starfinder
 
-![](https://c02.purpledshub.com/uploads/sites/48/2022/04/dk-planisphere-starfinder-552a722.jpg?webp=1&w=1200)
+![[dk-planisphere-starfinder-552a722.jpg]]
 
 This planisphere and book in one reveals all you need to know to observe the night sky, with month-by-month guide and sections on the Moon, planets, eclipses and meteor showers, among other targets. The book bundle comes with a removable planisphere and instructions on how to use it.
 
-![](https://c02.purpledshub.com/uploads/sites/48/2019/03/How-to-use-planisphere-HEADER-2074c5a.jpg?w=1200&webp=1)
+![[How-to-use-planisphere-HEADER-2074c5a.jpg]]

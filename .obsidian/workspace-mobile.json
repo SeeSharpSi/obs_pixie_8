@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Reference/Stargazing Reading Path/Articles/The Sky Above - Astronomy 2e.md",
+                "file": "Reference/Stargazing Reading Path/Stargazing Reading Path.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "The Sky Above - Astronomy 2e"
+              "title": "Stargazing Reading Path"
             }
           },
           {
@@ -1098,7 +1098,7 @@
         "state": {
           "type": "outline",
           "state": {
-            "file": "Reference/Stargazing Reading Path/Articles/The Sky Above - Astronomy 2e.md",
+            "file": "Reference/Stargazing Reading Path/Stargazing Reading Path.md",
             "followCursor": false,
             "showSearch": false,
             "searchQuery": ""
@@ -1136,19 +1136,21 @@
   },
   "active": "44cb9d858b0025a4",
   "lastOpenFiles": [
+    "Reference/Stargazing Reading Path/Articles/How to Star-hop the Night Sky.md",
+    "Attachments/star-hop-astronomy-e8d06ad.jpg",
+    "Attachments/Orion-dac4254.jpg",
+    "Attachments/Plough-b24b200.jpg",
+    "Attachments/judge-distances-b19e96d.jpg",
+    "Attachments/Plough-Summer-Triangle-2640fb9.jpg",
     "Reference/Stargazing Reading Path/Stargazing Reading Path.md",
+    "Reference/Stargazing Reading Path/Articles/How to Use a Planisphere.md",
+    "Attachments/How-to-use-planisphere-HEADER-2074c5a.jpg",
+    "Attachments/dk-planisphere-starfinder-552a722.jpg",
+    "Attachments/southern-hemisphere-planisphere-d39593b.jpg",
+    "Attachments/collins-planisphere-b0e0a76.jpg",
+    "Attachments/david-chandler-night-sky-planisphere-f7781fc.jpg",
     "Reference/Stargazing Reading Path/Articles/The Sky Above - Astronomy 2e.md",
-    "Attachments/Image 6.webp",
-    "Attachments/Image 5.webp",
-    "Attachments/Image 4.webp",
-    "Attachments/Image 3.webp",
-    "Attachments/Image 2.webp",
-    "Attachments/Image 1.webp",
-    "Attachments/Image.webp",
     "Reference/Stargazing Reading Path/Articles/A Beginner's Guide to Stargazing.md",
-    "Attachments/milky-way-above-eso.jpg",
-    "Attachments/bortle-scale.jpg",
-    "Attachments/pleiades-night-sky.jpg",
     "Reference/Stargazing Reading Path/Articles/Astronomy for Beginners - How to Get Started in Backyard Astronomy.md",
     "Pebble Notes.md",
     "Reference/Stargazing Reading Path/Articles",
@@ -1157,8 +1159,6 @@
     "Reference/Stargazing Reading Path/Articles/Starting Out - British Astronomical Association.md",
     "Reference/Stargazing Reading Path/Articles/Observing and Drawing the Night Sky.md",
     "Reference/Stargazing Reading Path/Articles/Naked Eye Celestial Objects and Phenomena - How Far Can We See at Night.md",
-    "Reference/Stargazing Reading Path/Articles/How to Use a Planisphere.md",
-    "Reference/Stargazing Reading Path/Articles/How to Star-hop the Night Sky.md",
     "Reference/Stargazing Reading Path/Articles/How to Find Good Places to Stargaze.md",
     "Reference/Stargazing Reading Path/Articles/Gaze Mechanisms Enabling the Detection of Faint Stars in the Night Sky.md",
     "Reference/Stargazing Reading Path/Articles/Gauging Light Pollution - The Bortle Dark-Sky Scale.md",

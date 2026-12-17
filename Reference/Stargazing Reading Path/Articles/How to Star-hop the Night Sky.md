@@ -21,7 +21,7 @@ We call this **star hopping.**
 
 The brighter stars form recognisable patterns – constellations, asterisms, and even simple geometric shapes – and we can use those patterns as ‘jumping off’ points to less obvious and fainter regions or objects of interest.
 
-![](https://c02.purpledshub.com/uploads/sites/48/2020/09/Plough-Summer-Triangle-2640fb9.jpg?webp=1&w=1200)
+![[Plough-Summer-Triangle-2640fb9.jpg]]
 
 In September use the Plough to locate Arcturus and the Summer Triangle. Credit: Pete Lawrence
 
@@ -37,7 +37,7 @@ An alternative to a star chart is a planisphere, which can show you the sky for 
 
 If you have a planisphere, set the time on the hour ring to the day on the date ring and it will show you the sky above you.
 
-![](https://c02.purpledshub.com/uploads/sites/48/2019/06/judge-distances-b19e96d.jpg?webp=1&w=1200)
+![[judge-distances-b19e96d.jpg]]
 
 Using your hand outstretched at arm's length, your fingers can be used to estimate degrees of distance in the night sky.
 
@@ -69,7 +69,7 @@ With a bit of practice, the bewildering confusion will become a familiar playgro
 
 ## How to find the pole star
 
-![](https://c02.purpledshub.com/uploads/sites/48/2019/06/Plough-b24b200.jpg?webp=1&w=1200)
+![[Plough-b24b200.jpg]]
 
 Use the Plough to find the North Star and then Cassiopeia.
 
@@ -85,7 +85,7 @@ Take a line through the third of the angle nearest Segin (Epsilon (ε) Cassiopei
 
 ## Learning your way around the sky
 
-![](https://c02.purpledshub.com/uploads/sites/48/2019/06/Orion-dac4254.jpg?webp=1&w=1200)
+![[Orion-dac4254.jpg]]
 
 Extend a line through Orion’s Belt northwest for 22°, where you will find a bright orange star, [Aldebaran](https://www.skyatnightmagazine.com/advice/aldebaran/) (Alpha (α) Tauri), at one tip of a V of stars.
 
@@ -101,6 +101,6 @@ Start at Sirius and look 5° towards Procyon, where you will find the star Theta
 
 Nearly the same distance further on lies M50, an open cluster that will appear as a fuzzy patch in your binoculars.
 
-![The best night-sky shape to use as a guide is the Plough: it’s large, bright and visible year-round in the northern hemisphere. It has two stars called the 'pointers' that point to Polaris, the North Star. Polaris is almost exactly above Earth’s axis at the North Pole, so doesn’t move and shows which way is north.](https://c02.purpledshub.com/uploads/sites/48/2019/06/star-hop-astronomy-e8d06ad.jpg?w=1200&webp=1)
+![[star-hop-astronomy-e8d06ad.jpg|The best night-sky shape to use as a guide is the Plough: it’s large, bright and visible year-round in the northern hemisphere. It has two stars called the 'pointers' that point to Polaris, the North Star. Polaris is almost exactly above Earth’s axis at the North Pole, so doesn’t move and shows which way is north.]]
 
 The best night-sky shape to use as a guide is the Plough: it’s large, bright and visible year-round in the northern hemisphere. It has two stars called the 'pointers' that point to Polaris, the North Star. Polaris is almost exactly above Earth’s axis at the North Pole, so doesn’t move and shows which way is north.
